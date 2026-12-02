@@ -1909,4 +1909,25 @@ theorem layer4_xi_singleton_residue_mean_consumer :
   simp_rw [hp] at hh
   simpa [he,coefficientEnergy,verticalCoefficients] using hh
 
+/-- The exact fourth-moment coefficient survives restricting to natural heights. -/
+theorem layer4_ingham_fourth_moment_integer_consumer :
+    Tendsto (fun N : ℕ => (∫ t : ℝ in 0..(N : ℝ),
+      ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/((N : ℝ)*(Real.log N)^4))
+      atTop (𝓝 (1/(2*Real.pi^2))) := by
+  simpa only [Function.comp_def] using
+    Zeta.zeta_fourth_moment_ingham_limit.comp
+      (tendsto_natCast_atTop_atTop : Tendsto (fun n : ℕ => (n : ℝ)) atTop atTop)
+
+open scoped ComplexConjugate in
+/-- The phase at zero is one, so the reflected value is real. -/
+theorem layer4_xi_reflected_at_zero_consumer (M : ℕ) :
+    (Zeta.xiReflectedPolynomial M 0).im = 0 := by
+  have hγ : Complex.Gammaℝ (1/2 : ℂ) ≠ 0 :=
+    Complex.Gammaℝ_ne_zero_of_re_pos (by norm_num)
+  have hconj : conj (Complex.Gammaℝ (1/2 : ℂ)) = Complex.Gammaℝ (1/2 : ℂ) := by
+    rw [← Complex.Gammaℝ_conj,map_div₀,map_one,map_ofNat]
+  have hp : Zeta.xiCriticalPhase 0 = 1 := by
+    simp only [Zeta.xiCriticalPhase,Complex.ofReal_zero,zero_mul,add_zero,hconj,div_self hγ,one_pow]
+  simp [Zeta.xiReflectedPolynomial,hp]
+
 end Legendre.Tests

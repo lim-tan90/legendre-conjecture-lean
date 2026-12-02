@@ -1,4 +1,4 @@
-# Sharp logarithmic order of the zeta fourth moment
+# Ingham’s leading asymptotic for the zeta fourth moment
 
 For every real `T ≥ 2` the same absolute constant `C > 0` satisfies
 
@@ -10,7 +10,7 @@ The public theorem is `Legendre.Zeta.zeta_fourth_moment_log_four`. Its
 symmetric-interval form follows from conjugation, and the independent
 `Legendre.Literature.layer4_fourth_moment_log_four_comparator` has type
 `ZetaFourthMoment`. The Layer 4 roadmap uses this upper bound. The matching lower bound and
-the comparison with Ingham’s leading asymptotic appear below.
+the exact leading coefficient appear below.
 [Proof](../Legendre/Layer4/ZetaFourthMomentSharp.lean)
 [Comparator](../Legendre/Literature/LayerCoverage.lean)
 
@@ -67,7 +67,7 @@ independent proposition `ZetaFourthMomentOrder`.
 
 Ingham’s leading asymptotic gives the coefficient `1/(2π²)` after
 division by `T (log T)⁴`. The literal proposition
-`InghamFourthMomentMainTerm` records that limit as an open refinement.
+`InghamFourthMomentMainTerm` is proved in the final section.
 [Ingham, Proceedings of the London Mathematical Society](https://doi.org/10.1112/plms/s2-27.1.273)
 
 1. Embed quadruples `(a,b,c,d)` with `gcd(b,c)=1` into ordered divisor
@@ -107,8 +107,7 @@ the convolution of `d(n)²` with the positive-square indicator. Its weighted
 sum has leading term `(log x)⁴/24` by integral comparison. Square scales
 have total weight `ζ(2)=π²/6`, so the diagonal coefficient is
 `1/(24ζ(2))=1/(4π²)`. The square scales beyond one have total weight
-at most `3/4`, which lets induction absorb their errors. Ingham’s
-zeta-integral coefficient remains an open refinement.
+at most `3/4`, which lets induction absorb their errors.
 [Convolution identity](../Legendre/Layer4/FourthMoment/DivisorSquareEuler.lean)
 [Harmonic convolution estimate](../Legendre/Layer4/FourthMoment/HarmonicFactorTuples.lean)
 
@@ -132,3 +131,40 @@ actual energy and the dyadic tail contributes three logarithms. This
 approximates one contour in the exact ξ-square identity.
 [Left contour](../Legendre/Layer4/FourthMoment/XiFiniteLeftExpansion.lean)
 [Mean-square estimate](../Legendre/Layer4/FourthMoment/XiShortPolynomial.lean)
+
+
+## Ingham’s leading asymptotic
+
+The actual critical-line fourth moment satisfies
+
+```text
+lim_{T→∞} (∫₀ᵀ |ζ(1/2 + it)|⁴ dt) / (T (log T)⁴) = 1/(2π²).
+```
+
+The theorem `Legendre.Zeta.zeta_fourth_moment_ingham_limit` supplies the
+literal comparator `layer4_ingham_fourth_moment_main_term_comparator`.
+[Lean proof](../Legendre/Layer4/ZetaFourthMomentIngham.lean)
+[Comparator](../Legendre/Literature/LayerCoverage.lean)
+[Ingham’s original paper](https://doi.org/10.1112/plms/s2-27.1.273)
+
+1. On `[T/2,T]`, approximate each normalized contour by the divisor
+   polynomial of length `M=⌊T/log T⌋`. Its normalized mean-square error
+   tends to zero. The two cutoffs `M` and `⌈10T⌉` have logarithms
+   asymptotic to `log T`, so the energy between them is negligible.
+   [Approximation limit](../Legendre/Layer4/FourthMoment/XiFourthMomentApproximationLimit.lean)
+2. Expand the square of the two reflected terms with the unit Gamma
+   factor. The real digamma series shows that the phase slope increases
+   on the positive line. Its double logarithmic term makes the slope
+   at least one after subtracting any `log(nm)` with `n,m≤M`, for
+   sufficiently large `T`. Integration by parts gives an `O(M E(1,M))`
+   bound for the cross term.
+   [Gamma phase](../Legendre/Layer4/FourthMoment/XiCriticalPhaseDerivative.lean)
+   [Cross integral](../Legendre/Layer4/FourthMoment/XiCriticalInterference.lean)
+3. The Dirichlet mean-square theorem and the exact divisor-square
+   coefficient give `1/(8π²)` from each contour after normalizing by
+   `T (log T)^4`. Cauchy–Schwarz transfers the resulting coefficient
+   `1/(4π²)` to the actual shell integral. Finite dyadic sums and the
+   uniform fourth-moment upper bound give the cumulative coefficient
+   `1/(2π²)`.
+   [Shell limit](../Legendre/Layer4/FourthMoment/XiFourthMomentShell.lean)
+   [Dyadic continuation](../Legendre/Layer4/FourthMoment/DyadicMomentLimit.lean)

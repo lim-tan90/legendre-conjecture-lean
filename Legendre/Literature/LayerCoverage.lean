@@ -42,6 +42,9 @@ def InghamFourthMomentMainTerm : Prop :=
     ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/(T*(Real.log T)^4))
     atTop (𝓝 ((1 : ℝ)/(2*Real.pi^2)))
 
+theorem layer4_ingham_fourth_moment_main_term_comparator : InghamFourthMomentMainTerm :=
+  Zeta.zeta_fourth_moment_ingham_limit
+
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=
   ∃ c C T₀ : ℝ, 0 < c ∧ 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →

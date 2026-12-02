@@ -457,12 +457,12 @@ sieve, and mean-value/large-value estimates for Dirichlet polynomials
 
 **Why.** This is the input that makes short intervals possible.
 
-**Current state (2026-11-28).** The Ingham curve has a uniform fifth-log
+**Current state (2026-12-02).** The Ingham curve has a uniform fifth-log
 bound. Global Huxley `12/5`, the full curved Huxley and Guth–Maynard
 estimates, and the combined `30/13` bound cover all real parts in
 `[1/2,1]`, all `T≥2`, and analytic multiplicities. The zeta fourth moment
-has order `T (log T)^4` at sufficiently large heights, with the upper bound
-valid for every `T≥2`.
+has the leading asymptotic `T (log T)^4/(2π²)` and its sharp upper bound
+holds for every `T≥2`.
 [Ingham density](layer4-ingham-shell-log-five.md#uniform-fifth-log-bound)
 [Curved Huxley](layer4-full-curved-huxley.md)
 [Guth–Maynard](layer4-guth-central-density.md)
