@@ -60,6 +60,21 @@ def HarmonicDivisorSquareMainTerm : Prop :=
 theorem layer4_harmonic_divisor_square_main_term_comparator : HarmonicDivisorSquareMainTerm :=
   Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le
 
+/-- The normalized contour admits a short divisor-polynomial approximation
+with a length-dependent error and the actual omitted coefficient energy. -/
+def XiShortDivisorApproximation : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ (M N : ℕ) (T : ℝ), 1 ≤ T → 1 ≤ M → (M : ℝ) ≤ T →
+    1 ≤ Real.log N → 10*T ≤ N → (N : ℝ) ≤ 16*T →
+    IntegrableOn (fun t : ℝ => ‖Zeta.xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*Complex.I) -
+      Zeta.xiCriticalPolynomial M t‖^2) (Icc (T/2) T) ∧
+    (∫ t in Icc (T/2) T, ‖Zeta.xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*Complex.I) -
+      Zeta.xiCriticalPolynomial M t‖^2) ≤
+      C*T*(√((M : ℝ)/T)*Zeta.xiCriticalEnergy (Finset.Icc 1 M)+
+        Zeta.xiCriticalEnergy (Finset.Ioc M N)+(1+Real.log N)^3)
+
+theorem layer4_xi_short_divisor_polynomial_comparator : XiShortDivisorApproximation :=
+  Zeta.xiSmoothedZetaSquare_short_polynomial_mean
+
 theorem layer4_fourth_moment_log_six_comparator : ZetaFourthMomentLogSix :=
   Zeta.zeta_fourth_moment_positive_log_six
 

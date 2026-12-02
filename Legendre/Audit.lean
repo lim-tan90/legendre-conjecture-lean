@@ -445,6 +445,11 @@ import all Legendre.Layer4.FourthMoment.DivisorSquareEuler
 import all Legendre.Layer4.FourthMoment.DivisorSquareRecurrence
 import all Legendre.Layer4.FourthMoment.DivisorSquareScale
 import all Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic
+import all Legendre.Layer4.FourthMoment.XiSignedKernel
+import all Legendre.Layer4.FourthMoment.GaussianStripResidue
+import all Legendre.Layer4.FourthMoment.XiFiniteLeftExpansion
+import all Legendre.Layer4.FourthMoment.XiFiniteLeftMean
+import all Legendre.Layer4.FourthMoment.XiShortPolynomial
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
 import all Legendre.Layer4.ZetaEulerSharpTail
@@ -4342,7 +4347,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.rectangle_analytic_quotient
 #print axioms Legendre.Density.Detector.Smooth.zeta_strip_away_bound
 #print axioms Legendre.Literature.CompensatedDetectorBenchmark._proof_1
-#print axioms Legendre.Literature.CompensatedDetectorBenchmark._proof_2
 #print axioms Legendre.Literature.layer4_compensated_detector_comparator
 #audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_4"
@@ -9392,7 +9396,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.InghamShrinkingStripBenchmark._proof_1
 #print axioms Legendre.Literature.InghamShrinkingStripBenchmark._proof_2
 #print axioms Legendre.Literature.InghamShrinkingStripBenchmark._proof_3
-#print axioms Legendre.Literature.InghamShrinkingStripBenchmark._proof_4
 #print axioms Legendre.Literature.layer4_ingham_shrinking_strip_comparator
 #print axioms Legendre.Literature.layer4_mollified_dyadic_density_comparator
 #print axioms Legendre.Literature.layer4_mollified_finite_energy_density_comparator
@@ -9977,3 +9980,44 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.harmonicDivisorSquare.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_harmonic_divisor_square_fractional_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_harmonic_divisor_square_integer_limit_consumer"
+
+-- Signed contour shift and short divisor-polynomial mean square.
+#print axioms Legendre.Density.GammaBounds.gammaSquareGaussianWeight_signed_bound
+#print axioms Legendre.Literature.XiShortDivisorApproximation._proof_1
+#print axioms Legendre.Literature.XiShortDivisorApproximation._proof_2
+#print axioms Legendre.Literature.layer4_xi_short_divisor_polynomial_comparator
+#print axioms Legendre.Zeta.gaussian_strip_rectangle_limit
+#print axioms Legendre.Zeta.gaussian_strip_vertical_sub_residue
+#print axioms Legendre.Zeta.xiCriticalEnergy._proof_1
+#print axioms Legendre.Zeta.xiCriticalEnergy.eq_1
+#print axioms Legendre.Zeta.xiCriticalPolynomial.eq_1
+#print axioms Legendre.Zeta.xiFiniteSquare_head_subset_mean
+#print axioms Legendre.Zeta.xiFiniteSquare_left_error_mean
+#print axioms Legendre.Zeta.xiMellinKernel_signed_line
+#print axioms Legendre.Zeta.xiSmoothedZetaSquare_short_polynomial_mean
+#print axioms Legendre.Zeta.xiSquareIntegralTerm_sum_left
+#print axioms Legendre.Zeta.xiSquareIntegralTerm_sum_sub_critical_polynomial
+#print axioms Legendre.Zeta.xiSquareKernelWeight_analytic
+#print axioms Legendre.Zeta.xiSquareKernelWeight_signed_bound
+#print axioms Legendre.Zeta.xiSquareKernelWeight_zero
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFiniteLeftExpansion.0.Legendre.Zeta.finiteMellin_norm_left"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFiniteLeftMean.0.Legendre.Zeta.critical_vertical_energy_left_le"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFiniteLeftMean.0.Legendre.Zeta.xiMellinKernel_left_shell"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xiSmoothedZetaSquare_short_polynomial_mean._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._proof_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_norm_add_add_sq_le"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSignedKernel.0.Legendre.Zeta.xi_shift_polynomial_bound_signed"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSignedKernel.0.Legendre.Zeta.xi_shift_polynomial_bound_signed._simp_1_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.subsetPolynomial.eq_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_singleton_residue_mean_consumer"

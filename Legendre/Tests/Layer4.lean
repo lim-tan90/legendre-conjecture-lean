@@ -1893,4 +1893,20 @@ theorem layer4_harmonic_divisor_square_integer_limit_consumer :
     Moment.harmonicDivisorSquare_tendsto_log_four.comp
       (tendsto_natCast_atTop_atTop : Tendsto (fun n : ℕ => (n : ℝ)) atTop atTop)
 
+/-- The first coefficient has residue one and a left-line mean-square saving. -/
+theorem layer4_xi_singleton_residue_mean_consumer :
+    ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 1 ≤ T →
+      (∫ t in Set.Icc (T/2) T, ‖Zeta.xiSquareIntegralTerm ((1/2 : ℂ)+(t : ℂ)*Complex.I) 1-1‖^2) ≤
+      C*(1+T)*√(1/T) := by
+  obtain ⟨C,hC,h⟩ := Zeta.xiFiniteSquare_left_error_mean
+  refine ⟨C,hC,?_⟩
+  intro T hT
+  have he : Finset.Icc (1 : ℕ) 1 = {1} := by decide
+  have hp (t : ℝ) : Moment.subsetPolynomial (Finset.Icc 1 1)
+      (verticalCoefficients Zeta.zetaSquareCoefficient (1/2)) t = 1 := by
+    simp [Moment.subsetPolynomial,exponentialSum,verticalCoefficients,realPhase]
+  have hh := h 1 T hT (Finset.Icc 1 1) (fun _ hn => hn)
+  simp_rw [hp] at hh
+  simpa [he,coefficientEnergy,verticalCoefficients] using hh
+
 end Legendre.Tests

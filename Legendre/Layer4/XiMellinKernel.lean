@@ -97,17 +97,23 @@ theorem gammaReal_analytic_of_re_pos {z : ℂ} (hz : 0 < z.re) : AnalyticAt ℂ 
     (inv_ne_zero (Gammaℝ_ne_zero_of_re_pos hz))
   simpa only [Pi.inv_def,inv_inv] using! h
 
-theorem xiMellinKernel_analytic {s w : ℂ} (hs : s.re = 1/2) (hw : 0 < w.re) :
-    AnalyticAt ℂ (xiMellinKernel s) w := by
-  have hg := (gammaReal_analytic_of_re_pos (z := s+w) (by simp only [add_re]; linarith)).comp
+/-- The normalized numerator is analytic wherever the shifted Gamma factor
+has positive real part. -/
+theorem xiSquareKernelWeight_analytic {s w : ℂ} (h : 0 < (s+w).re) :
+    AnalyticAt ℂ (xiSquareKernelWeight s) w := by
+  have hg := (gammaReal_analytic_of_re_pos h).comp
     (analyticAt_const.add analyticAt_id)
   have hp : AnalyticAt ℂ (fun z : ℂ => (s+z)*(s+z-1)/(s*(s-1))) w :=
     ((analyticAt_const.add analyticAt_id).mul
       ((analyticAt_const.add analyticAt_id).sub analyticAt_const)).div_const
-  have hwn : w ≠ 0 := by intro he; simp [he] at hw
   have hG : AnalyticAt ℂ (fun z : ℂ => (Gammaℝ (s+z)/Gammaℝ s)^2*Complex.exp (z^2)) w :=
     ((hg.div_const (c := Gammaℝ s)).pow 2).mul ((analyticAt_id.pow 2).cexp)
-  exact ((hp.pow 2).mul hG).div analyticAt_id hwn
+  exact (hp.pow 2).mul hG
+
+theorem xiMellinKernel_analytic {s w : ℂ} (hs : s.re = 1/2) (hw : 0 < w.re) :
+    AnalyticAt ℂ (xiMellinKernel s) w := by
+  have hwn : w ≠ 0 := by intro he; simp [he] at hw
+  exact (xiSquareKernelWeight_analytic (by simp only [add_re]; linarith)).div analyticAt_id hwn
 
 theorem xiMellinKernel_strip_bound {s : ℂ} (hs : s.re = 1/2) (c x u : ℝ)
     (hc : 0 < c) (hcx : c ≤ x) (hx : x ≤ 1) :

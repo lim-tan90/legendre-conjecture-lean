@@ -367,7 +367,13 @@ The harmonic divisor-square diagonal also has the exact coefficient
 real cutoff `x≥1`. Ingham’s normalized zeta-integral limit remains open.
 [Diagonal proof and comparator](docs/layer4-sharp-fourth-moment.md#leading-term-of-the-divisor-square-diagonal).
 
-Current validation (2026-11-28) covers **4,431 build jobs**, **9,223 audited theorem declarations**, **417 Lean files** and **246 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+**Short divisor-polynomial approximation (2026-12-02).** A finite ξ-contour
+shift to real part `−1/4` recovers the unsmoothed divisor polynomial
+as its residue. The mean-square error retains the omitted critical
+coefficient energy and a factor `sqrt(M/T)` on the short head.
+[Proof and comparator](docs/layer4-sharp-fourth-moment.md#short-divisor-polynomial-approximation).
+
+Current validation (2026-12-02) covers **4,436 build jobs**, **9,260 audited theorem declarations**, **422 Lean files** and **247 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**

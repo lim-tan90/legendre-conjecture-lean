@@ -111,3 +111,24 @@ at most `3/4`, which lets induction absorb their errors. Ingham’s
 zeta-integral coefficient remains an open refinement.
 [Convolution identity](../Legendre/Layer4/FourthMoment/DivisorSquareEuler.lean)
 [Harmonic convolution estimate](../Legendre/Layer4/FourthMoment/HarmonicFactorTuples.lean)
+
+## Short divisor-polynomial approximation
+
+For a shell `[T/2,T]`, choose integers `1≤M≤T` and `10T≤N≤16T`
+with `log N≥1`. The normalized ξ contour differs from the unsmoothed
+divisor polynomial of length `M` by a mean-square error bounded by
+
+```text
+C T (sqrt(M/T) E(1,M) + E(M+1,N) + (1+log N)³),
+E(a,b) = ∑_{a≤n≤b} d(n)²/n.
+```
+
+Shift the finite head to the line `Re w=−1/4`. Its residue at zero is
+the unsmoothed polynomial. The signed Gamma estimate gives a kernel
+saving `T^(−1/4)`. At real part `1/4`, the squared divisor coefficients
+gain at most `sqrt(M)` against their critical-line values. Together
+these give the displayed `sqrt(M/T)`. The middle range keeps its
+actual energy and the dyadic tail contributes three logarithms. This
+approximates one contour in the exact ξ-square identity.
+[Left contour](../Legendre/Layer4/FourthMoment/XiFiniteLeftExpansion.lean)
+[Mean-square estimate](../Legendre/Layer4/FourthMoment/XiShortPolynomial.lean)
