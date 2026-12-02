@@ -46,18 +46,19 @@ private theorem xi_finite_head_middle (M N : ℕ) (hM : 1 ≤ M) (hMN : M ≤ N)
   rw [he,Finset.sum_union hdisj]
 
 /-- The exact normalized xi contour is close in mean square to a short
-divisor polynomial. The errors are the left-line remainder, the omitted
-critical coefficient energy, and the dyadic tail beyond the height cutoff. -/
-theorem xiSmoothedZetaSquare_short_polynomial_mean :
+divisor polynomial. The bound retains the weighted quarter-line energy of
+the left remainder, the omitted critical energy, and the dyadic tail. -/
+theorem xiSmoothedZetaSquare_short_quarter_mean :
     ∃ C : ℝ, 0 < C ∧ ∀ (M N : ℕ) (T : ℝ), 1 ≤ T → 1 ≤ M → (M : ℝ) ≤ T →
       1 ≤ Real.log N → 10*T ≤ N → (N : ℝ) ≤ 16*T →
       IntegrableOn (fun t : ℝ => ‖xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*I) -
         xiCriticalPolynomial M t‖^2) (Icc (T/2) T) ∧
       (∫ t in Icc (T/2) T, ‖xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*I) -
         xiCriticalPolynomial M t‖^2) ≤
-        C*T*(√((M : ℝ)/T)*xiCriticalEnergy (Finset.Icc 1 M)+
+        C*T*(T^(-(1/2 : ℝ))*coefficientEnergy (Finset.Icc 1 M)
+          (verticalCoefficients zetaSquareCoefficient (1/4))+
           xiCriticalEnergy (Finset.Ioc M N)+(1+Real.log N)^3) := by
-  obtain ⟨CL,hCL,hleft⟩ := xiFiniteSquare_left_error_mean
+  obtain ⟨CL,hCL,hleft⟩ := xiFiniteSquare_left_error_quarter_mean
   obtain ⟨CH,hCH,hmid⟩ := xiFiniteSquare_head_subset_mean
   obtain ⟨CT,hCT,htail⟩ := xiFiniteSquare_tail_assembly
   let C := 51*(CL+CH+CT)
@@ -78,13 +79,13 @@ theorem xiSmoothedZetaSquare_short_polynomial_mean :
     xiSquareIntegralTerm ((1/2 : ℂ)+(t : ℂ)*I) n)-xiCriticalPolynomial M t
   let f := fun t : ℝ => ‖xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*I)-xiCriticalPolynomial M t‖^2
   let g := fun J t => ‖P J t‖^2
-  let L := √((M : ℝ)/T)*xiCriticalEnergy A
+  let L := T^(-(1/2 : ℝ))*coefficientEnergy A (verticalCoefficients zetaSquareCoefficient (1/4))
   let H := xiCriticalEnergy B
   let R := (1+Real.log N)^3
   have hE (S : Finset ℕ) : 0 ≤ xiCriticalEnergy S := by
     unfold xiCriticalEnergy coefficientEnergy
     exact Finset.sum_nonneg fun _ _ => sq_nonneg _
-  have hL : 0 ≤ L := mul_nonneg (Real.sqrt_nonneg _) (hE A)
+  have hL : 0 ≤ L := mul_nonneg (Real.rpow_nonneg hT₀.le _) (Finset.sum_nonneg fun _ _ => sq_nonneg _)
   have hH : 0 ≤ H := hE B
   have hR : 0 ≤ R := by dsimp [R]; exact pow_nonneg (by linarith only [hlog]) _
   have hbound : 0 ≤ C*T*(L+H+R) := by positivity
@@ -135,7 +136,7 @@ theorem xiSmoothedZetaSquare_short_polynomial_mean :
               (∫ t in Iₜ, ‖x t‖^2+‖y t‖^2)+(∫ t in Iₜ, ‖z J t‖^2) := integral_add hxy hzI
           rw [integral_const_mul,hadd,integral_add hxI hyI]
     have hx : (∫ t in Iₜ, ‖x t‖^2) ≤ CL*((M : ℝ)+T)*L := by
-      simpa only [x,L,xiCriticalEnergy,xiCriticalPolynomial,mul_assoc] using
+      simpa only [x,L,xiCriticalPolynomial,mul_assoc] using
         hleft M T hT A (fun _ hn => hn)
     have hy : (∫ t in Iₜ, ‖y t‖^2) ≤ CH*((N : ℝ)+T)*H := hmid N T hT hlog hNlo hNhi B hB
     have hz : (∫ t in Iₜ, ‖z J t‖^2) ≤ CT*((N : ℝ)+T)*R := by
@@ -160,5 +161,27 @@ theorem xiSmoothedZetaSquare_short_polynomial_mean :
       mul_nonneg (mul_nonneg hT₀.le hCT.le) hH]
   exact moment_integral_limit_bound g f (volume.restrict Iₜ) _ hbound hgi (fun _ _ => sq_nonneg _)
     (fun t => (((xiSquare_partial_limit N hN t).sub tendsto_const_nhds).norm).pow 2) hgb
+
+/-- The exact normalized xi contour is close in mean square to a short
+divisor polynomial. The errors are the left-line remainder, the omitted
+critical coefficient energy, and the dyadic tail beyond the height cutoff. -/
+theorem xiSmoothedZetaSquare_short_polynomial_mean :
+    ∃ C : ℝ, 0 < C ∧ ∀ (M N : ℕ) (T : ℝ), 1 ≤ T → 1 ≤ M → (M : ℝ) ≤ T →
+      1 ≤ Real.log N → 10*T ≤ N → (N : ℝ) ≤ 16*T →
+      IntegrableOn (fun t : ℝ => ‖xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*I) -
+        xiCriticalPolynomial M t‖^2) (Icc (T/2) T) ∧
+      (∫ t in Icc (T/2) T, ‖xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*I) -
+        xiCriticalPolynomial M t‖^2) ≤
+        C*T*(√((M : ℝ)/T)*xiCriticalEnergy (Finset.Icc 1 M)+
+          xiCriticalEnergy (Finset.Ioc M N)+(1+Real.log N)^3) := by
+  obtain ⟨C,hC,h⟩ := xiSmoothedZetaSquare_short_quarter_mean
+  refine ⟨C,hC,?_⟩
+  intro M N T hT hM hMT hlog hNlo hNhi
+  obtain ⟨hint,herr⟩ := h M N T hT hM hMT hlog hNlo hNhi
+  refine ⟨hint,herr.trans ?_⟩
+  apply mul_le_mul_of_nonneg_left _ (by positivity)
+  exact add_le_add_left (add_le_add_left
+    (scaled_critical_vertical_energy_left_le M (Finset.Icc 1 M) Subset.rfl T
+      (zero_lt_one.trans_le hT)) _) _
 
 end Legendre.Zeta

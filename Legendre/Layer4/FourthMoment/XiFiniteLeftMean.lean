@@ -46,7 +46,9 @@ private theorem xiMellinKernel_left_shell :
       mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hpow hK.le) (momentGaussian_pos u).le
     _ = _ := by ring
 
-private theorem critical_vertical_energy_left_le (M : ℕ) (S : Finset ℕ)
+/-- Quarter-line coefficient energy is at most the critical energy times the
+square root of the cutoff. -/
+theorem critical_vertical_energy_left_le (M : ℕ) (S : Finset ℕ)
     (hS : S ⊆ Finset.Icc 1 M) :
     coefficientEnergy S (verticalCoefficients zetaSquareCoefficient (1/4)) ≤
       √(M : ℝ)*coefficientEnergy S (verticalCoefficients zetaSquareCoefficient (1/2)) := by
@@ -65,15 +67,29 @@ private theorem critical_vertical_energy_left_le (M : ℕ) (S : Finset ℕ)
       rw [mul_comm,← mul_assoc,Real.mul_self_sqrt hnR.le,mul_comm,div_mul_cancel₀ _ hnR.ne']
     _ ≤ _ := mul_le_mul_of_nonneg_right (Real.sqrt_le_sqrt hnM) (by positivity)
 
+/-- The quarter-line energy with its height factor is bounded by the
+critical-line energy times the square root of the cutoff-to-height ratio. -/
+theorem scaled_critical_vertical_energy_left_le (M : ℕ) (S : Finset ℕ)
+    (hS : S ⊆ Finset.Icc 1 M) (T : ℝ) (hT : 0 < T) :
+    T^(-(1/2 : ℝ))*coefficientEnergy S (verticalCoefficients zetaSquareCoefficient (1/4)) ≤
+      √((M : ℝ)/T)*coefficientEnergy S (verticalCoefficients zetaSquareCoefficient (1/2)) := by
+  have hroot : T^(-(1/2 : ℝ))*√(M : ℝ) = √((M : ℝ)/T) := by
+    rw [Real.rpow_neg hT.le,← Real.sqrt_eq_rpow,Real.sqrt_div (Nat.cast_nonneg M),div_eq_mul_inv,mul_comm]
+  calc
+    _ ≤ T^(-(1/2 : ℝ))*(√(M : ℝ)*coefficientEnergy S
+        (verticalCoefficients zetaSquareCoefficient (1/2))) :=
+      mul_le_mul_of_nonneg_left (critical_vertical_energy_left_le M S hS) (by positivity)
+    _ = _ := by rw [← mul_assoc,hroot]
+
 /-- On a height shell the normalized contour terms are approximated in
-mean square by their critical Dirichlet polynomial. The loss is proportional
-to the square root of the ratio of the polynomial length to the height. -/
-theorem xiFiniteSquare_left_error_mean :
+mean square by their critical Dirichlet polynomial. The error uses the
+quarter-line coefficient energy and a factor of the inverse square root of height. -/
+theorem xiFiniteSquare_left_error_quarter_mean :
     ∃ C : ℝ, 0 < C ∧ ∀ (M : ℕ) (T : ℝ), 1 ≤ T → ∀ S : Finset ℕ, S ⊆ Finset.Icc 1 M →
       (∫ t in Icc (T/2) T, ‖(∑ n ∈ S, xiSquareIntegralTerm ((1/2 : ℂ)+(t : ℂ)*I) n) -
         subsetPolynomial S (verticalCoefficients zetaSquareCoefficient (1/2)) t‖^2) ≤
-          C*((M : ℝ)+T)*(√((M : ℝ)/T))*coefficientEnergy S
-            (verticalCoefficients zetaSquareCoefficient (1/2)) := by
+          C*((M : ℝ)+T)*T^(-(1/2 : ℝ))*coefficientEnergy S
+            (verticalCoefficients zetaSquareCoefficient (1/4)) := by
   obtain ⟨K,hK,hbound⟩ := xiMellinKernel_left_shell
   let G := ∫ u : ℝ, momentGaussian u
   have hG : 0 < G := momentGaussian_integral_pos
@@ -123,21 +139,36 @@ theorem xiFiniteSquare_left_error_mean :
     exact gaussian_subset_mean S a M hS T hT₀.le
   have hlen : 2*T+2*Real.pi*(M : ℝ) ≤ (2+2*Real.pi)*((M : ℝ)+T) := by
     nlinarith [Real.pi_pos,show (0 : ℝ) ≤ M by positivity]
-  have hscale : C^2*√(M : ℝ) = K^2*√((M : ℝ)/T) := by
+  have hscale : C^2 = K^2*T^(-(1/2 : ℝ)) := by
     dsimp only [C]
-    rw [mul_pow,← Real.rpow_mul_natCast hT₀.le,
-      show (-(1/4) : ℝ)*((2 : ℕ) : ℝ) = -(1/2) by norm_num,
-      Real.rpow_neg hT₀.le,← Real.sqrt_eq_rpow,Real.sqrt_div (Nat.cast_nonneg M)]
-    ring
+    rw [mul_pow,← Real.rpow_mul_natCast hT₀.le]
+    norm_num
   apply hp.trans
   calc
     _ ≤ C^2*G*(G*(2*T+2*Real.pi*(M : ℝ))*coefficientEnergy S a) :=
       mul_le_mul_of_nonneg_left hWmean (by positivity)
-    _ ≤ C^2*G*(G*((2+2*Real.pi)*((M : ℝ)+T))*(√(M : ℝ)*coefficientEnergy S b)) := by
+    _ ≤ C^2*G*(G*((2+2*Real.pi)*((M : ℝ)+T))*(coefficientEnergy S a)) := by
       apply mul_le_mul_of_nonneg_left _ (by positivity)
-      exact mul_le_mul (mul_le_mul_of_nonneg_left hlen hG.le)
-        (critical_vertical_energy_left_le M S hS) (Finset.sum_nonneg fun _ _ => sq_nonneg _) (by positivity)
-    _ = _ := by rw [show C^2*G*(G*((2+2*Real.pi)*((M : ℝ)+T))*(√(M : ℝ)*coefficientEnergy S b)) =
-          (C^2*√(M : ℝ))*G^2*(2+2*Real.pi)*((M : ℝ)+T)*coefficientEnergy S b by ring,hscale]; ring
+      exact mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hlen hG.le)
+        (Finset.sum_nonneg fun _ _ => sq_nonneg _)
+    _ = _ := by rw [hscale]; ring
+
+/-- On a height shell the normalized contour terms are approximated in
+mean square by their critical Dirichlet polynomial. The loss is proportional
+to the square root of the ratio of the polynomial length to the height. -/
+theorem xiFiniteSquare_left_error_mean :
+    ∃ C : ℝ, 0 < C ∧ ∀ (M : ℕ) (T : ℝ), 1 ≤ T → ∀ S : Finset ℕ, S ⊆ Finset.Icc 1 M →
+      (∫ t in Icc (T/2) T, ‖(∑ n ∈ S, xiSquareIntegralTerm ((1/2 : ℂ)+(t : ℂ)*I) n) -
+        subsetPolynomial S (verticalCoefficients zetaSquareCoefficient (1/2)) t‖^2) ≤
+          C*((M : ℝ)+T)*(√((M : ℝ)/T))*coefficientEnergy S
+            (verticalCoefficients zetaSquareCoefficient (1/2)) := by
+  obtain ⟨C,hC,h⟩ := xiFiniteSquare_left_error_quarter_mean
+  refine ⟨C,hC,?_⟩
+  intro M T hT S hS
+  have hTp := zero_lt_one.trans_le hT
+  refine (h M T hT S hS).trans ?_
+  simpa only [mul_assoc] using
+    mul_le_mul_of_nonneg_left (scaled_critical_vertical_energy_left_le M S hS T hTp)
+      (show 0 ≤ C*((M : ℝ)+T) by positivity)
 
 end Legendre.Zeta

@@ -45,6 +45,15 @@ def InghamFourthMomentMainTerm : Prop :=
 theorem layer4_ingham_fourth_moment_main_term_comparator : InghamFourthMomentMainTerm :=
   Zeta.zeta_fourth_moment_ingham_limit
 
+/-- Ingham's leading fourth-moment term with the uniform seven-halves log error. -/
+def InghamFourthMomentRemainder : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T →
+    |(∫ t : ℝ in 0..T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)-
+      T*(Real.log T)^4/(2*Real.pi^2)| ≤ C*T*(1+Real.log T)^(7/2 : ℝ)
+
+theorem layer4_ingham_fourth_moment_remainder_comparator : InghamFourthMomentRemainder :=
+  Zeta.zeta_fourth_moment_ingham_remainder
+
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=
   ∃ c C T₀ : ℝ, 0 < c ∧ 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →

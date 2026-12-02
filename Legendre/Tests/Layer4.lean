@@ -1918,6 +1918,14 @@ theorem layer4_ingham_fourth_moment_integer_consumer :
     Zeta.zeta_fourth_moment_ingham_limit.comp
       (tendsto_natCast_atTop_atTop : Tendsto (fun n : ℕ => (n : ℝ)) atTop atTop)
 
+/-- The quantitative fourth-moment bound includes its endpoint at height two. -/
+theorem layer4_ingham_fourth_moment_height_two_consumer :
+    ∃ C : ℝ, 0 < C ∧
+      |(∫ t : ℝ in 0..2, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)-
+        2*(Real.log 2)^4/(2*Real.pi^2)| ≤ 2*C*(1+Real.log 2)^(7/2 : ℝ) := by
+  obtain ⟨C,hC,h⟩ := Zeta.zeta_fourth_moment_ingham_remainder
+  exact ⟨C,hC,by simpa only [mul_comm C (2 : ℝ)] using h 2 le_rfl⟩
+
 open scoped ComplexConjugate in
 /-- The phase at zero is one, so the reflected value is real. -/
 theorem layer4_xi_reflected_at_zero_consumer (M : ℕ) :

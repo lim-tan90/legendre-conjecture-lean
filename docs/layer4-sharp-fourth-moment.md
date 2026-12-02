@@ -1,4 +1,4 @@
-# Ingham’s leading asymptotic for the zeta fourth moment
+# Ingham’s zeta fourth-moment main term and remainder
 
 For every real `T ≥ 2` the same absolute constant `C > 0` satisfies
 
@@ -168,3 +168,35 @@ literal comparator `layer4_ingham_fourth_moment_main_term_comparator`.
    `1/(2π²)`.
    [Shell limit](../Legendre/Layer4/FourthMoment/XiFourthMomentShell.lean)
    [Dyadic continuation](../Legendre/Layer4/FourthMoment/DyadicMomentLimit.lean)
+
+
+## Quantitative remainder
+
+The theorem `Legendre.Zeta.zeta_fourth_moment_ingham_remainder` proves
+that a single absolute constant `C > 0` works at every real `T ≥ 2`:
+
+```text
+|∫₀ᵀ |ζ(1/2 + it)|⁴ dt − T (log T)⁴/(2π²)| ≤ C T (1+log T)^(7/2).
+```
+
+A small fixed proportion of the height gives a polynomial cutoff with
+`log M = log T + O(1)` and a uniform lower bound on the reflected phase
+slope after subtracting any polynomial frequency. The quarter-line
+coefficient energy is `O(√M (1+log M)^3)`. After multiplying by the
+height factor `T^(-1/2)`, the left contour contributes at cubic log
+order. The omitted critical coefficient energy also has cubic log
+order since its endpoints have logarithms within a bounded distance
+of `log T`.
+
+The endpoint Hilbert estimate for an arbitrary coefficient vector
+`a` uses `∑ n |a_n|²` and `(∑ |a_n|)²`. For the critical divisor
+coefficients this gives `O(T (1+log T)^3)` as the diagonal error, and
+the phase estimate bounds the cross integral by `O(T (1+log T)^2)`.
+Cauchy–Schwarz pairs the cubic-log squared approximation error with
+the fourth-log squared norm to give the exponent `7/2` on a shell.
+Successive halving sums the shell errors. The previously proved
+fourth-moment upper bound handles the bounded initial heights.
+
+The literal statement is `InghamFourthMomentRemainder`, witnessed by
+`layer4_ingham_fourth_moment_remainder_comparator`. An independent
+consumer applies the theorem at `T = 2`.

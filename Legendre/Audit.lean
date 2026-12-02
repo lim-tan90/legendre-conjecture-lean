@@ -460,6 +460,12 @@ import all Legendre.Layer4.FourthMoment.MeanSquareComparison
 import all Legendre.Layer4.FourthMoment.XiFourthMomentShell
 import all Legendre.Layer4.FourthMoment.DyadicMomentLimit
 import all Legendre.Layer4.ZetaFourthMomentIngham
+import all Legendre.Layer4.FourthMoment.DivisorDiagonalRemainder
+import all Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy
+import all Legendre.Layer4.FourthMoment.FourthMomentFixedCutoffs
+import all Legendre.Layer4.FourthMoment.XiCriticalCoefficientEstimates
+import all Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder
+import all Legendre.Layer4.ZetaFourthMomentInghamRemainder
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
 import all Legendre.Layer4.ZetaEulerSharpTail
@@ -9384,7 +9390,6 @@ elab "#audit_private_axioms " target:str : command => do
 -- Height-integrated mollified Jensen bounds.
 #print axioms Legendre.Literature.MollifiedVerticalDensityBenchmark._proof_1
 #print axioms Legendre.Literature.MollifiedVerticalDensityBenchmark._proof_2
-#print axioms Legendre.Literature.MollifiedVerticalDensityBenchmark._proof_3
 #print axioms Legendre.Literature.layer4_mollified_vertical_density_comparator
 #print axioms Legendre.Zeta.integral_mollified_circleAverage_le_vertical
 #print axioms Legendre.Zeta.sum_zeta_multiplicity_le_mollified_circle_with_center_error
@@ -9747,14 +9752,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_critical_finite_euler_square_error
 #print axioms Legendre.Zeta.zeta_second_moment_main_term
 #print axioms Legendre.Zeta.zeta_second_moment_tendsto_one
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.critical_half_weight_mul_sqrt"
 #audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_critical_hilbertPhaseSum_le"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_critical_hilbertPhaseSum_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_critical_hilbertPhaseSum_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_critical_hilbertPhaseSum_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_critical_hilbertPhaseSum_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_critical_hilbertPhaseSum_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_critical_hilbertPhaseSum_le._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison"
 #audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_2"
@@ -9999,7 +9997,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.gaussian_strip_rectangle_limit
 #print axioms Legendre.Zeta.gaussian_strip_vertical_sub_residue
 #print axioms Legendre.Zeta.xiCriticalEnergy._proof_1
-#print axioms Legendre.Zeta.xiCriticalEnergy.eq_1
 #print axioms Legendre.Zeta.xiCriticalPolynomial.eq_1
 #print axioms Legendre.Zeta.xiFiniteSquare_head_subset_mean
 #print axioms Legendre.Zeta.xiFiniteSquare_left_error_mean
@@ -10018,9 +10015,7 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFiniteLeftExpansion.0.Legendre.Zeta.finiteMellin_norm_left"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFiniteLeftMean.0.Legendre.Zeta.critical_vertical_energy_left_le"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFiniteLeftMean.0.Legendre.Zeta.xiMellinKernel_left_shell"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xiSmoothedZetaSquare_short_polynomial_mean._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._proof_1_4"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._simp_1_1"
@@ -10089,7 +10084,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_5"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.norm_integral_xiCriticalPhase_mul_polynomial_sq_le._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.realPhase_add_frequency"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.realPhase_hasDerivAt"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.digamma_real_vertical_monotone"
@@ -10128,7 +10122,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_5"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.xi_zeta_square_approx_pointwise"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_critical_energy_scaled_cutoff"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_2"
@@ -10137,9 +10130,47 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_5"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.xiReflectedPolynomial_mean_split"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.zeta_fourth_moment_shell_tendsto._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_fourth_moment_integer_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_reflected_at_zero_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.xiCriticalPhase.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.xiReflectedPolynomial.eq_1"
+
+-- Quantitative Ingham fourth-moment remainder.
+#print axioms Legendre.Density.Moment.sum_divisor_inv_sqrt_le
+#print axioms Legendre.Density.Moment.sum_divisor_square_inv_sqrt_le
+#print axioms Legendre.Density.abs_integral_dirichletPolynomial_sub_diagonal_le_index_energy
+#print axioms Legendre.Density.norm_logarithmic_hilbertPhaseSum_le
+#print axioms Legendre.Literature.InghamFourthMomentRemainder._proof_1
+#print axioms Legendre.Literature.layer4_ingham_fourth_moment_remainder_comparator
+#print axioms Legendre.Zeta.abs_fourth_pow_sub_le
+#print axioms Legendre.Zeta.abs_xiCriticalPolynomial_mean_sub_energy_le
+#print axioms Legendre.Zeta.critical_vertical_energy_left_le
+#print axioms Legendre.Zeta.exists_fourthMoment_fixed_cutoffs
+#print axioms Legendre.Zeta.exists_xiCriticalEnergy_height_remainder
+#print axioms Legendre.Zeta.norm_integral_xiCriticalPhase_mul_polynomial_sq_le_absolute_mass
+#print axioms Legendre.Zeta.norm_integral_xiCriticalPhase_mul_polynomial_sq_log_two
+#print axioms Legendre.Zeta.norm_riemannZeta_critical_sq_sub_reflected_le
+#print axioms Legendre.Zeta.scaled_critical_vertical_energy_left_le
+#print axioms Legendre.Zeta.xiCriticalCoefficients_abs_mass_le
+#print axioms Legendre.Zeta.xiFiniteSquare_left_error_quarter_mean
+#print axioms Legendre.Zeta.xiQuarterEnergy_le
+#print axioms Legendre.Zeta.xiReflectedPolynomial_mean_split
+#print axioms Legendre.Zeta.xiSmoothedZetaSquare_short_quarter_mean
+#print axioms Legendre.Zeta.zeta_fourth_moment_ingham_remainder
+#print axioms Legendre.Zeta.zeta_fourth_moment_shell_ingham_remainder
+#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._proof_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sqrtArithmeticFunction._proof_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sqrtArithmeticFunction_conv_self"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sqrt_div_natCast"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sum_Icc_from_zero_eq_from_one"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.norm_integral_xiCriticalPhase_mul_polynomial_sq_le_absolute_mass._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xiSmoothedZetaSquare_short_quarter_mean._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder.0.Legendre.Zeta.sqrt_scaled_cubic_mul_sqrt_scaled_fourth"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder.0.Legendre.Zeta.zeta_fourth_moment_shell_ingham_remainder._simp_1_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_fourth_moment_height_two_consumer"

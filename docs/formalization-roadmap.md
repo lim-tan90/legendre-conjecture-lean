@@ -656,6 +656,11 @@ The closed-strip exponents are `1/2−2σ/3` for `σ≤1/2` and
 `T log T` with absolute error `O(T)` for all `T≥2`.
 [Statement and proof](layer4-zeta-second-moment.md).
 
+**Critical-line fourth moment (2026-12-02).** Ingham’s principal term is
+`T (log T)^4/(2π²)` with absolute error `O(T (1+log T)^(7/2))` uniformly
+for every `T ≥ 2`.
+[Statement and proof](layer4-sharp-fourth-moment.md#quantitative-remainder).
+
 **Acceptance criteria.**
 
 * a formal definition of `N(σ,T)` and the zero-density exponent;

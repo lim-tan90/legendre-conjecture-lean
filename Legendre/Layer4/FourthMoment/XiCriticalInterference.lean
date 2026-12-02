@@ -55,10 +55,10 @@ theorem norm_integral_xiCriticalPhase_log_phase_le (A B w : ℝ) (hA : 0 < A)
 
 /-- If the short polynomial's largest logarithmic pair lies below the
 Gamma phase slope, its cross integral costs at most length times energy. -/
-theorem norm_integral_xiCriticalPhase_mul_polynomial_sq_le (M : ℕ)
+theorem norm_integral_xiCriticalPhase_mul_polynomial_sq_le_absolute_mass (M : ℕ)
     (T : ℝ) (hT : 0 < T) (hgap : ∀ t ∈ Icc (T/2) T, 1+2*Real.log M ≤ xiCriticalFrequency t) :
     ‖∫ t : ℝ in T/2..T, xiCriticalPhase t*(xiCriticalPolynomial M t)^2‖ ≤
-      2*(M : ℝ)*xiCriticalEnergy (Finset.Icc 1 M) := by
+      2*(∑ n ∈ Finset.Icc 1 M, ‖verticalCoefficients zetaSquareCoefficient (1/2) n‖)^2 := by
   let S := Finset.Icc 1 M
   let a := verticalCoefficients zetaSquareCoefficient (1/2)
   let F := fun n m : ℕ => fun t : ℝ => (a n*a m)*
@@ -116,11 +116,20 @@ theorem norm_integral_xiCriticalPhase_mul_polynomial_sq_le (M : ℕ)
       simp_rw [← Finset.mul_sum]
       rw [← Finset.sum_mul,← Finset.mul_sum]
       ring
-    _ ≤ _ := by
-      have h := sq_sum_le_card_mul_sum_sq (s := S) (f := fun n => ‖a n‖)
-      rw [show S.card = M by simp [S,Nat.card_Icc]] at h
-      exact (mul_le_mul_of_nonneg_left h (by norm_num)).trans_eq (by
-        dsimp only [xiCriticalEnergy,coefficientEnergy]
-        ring)
+
+/-- If the short polynomial's largest logarithmic pair lies below the
+Gamma phase slope, its cross integral costs at most length times energy. -/
+theorem norm_integral_xiCriticalPhase_mul_polynomial_sq_le (M : ℕ)
+    (T : ℝ) (hT : 0 < T) (hgap : ∀ t ∈ Icc (T/2) T, 1+2*Real.log M ≤ xiCriticalFrequency t) :
+    ‖∫ t : ℝ in T/2..T, xiCriticalPhase t*(xiCriticalPolynomial M t)^2‖ ≤
+      2*(M : ℝ)*xiCriticalEnergy (Finset.Icc 1 M) := by
+  refine (norm_integral_xiCriticalPhase_mul_polynomial_sq_le_absolute_mass M T hT hgap).trans ?_
+  let S := Finset.Icc 1 M
+  let a := verticalCoefficients zetaSquareCoefficient (1/2)
+  have h := sq_sum_le_card_mul_sum_sq (s := S) (f := fun n => ‖a n‖)
+  rw [show S.card = M by simp [S,Nat.card_Icc]] at h
+  exact (mul_le_mul_of_nonneg_left h (by norm_num : (0 : ℝ) ≤ 2)).trans_eq (by
+    dsimp only [xiCriticalEnergy,coefficientEnergy]
+    ring)
 
 end Legendre.Zeta

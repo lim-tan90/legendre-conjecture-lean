@@ -79,7 +79,8 @@ theorem tendsto_xiCriticalPolynomial_cross_mean :
   change 2*(M : ℝ)*D/(T*(Real.log T)^4) = 2*((M : ℝ)/T*(D/(Real.log T)^4))
   ring
 
-private theorem xiReflectedPolynomial_mean_split (M : ℕ) {A B : ℝ} (hAB : A ≤ B) :
+/-- The reflected polynomial has two equal diagonals and an explicit phase integral. -/
+theorem xiReflectedPolynomial_mean_split (M : ℕ) {A B : ℝ} (hAB : A ≤ B) :
     (∫ t in Icc A B, ‖xiReflectedPolynomial M t‖^2) =
       2*(∫ t : ℝ in A..B, ‖xiCriticalPolynomial M t‖^2)+
       2*(∫ t : ℝ in A..B, xiCriticalPhase t*(xiCriticalPolynomial M t)^2).re := by

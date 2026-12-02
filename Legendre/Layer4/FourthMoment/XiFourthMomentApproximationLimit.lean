@@ -123,7 +123,8 @@ theorem tendsto_xiSmoothedZetaSquare_short_error :
 noncomputable def xiReflectedPolynomial (M : ℕ) (t : ℝ) : ℂ :=
   xiCriticalPolynomial M t+conj (xiCriticalPhase t)*conj (xiCriticalPolynomial M t)
 
-private theorem xi_zeta_square_approx_pointwise (M : ℕ) (t : ℝ) :
+/-- Multiplication by the unit reflection phase costs at most a factor of four in energy. -/
+theorem norm_riemannZeta_critical_sq_sub_reflected_le (M : ℕ) (t : ℝ) :
     ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)^2-xiReflectedPolynomial M t‖^2 ≤
       4*‖xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*I)-xiCriticalPolynomial M t‖^2 := by
   let s := (1/2 : ℂ)+(t : ℂ)*I
@@ -166,7 +167,7 @@ theorem tendsto_riemannZeta_square_short_error :
     have hf : IntegrableOn (fun t : ℝ =>
         ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)^2-xiReflectedPolynomial M t‖^2) (Icc (T/2) T) :=
       ((zeta_critical_continuous.pow 2).sub hR |>.norm.pow 2).continuousOn.integrableOn_Icc
-    have hh := integral_mono hf (he.const_mul 4) (xi_zeta_square_approx_pointwise M)
+    have hh := integral_mono hf (he.const_mul 4) (norm_riemannZeta_critical_sq_sub_reflected_le M)
     rw [integral_const_mul] at hh
     apply (div_le_div_of_nonneg_right hh (by positivity)).trans_eq
     ring

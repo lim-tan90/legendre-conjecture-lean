@@ -379,7 +379,13 @@ of `|ζ(1/2+it)|⁴` on `[0,T]`, divided by `T (log T)^4`, tends to
 contribution. Their Gamma phase makes the cross term negligible.
 [Proof and literal comparator](docs/layer4-sharp-fourth-moment.md#inghams-leading-asymptotic).
 
-Current validation (2026-12-02) covers **4,446 build jobs**, **9,370 audited theorem declarations**, **432 Lean files** and **249 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+**Ingham’s fourth-moment remainder (2026-12-02).** For every real
+`T ≥ 2`, the integral is `T (log T)^4/(2π²) + O(T (1+log T)^(7/2))`
+with one absolute error constant. A quarter-line coefficient estimate
+and a logarithmic Hilbert bound control the two reflected polynomials.
+[Proof and literal comparator](docs/layer4-sharp-fourth-moment.md#quantitative-remainder).
+
+Current validation (2026-12-02) covers **4,452 build jobs**, **9,393 audited theorem declarations**, **438 Lean files** and **250 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -744,8 +750,8 @@ the Ingham 1940, Huxley and Guth–Maynard zero-density curves are proved.
 Ingham's exact exponent now has a uniform `(log T)^5` factor. The Huxley
 and Guth–Maynard curves and the combined global `30/13` bound allow
 arbitrary positive height losses. All cover `σ∈[1/2,1]`, `T≥2` and
-analytic multiplicities. The sharp fourth-moment bound `O(T log^4 T)`
-holds for every `T≥2`. The nine historical short-interval exponent results
+analytic multiplicities. Ingham’s critical-line fourth moment has the main term `T (log T)^4/(2π²)`
+with uniform error `O(T (1+log T)^(7/2))` for every `T≥2`. The nine historical short-interval exponent results
 below have statement-level formalizations.
 [Ingham density](docs/layer4-ingham-shell-log-five.md#uniform-fifth-log-bound)
 [Fourth-moment proof](docs/layer4-sharp-fourth-moment.md).
@@ -890,6 +896,7 @@ global `30/13` bound.
 | `Legendre.Zeta.zeta_fourth_moment_log_four` / `zeta_fourth_moment_symmetric_log_four` | Critical-line fourth moment `O(T log^4 T)` on `[0,T]` and `[-T,T]` | **proved** for all `T≥2` | [Layer4/ZetaFourthMomentSharp.lean](Legendre/Layer4/ZetaFourthMomentSharp.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_log_four_lower_dyadic` / `zeta_fourth_moment_order` | Lower bound on `[T,2T]` and two-sided order `T log^4 T` on `[0,T]` | **proved** for sufficiently large `T` | [Layer4/ZetaFourthMomentLower.lean](Legendre/Layer4/ZetaFourthMomentLower.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_ingham_limit` | Normalized critical-line fourth moment tends to `1/(2π²)` | **proved** | [Layer4/ZetaFourthMomentIngham.lean](Legendre/Layer4/ZetaFourthMomentIngham.lean) |
+| `Legendre.Zeta.zeta_fourth_moment_ingham_remainder` | Ingham’s main term with error `O(T (1+log T)^(7/2))` for `T ≥ 2` | **proved** | [Layer4/ZetaFourthMomentInghamRemainder.lean](Legendre/Layer4/ZetaFourthMomentInghamRemainder.lean) |
 
 Each row links directly to the exact declaration in the GitHub source; click the
 `Lnn` anchor to jump to that line.
@@ -957,7 +964,7 @@ This table is the roadmap, not a claim that the work is done.
 | 1 | Bertrand's postulate, Chebyshev functions `ψ(x)`, `θ(x)`, elementary prime-counting bounds | historical base case and quantitative intuition | **complete (Nagura)** in **[ExplicitBounds.lean](Legendre/ExplicitBounds.lean)** and **[Nagura.lean](Legendre/Nagura.lean)**: `HasPrimeIn`, prime in `(x,2x]`, Chebyshev `θ` bridge, explicit `θ/ψ/π` bounds, **Nagura's `(x, 6x/5]` for `x ≥ 25`**, and explicit `ψ` bounds; Dusart-type PNT-strength constants remain open |
 | 2 | Riemann zeta: Euler product, analytic continuation, functional equation, zero-free region, argument principle, logarithmic derivative | every zero-density and short-interval theorem starts here | **documented scope complete**: zeta foundations, explicit c=1/2000000 zero-free region (height≥3), local argument principle, global multiplicity-weighted N(T)=O(T log T), truncated Perron with error and audit |
 | 3 | Prime-counting foundations: `π(x)`, `ψ(x)`, partial summation, Perron's formula, truncated explicit formula, PNT with error term | turns zeta information into prime-counting information | **documented scope complete**: half-weighted Perron inversion/error, partial summation, classical ψ/θ/π PNT error terms, a finite multiplicity-weighted zero-sum formula with fixed negative edge, evaluated origin residue and uniform full-contour bound, and sublinear classical-rate prime intervals; [exact uniform formula](docs/perron-uniform-explicit-formula.md) |
-| 4 | Zero-density theory: `N(σ,T)`, Ingham's zero-density estimate, Huxley's `12/5` estimate, large sieve, mean-value estimates for Dirichlet polynomials (including Guth–Maynard-type large-value estimates) | supplies the density input for short intervals | **proved here**: uniform density-exponent convention, near-one count, `O(N)` Dirichlet-polynomial mean-square error from a proved Hilbert inequality; continuous large-value measure, finite additive large sieve, optimized separated samples, actual two-branch zero detection and varying-real-part sample bounds **proved**; **roadmap acceptance complete**: uniform fifth-log Ingham 1940 density and global Huxley `12/5` proved, with actual large-value input; full curved Huxley, Guth–Maynard and global `30/13` are proved; Ingham’s leading fourth-moment coefficient `1/(2π²)` proved. [Density scope](docs/layer4-guth-central-density.md), [moment scope](docs/layer4-sharp-fourth-moment.md) |
+| 4 | Zero-density theory: `N(σ,T)`, Ingham's zero-density estimate, Huxley's `12/5` estimate, large sieve, mean-value estimates for Dirichlet polynomials (including Guth–Maynard-type large-value estimates) | supplies the density input for short intervals | **proved here**: uniform density-exponent convention, near-one count, `O(N)` Dirichlet-polynomial mean-square error from a proved Hilbert inequality; continuous large-value measure, finite additive large sieve, optimized separated samples, actual two-branch zero detection and varying-real-part sample bounds **proved**; **roadmap acceptance complete**: uniform fifth-log Ingham 1940 density and global Huxley `12/5` proved, with actual large-value input; full curved Huxley, Guth–Maynard and global `30/13` are proved; Ingham’s fourth-moment coefficient `1/(2π²)` and error `O(T (1+log T)^(7/2))` proved. [Density scope](docs/layer4-guth-central-density.md), [moment scope](docs/layer4-sharp-fourth-moment.md) |
 | 5 | Short-interval theorems: Ingham 1937, Huxley 1972, weighted zero-density + sieve for Baker–Harman 1996 and Baker–Harman–Pintz 2001 | gives `p_{n+1} - p_n ≪ p_n^{θ+ε}` | **statement level formalized here** in **[Layer5.lean](Legendre/Layer5.lean)**: normalized exponent `+ε`, constant and threshold conventions, interval ↔ gap equivalence, and equivalence to the coarse `Prop`s in **[Conditional.lean L70](Legendre/Conditional.lean#L70)**; the deep proofs are **not in mathlib** |
 | 6 | Explicit/computational layer: interval arithmetic, verified primality certificates, segmented-sieve checker, reflection or `native_decide`-style verified computation | covers the finite range `n ≤ 7.05 × 10¹³` (and the older `n ≤ 2 × 10⁹` record) | **not formalized**; the published computation is external |
 | 7 | Sieve theory for almost primes: sieve weights, Chen's `P₂` theorem, `P_k` estimates, Buchstab/linear sieve | formalizes the almost-prime route (`P₄` for all `n`, `P₂` eventually) | mathlib has `Nat.IsAtMostAlmostPrime` and `Ω`; **no sieve theory**; `P₁` equivalence in **[Conditional.lean L190](Legendre/Conditional.lean#L190)** |
