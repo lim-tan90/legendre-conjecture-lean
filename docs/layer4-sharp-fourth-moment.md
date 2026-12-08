@@ -200,3 +200,25 @@ fourth-moment upper bound handles the bounded initial heights.
 The literal statement is `InghamFourthMomentRemainder`, witnessed by
 `layer4_ingham_fourth_moment_remainder_comparator`. An independent
 consumer applies the theorem at `T = 2`.
+
+
+## Moving intervals
+
+For `T ≥ 2` and every `0 ≤ H ≤ T`,
+`Legendre.Zeta.zeta_fourth_moment_short_interval_remainder` proves
+
+```text
+∫_T^(T+H) |ζ(1/2 + it)|⁴ dt = H (log T)⁴/(2π²) + O(T (1+log T)^(7/2)).
+```
+
+The proof subtracts the two cumulative integrals and uses
+`0 ≤ log(T+H)−log T ≤ H/T`. Replacing the difference of the cumulative main
+terms by `H (log T)^4/(2π²)` costs `O(H (1+log T)^3)`.
+For positive lengths the normalized error is `O((T/H)/√log T)` whenever
+`log T ≥ 1`. It tends to zero for any moving window with
+`(T/H)/√log T → 0`, in particular when `H ≥ T/(log T)^(1/2−ε)`
+eventually for fixed `ε > 0`.
+
+The literal comparison is `InghamFourthMomentShortInterval`, proved by
+`layer4_fourth_moment_short_interval_comparator`. An independent consumer
+uses `H = T/(log T)^(1/4)`.

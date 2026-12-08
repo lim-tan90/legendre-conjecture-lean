@@ -466,6 +466,7 @@ import all Legendre.Layer4.FourthMoment.FourthMomentFixedCutoffs
 import all Legendre.Layer4.FourthMoment.XiCriticalCoefficientEstimates
 import all Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder
 import all Legendre.Layer4.ZetaFourthMomentInghamRemainder
+import all Legendre.Layer4.ZetaFourthMomentShortInterval
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
 import all Legendre.Layer4.ZetaEulerSharpTail
@@ -10174,3 +10175,19 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder.0.Legendre.Zeta.sqrt_scaled_cubic_mul_sqrt_scaled_fourth"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder.0.Legendre.Zeta.zeta_fourth_moment_shell_ingham_remainder._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_fourth_moment_height_two_consumer"
+
+-- Fourth moment on moving intervals.
+#print axioms Legendre.Literature.layer4_fourth_moment_short_interval_comparator
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_short_interval
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_short_interval_log_window
+#print axioms Legendre.Zeta.zeta_fourth_moment_short_interval_relative_error
+#print axioms Legendre.Zeta.zeta_fourth_moment_short_interval_remainder
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.rpow_seven_halves_le_of_le_double"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_7"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_log_quarter_window_consumer"

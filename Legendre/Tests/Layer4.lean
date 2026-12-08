@@ -1926,6 +1926,18 @@ theorem layer4_ingham_fourth_moment_height_two_consumer :
   obtain ⟨C,hC,h⟩ := Zeta.zeta_fourth_moment_ingham_remainder
   exact ⟨C,hC,by simpa only [mul_comm C (2 : ℝ)] using h 2 le_rfl⟩
 
+/-- An explicit shrinking relative window retains the exact fourth-moment coefficient. -/
+theorem layer4_fourth_moment_log_quarter_window_consumer :
+    let H := fun T : ℝ => T/(Real.log T)^(1/4 : ℝ)
+    Tendsto (fun T : ℝ => (∫ t : ℝ in T..T+H T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/
+      (H T*(Real.log T)^4)) atTop (𝓝 (1/(2*Real.pi^2))) := by
+  dsimp only
+  apply Zeta.tendsto_zeta_fourth_moment_short_interval_log_window (ε := 1/4) (by norm_num)
+  filter_upwards [eventually_ge_atTop (0 : ℝ),Real.tendsto_log_atTop.eventually_ge_atTop 1]
+    with T hT hlog
+  rw [show (1/2 : ℝ)-1/4 = 1/4 by norm_num]
+  exact ⟨le_rfl,div_le_self hT (Real.one_le_rpow hlog (by norm_num))⟩
+
 open scoped ComplexConjugate in
 /-- The phase at zero is one, so the reflected value is real. -/
 theorem layer4_xi_reflected_at_zero_consumer (M : ℕ) :

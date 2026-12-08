@@ -385,7 +385,13 @@ with one absolute error constant. A quarter-line coefficient estimate
 and a logarithmic Hilbert bound control the two reflected polynomials.
 [Proof and literal comparator](docs/layer4-sharp-fourth-moment.md#quantitative-remainder).
 
-Current validation (2026-12-02) covers **4,452 build jobs**, **9,393 audited theorem declarations**, **438 Lean files** and **250 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+**Fourth moment on moving intervals (2026-12-08).** The integral on
+`[T,T+H]` has main term `H (log T)^4/(2π²)` with the same absolute
+error order `O(T (1+log T)^(7/2))` for all `0 ≤ H ≤ T`. The exact
+coefficient follows uniformly when `H ≥ T/(log T)^(1/2−ε)` for any fixed
+`ε > 0`. [Proof and comparator](docs/layer4-sharp-fourth-moment.md#moving-intervals).
+
+Current validation (2026-12-08) covers **4,453 build jobs**, **9,407 audited theorem declarations**, **439 Lean files** and **251 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -897,6 +903,7 @@ global `30/13` bound.
 | `Legendre.Zeta.zeta_fourth_moment_log_four_lower_dyadic` / `zeta_fourth_moment_order` | Lower bound on `[T,2T]` and two-sided order `T log^4 T` on `[0,T]` | **proved** for sufficiently large `T` | [Layer4/ZetaFourthMomentLower.lean](Legendre/Layer4/ZetaFourthMomentLower.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_ingham_limit` | Normalized critical-line fourth moment tends to `1/(2π²)` | **proved** | [Layer4/ZetaFourthMomentIngham.lean](Legendre/Layer4/ZetaFourthMomentIngham.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_ingham_remainder` | Ingham’s main term with error `O(T (1+log T)^(7/2))` for `T ≥ 2` | **proved** | [Layer4/ZetaFourthMomentInghamRemainder.lean](Legendre/Layer4/ZetaFourthMomentInghamRemainder.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_short_interval_log_window` | Exact fourth-moment coefficient on `[T,T+H]` down to `H ≥ T/(log T)^(1/2−ε)` | **proved** | [Layer4/ZetaFourthMomentShortInterval.lean](Legendre/Layer4/ZetaFourthMomentShortInterval.lean) |
 
 Each row links directly to the exact declaration in the GitHub source; click the
 `Lnn` anchor to jump to that line.

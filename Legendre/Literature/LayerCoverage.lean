@@ -54,6 +54,17 @@ def InghamFourthMomentRemainder : Prop :=
 theorem layer4_ingham_fourth_moment_remainder_comparator : InghamFourthMomentRemainder :=
   Zeta.zeta_fourth_moment_ingham_remainder
 
+/-- The exact leading coefficient on moving critical-line intervals at a
+fixed logarithmic margin above the remainder scale. -/
+def InghamFourthMomentShortInterval : Prop :=
+  ∀ (H : ℝ → ℝ) (ε : ℝ), 0 < ε →
+    (∀ᶠ T : ℝ in atTop, T/(Real.log T)^(1/2-ε) ≤ H T ∧ H T ≤ T) →
+    Tendsto (fun T : ℝ => (∫ t : ℝ in T..T+H T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/
+      (H T*(Real.log T)^4)) atTop (𝓝 (1/(2*Real.pi^2)))
+
+theorem layer4_fourth_moment_short_interval_comparator : InghamFourthMomentShortInterval :=
+  fun _ _ => Zeta.tendsto_zeta_fourth_moment_short_interval_log_window
+
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=
   ∃ c C T₀ : ℝ, 0 < c ∧ 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →
