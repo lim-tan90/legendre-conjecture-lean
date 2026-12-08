@@ -222,3 +222,27 @@ eventually for fixed `ε > 0`.
 The literal comparison is `InghamFourthMomentShortInterval`, proved by
 `layer4_fourth_moment_short_interval_comparator`. An independent consumer
 uses `H = T/(log T)^(1/4)`.
+
+
+## Large values on moving intervals
+
+Write `V(T,H)` for the Lebesgue measure of the ordinates in `[T,T+H]`
+with `|ζ(1/2+it)|² ≥ (log T)/4`. For `T ≥ 2`, `log T ≥ 1`,
+and `D T ≤ H log T` with `H ≤ T`, the theorem
+`zeta_short_interval_large_value_measure_bound` proves
+
+```text
+H² ≤ K V(T,H) (H (log T)² + T (log T)^(3/2))
+```
+
+with absolute constants `K,D>0`. The local second moment is
+`H log T + O(T)`. Subtracting the threshold times the length leaves a
+surplus of at least `H log T/2` under the length condition. Cauchy–Schwarz
+bounds the square of that surplus by the measure of the superlevel set times
+the local fourth moment.
+
+For all sufficiently large `T`, the length condition holds whenever
+`T/√log T ≤ H ≤ T`. The first term in the parentheses then bounds the
+second, yielding `V(T,H) ≥ c H/(log T)^2`. The literal comparator is
+`ZetaShortIntervalLargeValuesBenchmark`. An independent consumer extracts
+an actual large value on every sufficiently high dyadic interval.

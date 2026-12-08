@@ -65,6 +65,17 @@ def InghamFourthMomentShortInterval : Prop :=
 theorem layer4_fourth_moment_short_interval_comparator : InghamFourthMomentShortInterval :=
   fun _ _ => Zeta.tendsto_zeta_fourth_moment_short_interval_log_window
 
+/-- A measure bound for large critical-line values in moving intervals. -/
+def ZetaShortIntervalLargeValuesBenchmark : Prop :=
+  ∃ c T₀ : ℝ, 0 < c ∧ 2 ≤ T₀ ∧ ∀ T H : ℝ, T₀ ≤ T →
+    T/√(Real.log T) ≤ H → H ≤ T →
+    c*H/(Real.log T)^2 ≤
+      volume.real {t ∈ Icc T (T+H) |
+        Real.log T/4 ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2}
+
+theorem layer4_short_interval_large_values_comparator : ZetaShortIntervalLargeValuesBenchmark :=
+  Zeta.zeta_short_interval_large_value_measure_log_window
+
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=
   ∃ c C T₀ : ℝ, 0 < c ∧ 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →

@@ -309,7 +309,14 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 `H ≥ T/(log T)^(1/2−ε)`，就保留精确渐近系数。
 [证明与比较器](docs/layer4-sharp-fourth-moment.md#moving-intervals)。
 
-当前验证（2026-12-08）包括 **4,453 项构建**、**9,407 个定理的公理审计**、**439 个 Lean 文件**和 **251 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+**移动区间上的 ζ 大值（2026-12-08）。** 当 `T` 充分大且
+`T/√log T ≤ H ≤ T` 时，`[T,T+H]` 内满足
+`|ζ(1/2+it)|² ≥ (log T)/4` 的点集测度至少为 `c H/(log T)^2`，
+其中 `c > 0` 为绝对常数。二阶矩和四阶矩给出的完整下界可用于
+`T/log T` 量级的区间。
+[证明与比较器](docs/layer4-sharp-fourth-moment.md#large-values-on-moving-intervals)。
+
+当前验证（2026-12-08）包括 **4,454 项构建**、**9,426 个定理的公理审计**、**440 个 Lean 文件**和 **252 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
@@ -731,6 +738,7 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 | `Legendre.Zeta.zeta_fourth_moment_ingham_limit` | 临界线四阶矩归一化后趋于 `1/(2π²)` | **已证明** | [Layer4/ZetaFourthMomentIngham.lean](Legendre/Layer4/ZetaFourthMomentIngham.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_ingham_remainder` | Ingham 主项及对 `T ≥ 2` 成立的统一误差 `O(T (1+log T)^(7/2))` | **已证明** | [Layer4/ZetaFourthMomentInghamRemainder.lean](Legendre/Layer4/ZetaFourthMomentInghamRemainder.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_short_interval_log_window` | `[T,T+H]` 上的精确四阶矩系数，覆盖 `H ≥ T/(log T)^(1/2−ε)` | **已证明** | [Layer4/ZetaFourthMomentShortInterval.lean](Legendre/Layer4/ZetaFourthMomentShortInterval.lean) |
+| `Legendre.Zeta.zeta_short_interval_large_value_measure_log_window` | 超过平方阈值 `(log T)/4` 的点集测度至少为 `c H/(log T)^2` | **已证明** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
 
 每一行都直接链接到 GitHub 源码中的精确声明；点击 `Lnn` 锚点即可跳到对应行。
 

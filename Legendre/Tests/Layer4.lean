@@ -1938,6 +1938,26 @@ theorem layer4_fourth_moment_log_quarter_window_consumer :
   rw [show (1/2 : ℝ)-1/4 = 1/4 by norm_num]
   exact ⟨le_rfl,div_le_self hT (Real.one_le_rpow hlog (by norm_num))⟩
 
+/-- The positive measure bound gives an actual large zeta value on each high dyadic interval. -/
+theorem layer4_large_zeta_value_on_dyadic_interval_consumer :
+    ∀ᶠ T : ℝ in atTop, ∃ t ∈ Set.Icc T (2*T),
+      Real.log T/4 ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2 := by
+  obtain ⟨c,T₀,hc,hT₀,h⟩ := Zeta.zeta_short_interval_large_value_measure_log_window
+  filter_upwards [eventually_ge_atTop T₀,Real.tendsto_log_atTop.eventually_ge_atTop 1] with T hT hL
+  have hTp : 0 < T := by linarith only [hT₀.trans hT]
+  have hroot : 1 ≤ √(Real.log T) := by simpa only [Real.sqrt_one] using Real.sqrt_le_sqrt hL
+  have hv := h T T hT (div_le_self hTp.le hroot) le_rfl
+  have hvp : 0 < Zeta.zetaShortIntervalLargeValueMeasure T T :=
+    (show 0 < c*T/(Real.log T)^2 by positivity).trans_le hv
+  have hs : {t ∈ Set.Icc T (T+T) | Real.log T/4 ≤
+      ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2}.Nonempty := by
+    apply Set.nonempty_iff_ne_empty.2
+    intro he
+    rw [Zeta.zetaShortIntervalLargeValueMeasure,he,measureReal_empty] at hvp
+    exact (lt_irrefl (0 : ℝ)) hvp
+  obtain ⟨t,ht,hv⟩ := hs
+  exact ⟨t,by simpa only [two_mul] using ht,hv⟩
+
 open scoped ComplexConjugate in
 /-- The phase at zero is one, so the reflected value is real. -/
 theorem layer4_xi_reflected_at_zero_consumer (M : ℕ) :

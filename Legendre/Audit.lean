@@ -467,6 +467,7 @@ import all Legendre.Layer4.FourthMoment.XiCriticalCoefficientEstimates
 import all Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder
 import all Legendre.Layer4.ZetaFourthMomentInghamRemainder
 import all Legendre.Layer4.ZetaFourthMomentShortInterval
+import all Legendre.Layer4.ZetaShortIntervalLargeValues
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
 import all Legendre.Layer4.ZetaEulerSharpTail
@@ -9927,7 +9928,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.sum_harmonic_convolution
 #print axioms Legendre.Density.Moment.sum_inv_square_from_two_le
 #print axioms Legendre.Density.Moment.zeta_pow_four_eq_divisorCountSquare_mul_positiveSquareIndicator
-#print axioms Legendre.Literature.HarmonicDivisorSquareMainTerm._proof_1
 #print axioms Legendre.Literature.layer4_harmonic_divisor_square_main_term_comparator
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le._proof_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le._proof_1_5"
@@ -10191,3 +10191,25 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_log_quarter_window_consumer"
+
+-- Large critical-line values on moving intervals.
+#print axioms Legendre.Density.sq_integral_sub_threshold_le_measure_mul_integral_sq
+#print axioms Legendre.Literature.ZetaShortIntervalLargeValuesBenchmark._proof_1
+#print axioms Legendre.Literature.layer4_short_interval_large_values_comparator
+#print axioms Legendre.Zeta.zetaShortIntervalLargeValueMeasure._proof_1
+#print axioms Legendre.Zeta.zetaShortIntervalLargeValueMeasure._proof_2
+#print axioms Legendre.Zeta.zeta_second_moment_short_interval_remainder
+#print axioms Legendre.Zeta.zeta_short_interval_large_value_measure_bound
+#print axioms Legendre.Zeta.zeta_short_interval_large_value_measure_log_window
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Density.sq_integral_sub_threshold_le_measure_mul_integral_sq._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Density.sq_integral_sub_threshold_le_measure_mul_integral_sq._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_short_interval_large_value_measure_bound._simp_1_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_large_zeta_value_on_dyadic_interval_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.zetaShortIntervalLargeValueMeasure.eq_1"
