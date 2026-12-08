@@ -4,7 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
 public import Legendre.Layer4.FourthMoment.XiCriticalReflection
-public import Legendre.GammaBounds.GammaNormDerivative
+public import Legendre.GammaBounds.GammaRealVerticalDerivative
 public import Mathlib.Analysis.Calculus.Deriv.Star
 
 @[expose] public section
@@ -17,53 +17,14 @@ open scoped ComplexConjugate
 noncomputable def xiCriticalFrequency (t : ℝ) : ℝ :=
   2*((Complex.digamma (((1/2 : ℂ)+(t : ℂ)*I)/2)).re-Real.log Real.pi)
 
-private theorem gammaReal_critical_hasDerivAt (t : ℝ) :
-    let s := (1/2 : ℂ)+(t : ℂ)*I
-    HasDerivAt (fun y : ℝ => Gammaℝ ((1/2 : ℂ)+(y : ℂ)*I))
-      ((I/2)*(Complex.digamma (s/2)-(Real.log Real.pi : ℂ))*Gammaℝ s) t := by
-  dsimp only
-  let s := fun y : ℝ => (1/2 : ℂ)+(y : ℂ)*I
-  let p := fun y : ℝ => (Real.pi : ℂ)^(-s y/2)
-  let g := fun y : ℝ => Gamma (s y/2)
-  have hs : HasDerivAt s I t := by
-    simpa only [s,id_eq,one_mul,ofReal_one] using
-      (((hasDerivAt_id t).ofReal_comp).mul_const I).const_add (1/2 : ℂ)
-  have hpos : 0 < (s t/2).re := by norm_num [s]
-  have hg₀ : Gamma (s t/2) ≠ 0 := Gamma_ne_zero_of_re_pos hpos
-  have hdig : deriv Gamma (s t/2) = Complex.digamma (s t/2)*Gamma (s t/2) := by
-    rw [digamma_def,logDeriv_apply]
-    exact (div_mul_cancel₀ _ hg₀).symm
-  have hg : HasDerivAt g ((I/2)*Complex.digamma (s t/2)*g t) t := by
-    have h := (Density.GammaBounds.gamma_differentiableAt_pos hpos).hasDerivAt.scomp t (hs.div_const 2)
-    convert h using 1
-    · rfl
-    · dsimp only [g,Function.comp_apply]
-      rw [hdig,smul_eq_mul]
-      ring
-  have hp : HasDerivAt p (-(I/2)*(Real.log Real.pi : ℂ)*p t) t := by
-    let L := Complex.log (Real.pi : ℂ)
-    have h := (((hs.neg.div_const (2 : ℂ)).const_mul L).cexp)
-    have hL : L = (Real.log Real.pi : ℂ) := (Complex.ofReal_log Real.pi_pos.le).symm
-    have he : p = fun y : ℝ => Complex.exp (L*(-s y/2)) := by
-      funext y
-      exact cpow_def_of_ne_zero (ofReal_ne_zero.mpr Real.pi_ne_zero) _
-    rw [he]
-    simp only [Pi.neg_apply] at h
-    convert h using 1
-    rw [hL]
-    ring
-  change HasDerivAt (fun y : ℝ => p y*g y)
-    ((I/2)*(Complex.digamma (s t/2)-(Real.log Real.pi : ℂ))*(p t*g t)) t
-  convert hp.mul hg using 1
-  ring
-
 /-- The actual unit Gamma reflection satisfies the phase differential equation. -/
 theorem xiCriticalPhase_hasDerivAt (t : ℝ) :
     HasDerivAt xiCriticalPhase (I*(xiCriticalFrequency t : ℂ)*xiCriticalPhase t) t := by
   let g := fun y : ℝ => Gammaℝ ((1/2 : ℂ)+(y : ℂ)*I)
   let z := ((1/2 : ℂ)+(t : ℂ)*I)/2
   let d := (I/2)*(Complex.digamma z-(Real.log Real.pi : ℂ))
-  have hg : HasDerivAt g (d*g t) t := gammaReal_critical_hasDerivAt t
+  have hg : HasDerivAt g (d*g t) t :=
+    Density.GammaBounds.gammaReal_vertical_hasDerivAt (by norm_num : 0 < (1/2 : ℂ).re) t
   have hG : g t ≠ 0 := Gammaℝ_ne_zero_of_re_pos (by norm_num)
   have hGc : conj (g t) ≠ 0 := fun h => hG (by simpa using congrArg conj h)
   have hcg : HasDerivAt (fun y : ℝ => conj (g y)) (conj d*conj (g t)) t := by

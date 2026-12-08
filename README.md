@@ -411,7 +411,14 @@ fixed `δ > 0`. They occupy at most `2(log T)^(δ−2)` of the interval,
 which tends to zero for `δ < 2`.
 [Proof and comparator](docs/layer4-sharp-fourth-moment.md#concentration-of-the-fourth-moment).
 
-Current validation (2026-12-08) covers **4,456 build jobs**, **9,453 audited theorem declarations**, **442 Lean files** and **254 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+**Height derivative of the ξ Mellin kernel (2026-12-08).** The
+normalized kernel on `−1/4 ≤ Re w ≤ 1`, `w ≠ 0`, gains a factor
+`1/(1+|t|)` when differentiated in critical-line height. Its endpoint
+and total variation on `[T/2,T]` retain the signed contour power
+`T^Re w`, allowing integration against a bounded complex primitive.
+[Proof and comparator](docs/layer4-sharp-fourth-moment.md#height-variation-of-the-mellin-kernel).
+
+Current validation (2026-12-08) covers **4,460 build jobs**, **9,506 audited theorem declarations**, **446 Lean files** and **255 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -927,6 +934,7 @@ global `30/13` bound.
 | `Legendre.Zeta.zeta_short_interval_large_value_measure_log_window` | Measure at least `c H/(log T)^2` above the squared-norm threshold `(log T)/4` | **proved** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval` | Rescaled fourth-moment density `1/(2π²)` against every continuous weight | **proved** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power` | Exact fourth-moment coefficient above the squared-norm threshold `(log T)^(3−δ)` | **proved** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
+| `Legendre.Zeta.xiMellinKernel_vertical_deriv_bound` | Signed contour power with one inverse-height factor in the kernel derivative | **proved** | [Layer4/FourthMoment/XiMellinKernelDerivative.lean](Legendre/Layer4/FourthMoment/XiMellinKernelDerivative.lean) |
 
 Each row links directly to the exact declaration in the GitHub source; click the
 `Lnn` anchor to jump to that line.

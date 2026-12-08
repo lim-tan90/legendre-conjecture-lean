@@ -2019,6 +2019,19 @@ theorem layer4_fourth_moment_thin_set_consumer {H : ℝ → ℝ}
         show (1 : ℝ)-2= -1 by norm_num,Real.rpow_neg_one,← div_eq_mul_inv] using
       Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le 1 hH hSize
 
+/-- The derivative saves an inverse height on the imaginary contour
+away from the origin, where the real part of the contour point is zero. -/
+theorem layer4_xi_imaginary_axis_kernel_derivative_consumer :
+    ∃ C : ℝ, 0 < C ∧ ∀ t : ℝ,
+      ‖deriv (fun y : ℝ => Zeta.xiMellinKernel ((1/2 : ℂ)+(y : ℂ)*Complex.I) Complex.I) t‖ ≤
+        C/(1+|t|) := by
+  obtain ⟨C,hC,h⟩ := Zeta.xiMellinKernel_vertical_deriv_bound
+  have hG := Moment.momentGaussian_pos 1
+  refine ⟨C*Moment.momentGaussian 1,mul_pos hC hG,fun t => ?_⟩
+  have he := h t 0 1 (by norm_num) (by norm_num) (by simp)
+  simpa only [Complex.ofReal_zero,Complex.ofReal_one,one_mul,zero_add,Real.rpow_zero,
+    mul_one,div_mul_eq_mul_div] using he
+
 open scoped ComplexConjugate in
 /-- The phase at zero is one, so the reflected value is real. -/
 theorem layer4_xi_reflected_at_zero_consumer (M : ℕ) :

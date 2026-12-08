@@ -328,7 +328,13 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 该点集占区间的比例至多为 `2(log T)^(δ−2)`，在 `δ < 2` 时趋于零。
 [证明与比较器](docs/layer4-sharp-fourth-moment.md#concentration-of-the-fourth-moment)。
 
-当前验证（2026-12-08）包括 **4,456 项构建**、**9,453 个定理的公理审计**、**442 个 Lean 文件**和 **254 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+**ξ Mellin 核的高度导数（2026-12-08）。** 在
+`−1/4 ≤ Re w ≤ 1`、`w ≠ 0` 的轮廓上，归一化核沿临界线高度求导后
+多一个 `1/(1+|t|)` 因子。`[T/2,T]` 上的端点值和全变差仍保留
+轮廓幂次 `T^Re w`，可用于对原函数有界的复值被积函数做带权积分。
+[证明与比较器](docs/layer4-sharp-fourth-moment.md#height-variation-of-the-mellin-kernel)。
+
+当前验证（2026-12-08）包括 **4,460 项构建**、**9,506 个定理的公理审计**、**446 个 Lean 文件**和 **255 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
@@ -753,6 +759,7 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 | `Legendre.Zeta.zeta_short_interval_large_value_measure_log_window` | 超过平方阈值 `(log T)/4` 的点集测度至少为 `c H/(log T)^2` | **已证明** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval` | 缩放后的四阶矩对任意连续权重收敛到密度 `1/(2π²)` | **已证明** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power` | 平方阈值 `(log T)^(3−δ)` 以上保留精确四阶矩系数 | **已证明** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
+| `Legendre.Zeta.xiMellinKernel_vertical_deriv_bound` | 保留带符号的轮廓幂次，核的导数额外衰减一个高度因子 | **已证明** | [Layer4/FourthMoment/XiMellinKernelDerivative.lean](Legendre/Layer4/FourthMoment/XiMellinKernelDerivative.lean) |
 
 每一行都直接链接到 GitHub 源码中的精确声明；点击 `Lnn` 锚点即可跳到对应行。
 

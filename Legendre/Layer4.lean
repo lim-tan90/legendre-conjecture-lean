@@ -33,6 +33,7 @@ public import Legendre.Layer4.ZetaFourthMomentShortInterval
 public import Legendre.Layer4.ZetaFourthMomentWindowWeights
 public import Legendre.Layer4.ZetaShortIntervalLargeValues
 public import Legendre.Layer4.ZetaFourthMomentConcentration
+public import Legendre.Layer4.FourthMoment.XiMellinKernelDerivative
 public import Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic
 public import Legendre.Layer4.FourthMoment.XiShortPolynomial
 public import Legendre.Layer4.DetectorIntegral

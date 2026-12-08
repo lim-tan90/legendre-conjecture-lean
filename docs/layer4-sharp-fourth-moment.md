@@ -290,3 +290,27 @@ independent consumer specializes to `δ = 1`.
 The ratio of the full fourth and second moments also guarantees an ordinate
 with squared norm at least `c (log T)^3` in every sufficiently high
 admissible moving interval, for each `0 < c < 1/(2π²)`.
+
+
+## Height variation of the Mellin kernel
+
+For `−1/4 ≤ c ≤ 1` and `w = c+iu ≠ 0`, write `k(t)` for the
+normalized ξ Mellin kernel at `s = 1/2+it` with contour point `w`.
+An absolute constant bounds the derivative by
+
+```text
+|k'(t)| ≤ C (|t|/2+2)^c exp(−u²/4)/(1+|t|).
+```
+
+The derivative of the Gamma quotient is controlled by the difference
+of two digamma values. Subtracting their convergent series gives
+resolvent products and an inverse-height bound. Differentiating the
+polynomial factor remains uniform even when a shifted numerator
+vanishes. Gaussian decay absorbs the remaining polynomial in `u`.
+
+For `c ≠ 0`, the endpoint norm plus the total variation on
+`[T/2,T]` is `O(T^c exp(−u²/4)/|c|)`, uniformly for `T ≥ 1`.
+This bounds pairing with any continuous complex function by the same
+factor times the supremum of its primitive from `T/2`. The literal
+derivative comparison is `XiMellinKernelHeightDerivativeBenchmark`,
+and the independent consumer evaluates the derivative at `w = i`.

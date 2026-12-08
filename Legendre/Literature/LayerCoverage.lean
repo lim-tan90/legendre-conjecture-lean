@@ -107,6 +107,17 @@ theorem layer4_fourth_moment_concentration_comparator : ZetaFourthMomentConcentr
     Zeta.tendsto_zeta_fourth_moment_above_log_power hδ hH hLength,
     Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le δ hH hLength⟩
 
+/-- A height derivative for the signed normalized Mellin kernel. -/
+def XiMellinKernelHeightDerivativeBenchmark : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ t c u : ℝ, -(1/4 : ℝ) ≤ c → c ≤ 1 →
+    ((c : ℂ)+(u : ℂ)*Complex.I) ≠ 0 →
+    ‖deriv (fun y : ℝ => Zeta.xiMellinKernel ((1/2 : ℂ)+(y : ℂ)*Complex.I)
+        ((c : ℂ)+(u : ℂ)*Complex.I)) t‖ ≤
+      C*(|t|/2+2)^c/(1+|t|)*Real.exp (-(u^2)/4)
+
+theorem layer4_xi_mellin_height_derivative_comparator : XiMellinKernelHeightDerivativeBenchmark :=
+  Zeta.xiMellinKernel_vertical_deriv_bound
+
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=
   ∃ c C T₀ : ℝ, 0 < c ∧ 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →

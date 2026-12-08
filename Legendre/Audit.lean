@@ -469,6 +469,10 @@ import all Legendre.Layer4.ZetaFourthMomentInghamRemainder
 import all Legendre.Layer4.ZetaFourthMomentShortInterval
 import all Legendre.Layer4.ZetaFourthMomentWindowWeights
 import all Legendre.Layer4.ZetaFourthMomentConcentration
+import all Legendre.GammaBounds.DigammaVerticalDifference
+import all Legendre.GammaBounds.GammaRealVerticalDerivative
+import all Legendre.Layer4.FourthMoment.WeightedPrimitive
+import all Legendre.Layer4.FourthMoment.XiMellinKernelDerivative
 import all Legendre.Layer4.ZetaShortIntervalLargeValues
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
@@ -10091,7 +10095,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.realPhase_hasDerivAt"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.digamma_real_vertical_monotone"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.digamma_real_vertical_monotone._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.gammaReal_critical_hasDerivAt"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_4"
@@ -10246,3 +10249,59 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_thin_set_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_thin_set_consumer._simp_1_1"
+
+-- Signed xi Mellin-kernel height derivative and variation.
+#print axioms Legendre.Density.GammaBounds.gammaReal_vertical_hasDerivAt
+#print axioms Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt
+#print axioms Legendre.Density.GammaBounds.hasSum_digamma_sub
+#print axioms Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height
+#print axioms Legendre.Density.norm_integral_mul_le_of_bounded_primitive
+#print axioms Legendre.Literature.layer4_xi_mellin_height_derivative_comparator
+#print axioms Legendre.Zeta.norm_integral_xiMellinKernel_mul_le_of_bounded_primitive
+#print axioms Legendre.Zeta.xiMellinKernel_critical_contDiff
+#print axioms Legendre.Zeta.xiMellinKernel_vertical_deriv_bound
+#print axioms Legendre.Zeta.xiMellinKernel_vertical_variation_bound
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_1"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_2"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_3"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_4"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_5"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_6"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_7"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._proof_1_1"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_2"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_3"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_4"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_5"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_6"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_7"
+#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_8"
+#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_1"
+#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_2"
+#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_3"
+#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_4"
+#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_5"
+#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_6"
+#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.critical_line_hasDerivAt"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.gaussian_absorb_fifth"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.norm_critical_digamma_difference_div_le"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.norm_inv_le_of_abs_re_eq_half"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.signed_shell_height_rpow_le"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_7"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_imaginary_axis_kernel_derivative_consumer"
