@@ -88,6 +88,25 @@ def ZetaFourthMomentWindowWeightBenchmark : Prop :=
 theorem layer4_fourth_moment_window_weight_comparator : ZetaFourthMomentWindowWeightBenchmark :=
   fun _ _ => Zeta.tendsto_zeta_fourth_moment_continuous_short_interval
 
+/-- A vanishing relative measure of high values can carry the full
+fourth-moment coefficient on a moving interval. -/
+def ZetaFourthMomentConcentrationBenchmark : Prop :=
+  ∀ (H : ℝ → ℝ) (δ : ℝ), 0 < δ →
+    (∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T) →
+    Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0) →
+    (Tendsto (fun T : ℝ => (∫ t in {t ∈ Icc T (T+H T) |
+      (Real.log T)^(3-δ) ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2},
+      ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/(H T*(Real.log T)^4))
+      atTop (𝓝 (1/(2*Real.pi^2)))) ∧
+    (∀ᶠ T : ℝ in atTop, volume.real {t ∈ Icc T (T+H T) |
+      (Real.log T)^(3-δ) ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2} ≤
+      2*H T*(Real.log T)^(δ-2))
+
+theorem layer4_fourth_moment_concentration_comparator : ZetaFourthMomentConcentrationBenchmark :=
+  fun _ δ hδ hH hLength => ⟨
+    Zeta.tendsto_zeta_fourth_moment_above_log_power hδ hH hLength,
+    Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le δ hH hLength⟩
+
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=
   ∃ c C T₀ : ℝ, 0 < c ∧ 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →

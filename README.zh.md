@@ -322,7 +322,13 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 误差显式依赖权重的全变差。
 [证明与比较器](docs/layer4-sharp-fourth-moment.md#weighted-moving-intervals)。
 
-当前验证（2026-12-08）包括 **4,455 项构建**、**9,435 个定理的公理审计**、**441 个 Lean 文件**和 **253 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+**四阶矩在大值上的集中（2026-12-08）。** 对满足
+`(T/H)/√log T → 0` 的移动区间和任意固定的 `δ > 0`，
+`|ζ(1/2+it)|² ≥ (log T)^(3−δ)` 的点集承载完整的四阶矩主项。
+该点集占区间的比例至多为 `2(log T)^(δ−2)`，在 `δ < 2` 时趋于零。
+[证明与比较器](docs/layer4-sharp-fourth-moment.md#concentration-of-the-fourth-moment)。
+
+当前验证（2026-12-08）包括 **4,456 项构建**、**9,453 个定理的公理审计**、**442 个 Lean 文件**和 **254 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
@@ -746,6 +752,7 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_short_interval_log_window` | `[T,T+H]` 上的精确四阶矩系数，覆盖 `H ≥ T/(log T)^(1/2−ε)` | **已证明** | [Layer4/ZetaFourthMomentShortInterval.lean](Legendre/Layer4/ZetaFourthMomentShortInterval.lean) |
 | `Legendre.Zeta.zeta_short_interval_large_value_measure_log_window` | 超过平方阈值 `(log T)/4` 的点集测度至少为 `c H/(log T)^2` | **已证明** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval` | 缩放后的四阶矩对任意连续权重收敛到密度 `1/(2π²)` | **已证明** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power` | 平方阈值 `(log T)^(3−δ)` 以上保留精确四阶矩系数 | **已证明** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
 
 每一行都直接链接到 GitHub 源码中的精确声明；点击 `Lnn` 锚点即可跳到对应行。
 

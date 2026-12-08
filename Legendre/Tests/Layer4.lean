@@ -2001,6 +2001,24 @@ theorem layer4_fourth_moment_corner_weight_consumer {H : ℝ → ℝ}
   rw [hMass,show 1/(2*Real.pi^2)*(1/4) = 1/(8*Real.pi^2) by ring] at h
   exact h
 
+/-- At the threshold `(log T)^2`, the fourth moment keeps its exact limit
+on a set occupying at most `2/log T` of the interval. -/
+theorem layer4_fourth_moment_thin_set_consumer {H : ℝ → ℝ}
+    (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hSize : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    let S := fun T : ℝ => {t ∈ Set.Icc T (T+H T) | (Real.log T)^2 ≤
+      ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2}
+    Tendsto (fun T : ℝ => (∫ t in S T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/
+      (H T*(Real.log T)^4)) atTop (𝓝 (1/(2*Real.pi^2))) ∧
+    (∀ᶠ T : ℝ in atTop, volume.real (S T) ≤ 2*H T/Real.log T) := by
+  dsimp only
+  constructor
+  · simpa only [show (3 : ℝ)-1=(2 : ℕ) by norm_num,Real.rpow_natCast] using
+      Zeta.tendsto_zeta_fourth_moment_above_log_power (δ := 1) zero_lt_one hH hSize
+  · simpa only [show (3 : ℝ)-1=(2 : ℕ) by norm_num,Real.rpow_natCast,
+        show (1 : ℝ)-2= -1 by norm_num,Real.rpow_neg_one,← div_eq_mul_inv] using
+      Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le 1 hH hSize
+
 open scoped ComplexConjugate in
 /-- The phase at zero is one, so the reflected value is real. -/
 theorem layer4_xi_reflected_at_zero_consumer (M : ℕ) :

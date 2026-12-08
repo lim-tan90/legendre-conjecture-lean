@@ -267,3 +267,26 @@ polynomials extends the limiting statement to all continuous weights.
 
 The comparison is `ZetaFourthMomentWindowWeightBenchmark`. The independent
 consumer uses the weight `|x−1/2|` and verifies the limit `1/(8π²)`.
+
+
+## Concentration of the fourth moment
+
+Suppose `0 < H ≤ T` eventually and `(T/H)/√log T → 0`. For every fixed
+`δ > 0` let `S(T,H)` consist of the ordinates in `[T,T+H]) with
+`|ζ(1/2+it)|² ≥ (log T)^(3−δ)`. Then
+
+```text
+(∫_{S(T,H)} |ζ(1/2+it)|⁴ dt)/(H (log T)⁴) → 1/(2π²),
+volume(S(T,H))/H ≤ 2 (log T)^(δ−2) eventually.
+```
+
+The second moment divided by `H log T` tends to one on the same windows.
+Below the threshold the fourth-power integrand is bounded by the threshold
+times the second-power integrand, so the normalized contribution there
+tends to zero. Above the threshold, the second moment bounds the measure.
+The comparison is `ZetaFourthMomentConcentrationBenchmark`, and an
+independent consumer specializes to `δ = 1`.
+
+The ratio of the full fourth and second moments also guarantees an ordinate
+with squared norm at least `c (log T)^3` in every sufficiently high
+admissible moving interval, for each `0 < c < 1/(2π²)`.

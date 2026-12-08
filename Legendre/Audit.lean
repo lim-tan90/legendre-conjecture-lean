@@ -468,6 +468,7 @@ import all Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder
 import all Legendre.Layer4.ZetaFourthMomentInghamRemainder
 import all Legendre.Layer4.ZetaFourthMomentShortInterval
 import all Legendre.Layer4.ZetaFourthMomentWindowWeights
+import all Legendre.Layer4.ZetaFourthMomentConcentration
 import all Legendre.Layer4.ZetaShortIntervalLargeValues
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
@@ -10225,3 +10226,23 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentWindowWeights.0.Legendre.Zeta.exists_smooth_approximation_unit_interval"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentWindowWeights.0.Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_corner_weight_consumer"
+
+-- Concentration of the fourth moment on moving intervals.
+#print axioms Legendre.Literature.layer4_fourth_moment_concentration_comparator
+#print axioms Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube
+#print axioms Legendre.Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power
+#print axioms Legendre.Zeta.tendsto_zeta_second_moment_short_interval
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_8"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_9"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power._simp_1_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_thin_set_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_thin_set_consumer._simp_1_1"
