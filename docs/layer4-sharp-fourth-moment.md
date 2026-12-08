@@ -246,3 +246,24 @@ For all sufficiently large `T`, the length condition holds whenever
 second, yielding `V(T,H) ≥ c H/(log T)^2`. The literal comparator is
 `ZetaShortIntervalLargeValuesBenchmark`. An independent consumer extracts
 an actual large value on every sufficiently high dyadic interval.
+
+
+## Weighted moving intervals
+
+For a continuously differentiable real weight `w` and `0 < H ≤ T`, the
+weighted fourth moment after the substitution `t = T+Hx` satisfies
+
+```text
+∫₀¹ w(x) |ζ(1/2+i(T+Hx))|⁴ dx
+  = ((log T)⁴/(2π²)) ∫₀¹ w(x) dx
+    + O((T/H) (1+log T)^(7/2) (|w(1)| + ∫₀¹ |w'(x)| dx)).
+```
+
+The moving-interval bound controls the primitive on every prefix of the
+unit interval with one constant. Integration by parts gives the weighted
+error. If `(T/H)/√log T → 0`, the normalized mass for the constant weight
+is bounded and tends to `1/(2π²)`. Uniform approximation by Bernstein
+polynomials extends the limiting statement to all continuous weights.
+
+The comparison is `ZetaFourthMomentWindowWeightBenchmark`. The independent
+consumer uses the weight `|x−1/2|` and verifies the limit `1/(8π²)`.

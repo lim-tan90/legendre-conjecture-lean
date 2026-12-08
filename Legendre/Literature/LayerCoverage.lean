@@ -76,6 +76,18 @@ def ZetaShortIntervalLargeValuesBenchmark : Prop :=
 theorem layer4_short_interval_large_values_comparator : ZetaShortIntervalLargeValuesBenchmark :=
   Zeta.zeta_short_interval_large_value_measure_log_window
 
+/-- The rescaled fourth moment paired with any fixed continuous test function. -/
+def ZetaFourthMomentWindowWeightBenchmark : Prop :=
+  ∀ H w : ℝ → ℝ, Continuous w →
+    (∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T) →
+    Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0) →
+    Tendsto (fun T : ℝ => (∫ x : ℝ in 0..1,
+      w x*‖riemannZeta ((1/2 : ℂ)+((T+H T*x : ℝ) : ℂ)*Complex.I)‖^4)/(Real.log T)^4)
+      atTop (𝓝 ((1/(2*Real.pi^2))*(∫ x : ℝ in 0..1, w x)))
+
+theorem layer4_fourth_moment_window_weight_comparator : ZetaFourthMomentWindowWeightBenchmark :=
+  fun _ _ => Zeta.tendsto_zeta_fourth_moment_continuous_short_interval
+
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=
   ∃ c C T₀ : ℝ, 0 < c ∧ 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →

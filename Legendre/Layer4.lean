@@ -30,6 +30,7 @@ public import Legendre.Layer4.ZetaFourthMomentLower
 public import Legendre.Layer4.ZetaFourthMomentIngham
 public import Legendre.Layer4.ZetaFourthMomentInghamRemainder
 public import Legendre.Layer4.ZetaFourthMomentShortInterval
+public import Legendre.Layer4.ZetaFourthMomentWindowWeights
 public import Legendre.Layer4.ZetaShortIntervalLargeValues
 public import Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic
 public import Legendre.Layer4.FourthMoment.XiShortPolynomial

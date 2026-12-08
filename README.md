@@ -397,7 +397,14 @@ large `T` and `T/√log T ≤ H ≤ T`, the ordinates on `[T,T+H]` with
 for one absolute `c > 0`. The full two-moment bound applies down to
 lengths of order `T/log T`. [Proof and comparator](docs/layer4-sharp-fourth-moment.md#large-values-on-moving-intervals).
 
-Current validation (2026-12-08) covers **4,454 build jobs**, **9,426 audited theorem declarations**, **440 Lean files** and **252 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+**Weighted fourth moment on moving intervals (2026-12-08).** After
+rescaling `[T,T+H]` to `[0,1]` and dividing the fourth moment by
+`(log T)^4`, the measures converge against every continuous weight to
+constant density `1/(2π²)` when `(T/H)/√log T → 0`. Smooth weights
+have an explicit error depending on total variation.
+[Proof and comparator](docs/layer4-sharp-fourth-moment.md#weighted-moving-intervals).
+
+Current validation (2026-12-08) covers **4,455 build jobs**, **9,435 audited theorem declarations**, **441 Lean files** and **253 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -911,6 +918,7 @@ global `30/13` bound.
 | `Legendre.Zeta.zeta_fourth_moment_ingham_remainder` | Ingham’s main term with error `O(T (1+log T)^(7/2))` for `T ≥ 2` | **proved** | [Layer4/ZetaFourthMomentInghamRemainder.lean](Legendre/Layer4/ZetaFourthMomentInghamRemainder.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_short_interval_log_window` | Exact fourth-moment coefficient on `[T,T+H]` down to `H ≥ T/(log T)^(1/2−ε)` | **proved** | [Layer4/ZetaFourthMomentShortInterval.lean](Legendre/Layer4/ZetaFourthMomentShortInterval.lean) |
 | `Legendre.Zeta.zeta_short_interval_large_value_measure_log_window` | Measure at least `c H/(log T)^2` above the squared-norm threshold `(log T)/4` | **proved** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval` | Rescaled fourth-moment density `1/(2π²)` against every continuous weight | **proved** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
 
 Each row links directly to the exact declaration in the GitHub source; click the
 `Lnn` anchor to jump to that line.

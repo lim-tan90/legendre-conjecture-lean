@@ -105,6 +105,19 @@ theorem zeta_fourth_moment_short_interval_remainder :
       add_le_add hh hF'
     _ = _ := by ring
 
+/-- Above one, dividing the seven-halves logarithmic error by the fourth
+power leaves at most sixteen times the inverse square root. -/
+theorem one_add_rpow_seven_halves_div_fourth_le {L : ℝ} (hL : 1 ≤ L) :
+    (1+L)^(7/2 : ℝ)/L^4 ≤ 16*L^(-(1/2 : ℝ)) := by
+  have hLp : 0 < L := zero_lt_one.trans_le hL
+  have hlo : (1+L)^(7/2 : ℝ) ≤ 16*L^(7/2 : ℝ) :=
+    rpow_seven_halves_le_of_le_double (by positivity) hLp.le (by linarith only [hL])
+  have he : L^(7/2 : ℝ)/L^4 = L^(-(1/2 : ℝ)) := by
+    rw [← Real.rpow_natCast L 4,← Real.rpow_sub hLp]
+    norm_num
+  exact (div_le_div_of_nonneg_right hlo (by positivity)).trans_eq (by
+    rw [mul_div_assoc,he])
+
 /-- The normalized error is proportional to the height divided by the
 length and to the inverse square root of the logarithm. -/
 theorem zeta_fourth_moment_short_interval_relative_error :
@@ -119,12 +132,8 @@ theorem zeta_fourth_moment_short_interval_relative_error :
   let L := Real.log T
   let q : ℝ := (2*Real.pi^2)⁻¹
   have hLp : 0 < L := zero_lt_one.trans_le hL
+  have hT₀ : 0 ≤ T := by linarith only [hT]
   have hd : 0 < H*L^4 := by positivity
-  have hlo : (1+L)^(7/2 : ℝ) ≤ 16*L^(7/2 : ℝ) :=
-    rpow_seven_halves_le_of_le_double (by positivity) hLp.le (by linarith only [hL])
-  have he : L^(7/2 : ℝ)/L^4 = L^(-(1/2 : ℝ)) := by
-    rw [← Real.rpow_natCast L 4,← Real.rpow_sub hLp]
-    norm_num
   have hj : |J-q*(H*L^4)| ≤ B*T*(1+L)^(7/2 : ℝ) := by
     have hh := h T H hT hH.le hHT
     convert hh using 2
@@ -136,10 +145,11 @@ theorem zeta_fourth_moment_short_interval_relative_error :
       rw [sub_div,mul_div_cancel_right₀ _ hd.ne'],abs_div,abs_of_pos hd]
   calc
     _ ≤ (B*T*(1+L)^(7/2 : ℝ))/(H*L^4) := div_le_div_of_nonneg_right hj hd.le
-    _ ≤ (B*T*(16*L^(7/2 : ℝ)))/(H*L^4) :=
-      div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left hlo (by positivity)) hd.le
-    _ = (16*B)*(T/H)*(L^(7/2 : ℝ)/L^4) := by ring
-    _ = _ := by rw [he]
+    _ = B*(T/H)*((1+L)^(7/2 : ℝ)/L^4) := by ring
+    _ ≤ B*(T/H)*(16*L^(-(1/2 : ℝ))) :=
+      mul_le_mul_of_nonneg_left (one_add_rpow_seven_halves_div_fourth_le hL)
+        (by positivity)
+    _ = _ := by ring
 
 /-- A moving positive window has the Ingham coefficient if the height divided
 by its length times the square root of the logarithm tends to zero. -/

@@ -1958,6 +1958,49 @@ theorem layer4_large_zeta_value_on_dyadic_interval_consumer :
   obtain ⟨t,ht,hv⟩ := hs
   exact ⟨t,by simpa only [two_mul] using ht,hv⟩
 
+/-- A continuous weight with a corner at the midpoint gives a quarter of
+the unweighted limit, without differentiability at the corner. -/
+theorem layer4_fourth_moment_corner_weight_consumer {H : ℝ → ℝ}
+    (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hSize : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    Tendsto (fun T : ℝ => (∫ x : ℝ in 0..1,
+      |x-1/2| * ‖riemannZeta ((1/2 : ℂ)+((T+H T*x : ℝ) : ℂ)*Complex.I)‖^4)/(Real.log T)^4)
+      atTop (𝓝 (1/(8*Real.pi^2))) := by
+  let w : ℝ → ℝ := fun x => |x-1/2|
+  have hw : Continuous w := (continuous_id.sub continuous_const).abs
+  have hId (a b : ℝ) : IntervalIntegrable (fun x : ℝ => x) volume a b :=
+    continuous_id.intervalIntegrable a b
+  have hLeft : (∫ x : ℝ in 0..1/2, w x) = 1/8 := by
+    calc
+      _ = ∫ x : ℝ in 0..1/2, 1/2-x := by
+        apply intervalIntegral.integral_congr
+        intro x hx
+        rw [Set.uIcc_of_le (by norm_num)] at hx
+        change |x-1/2| = 1/2-x
+        rw [abs_of_nonpos (sub_nonpos.mpr hx.2),neg_sub]
+      _ = _ := by
+        rw [intervalIntegral.integral_sub intervalIntegrable_const
+          (hId 0 (1/2)),integral_id,intervalIntegral.integral_const]
+        norm_num [smul_eq_mul]
+  have hRight : (∫ x : ℝ in 1/2..1, w x) = 1/8 := by
+    calc
+      _ = ∫ x : ℝ in 1/2..1, x-1/2 := by
+        apply intervalIntegral.integral_congr
+        intro x hx
+        rw [Set.uIcc_of_le (by norm_num)] at hx
+        exact abs_of_nonneg (sub_nonneg.mpr hx.1)
+      _ = _ := by
+        rw [intervalIntegral.integral_sub (hId (1/2) 1)
+          intervalIntegrable_const,integral_id,intervalIntegral.integral_const]
+        norm_num [smul_eq_mul]
+  have hMass : (∫ x : ℝ in 0..1, w x) = 1/4 := by
+    rw [← intervalIntegral.integral_add_adjacent_intervals
+      (hw.intervalIntegrable 0 (1/2)) (hw.intervalIntegrable (1/2) 1),hLeft,hRight]
+    norm_num
+  have h := Zeta.tendsto_zeta_fourth_moment_continuous_short_interval hw hH hSize
+  rw [hMass,show 1/(2*Real.pi^2)*(1/4) = 1/(8*Real.pi^2) by ring] at h
+  exact h
+
 open scoped ComplexConjugate in
 /-- The phase at zero is one, so the reflected value is real. -/
 theorem layer4_xi_reflected_at_zero_consumer (M : ℕ) :

@@ -467,6 +467,7 @@ import all Legendre.Layer4.FourthMoment.XiCriticalCoefficientEstimates
 import all Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder
 import all Legendre.Layer4.ZetaFourthMomentInghamRemainder
 import all Legendre.Layer4.ZetaFourthMomentShortInterval
+import all Legendre.Layer4.ZetaFourthMomentWindowWeights
 import all Legendre.Layer4.ZetaShortIntervalLargeValues
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
@@ -10213,3 +10214,14 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_short_interval_large_value_measure_bound._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_large_zeta_value_on_dyadic_interval_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.zetaShortIntervalLargeValueMeasure.eq_1"
+
+-- Weighted fourth moment on moving intervals.
+#print axioms Legendre.Density.abs_integral_mul_le_of_bounded_primitive
+#print axioms Legendre.Literature.layer4_fourth_moment_window_weight_comparator
+#print axioms Legendre.Zeta.one_add_rpow_seven_halves_div_fourth_le
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_weighted_short_interval
+#print axioms Legendre.Zeta.zeta_fourth_moment_weighted_short_interval_remainder
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentWindowWeights.0.Legendre.Zeta.exists_smooth_approximation_unit_interval"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentWindowWeights.0.Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval._simp_1_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_corner_weight_consumer"
