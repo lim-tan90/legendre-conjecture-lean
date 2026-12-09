@@ -334,7 +334,13 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 轮廓幂次 `T^Re w`，可用于对原函数有界的复值被积函数做带权积分。
 [证明与比较器](docs/layer4-sharp-fourth-moment.md#height-variation-of-the-mellin-kernel)。
 
-当前验证（2026-12-08）包括 **4,460 项构建**、**9,506 个定理的公理审计**、**446 个 Lean 文件**和 **255 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+**有限 ξ 轮廓头项的均方（2026-12-09）。** 对 `1 ≤ M ≤ T`，
+有限轮廓头项与临界除数多项式在 `[T/2,T]` 上的均方积分之差为
+`O(T (1+log T)^3)`，左移轮廓余项与多项式的交叉积分也满足同阶估计。
+完整四阶矩的三次对数余项仍待证明。
+[证明与剩余估计](docs/layer4-sharp-fourth-moment.md#finite-contour-head)。
+
+当前验证（2026-12-09）包括 **4,463 项构建**、**9,542 个定理的公理审计**、**449 个 Lean 文件**和 **256 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
@@ -760,6 +766,7 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval` | 缩放后的四阶矩对任意连续权重收敛到密度 `1/(2π²)` | **已证明** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power` | 平方阈值 `(log T)^(3−δ)` 以上保留精确四阶矩系数 | **已证明** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
 | `Legendre.Zeta.xiMellinKernel_vertical_deriv_bound` | 保留带符号的轮廓幂次，核的导数额外衰减一个高度因子 | **已证明** | [Layer4/FourthMoment/XiMellinKernelDerivative.lean](Legendre/Layer4/FourthMoment/XiMellinKernelDerivative.lean) |
+| `Legendre.Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le` | 有限 ξ 轮廓头项的均方，统一误差为三次对数阶 | **已证明** | [Layer4/FourthMoment/XiLeftMixedCorrelation.lean](Legendre/Layer4/FourthMoment/XiLeftMixedCorrelation.lean) |
 
 每一行都直接链接到 GitHub 源码中的精确声明；点击 `Lnn` 锚点即可跳到对应行。
 

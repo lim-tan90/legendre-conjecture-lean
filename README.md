@@ -418,7 +418,14 @@ and total variation on `[T/2,T]` retain the signed contour power
 `T^Re w`, allowing integration against a bounded complex primitive.
 [Proof and comparator](docs/layer4-sharp-fourth-moment.md#height-variation-of-the-mellin-kernel).
 
-Current validation (2026-12-08) covers **4,460 build jobs**, **9,506 audited theorem declarations**, **446 Lean files** and **255 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+**Mean square of the finite ξ-contour head (2026-12-09).**
+For `1 ≤ M ≤ T`, the finite contour head has the same shell mean square
+as the critical divisor polynomial up to `O(T (1+log T)^3)`.
+The left-line correlation has the same error order. The cubic-log
+estimate for the full fourth moment remains open in the repository.
+[Proof and remaining estimates](docs/layer4-sharp-fourth-moment.md#finite-contour-head).
+
+Current validation (2026-12-09) covers **4,463 build jobs**, **9,542 audited theorem declarations**, **449 Lean files** and **256 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -935,6 +942,7 @@ global `30/13` bound.
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval` | Rescaled fourth-moment density `1/(2π²)` against every continuous weight | **proved** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
 | `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power` | Exact fourth-moment coefficient above the squared-norm threshold `(log T)^(3−δ)` | **proved** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
 | `Legendre.Zeta.xiMellinKernel_vertical_deriv_bound` | Signed contour power with one inverse-height factor in the kernel derivative | **proved** | [Layer4/FourthMoment/XiMellinKernelDerivative.lean](Legendre/Layer4/FourthMoment/XiMellinKernelDerivative.lean) |
+| `Legendre.Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le` | Finite ξ-contour head mean square with a uniform cubic-log error | **proved** | [Layer4/FourthMoment/XiLeftMixedCorrelation.lean](Legendre/Layer4/FourthMoment/XiLeftMixedCorrelation.lean) |
 
 Each row links directly to the exact declaration in the GitHub source; click the
 `Lnn` anchor to jump to that line.

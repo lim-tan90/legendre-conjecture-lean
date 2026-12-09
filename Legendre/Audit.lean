@@ -473,6 +473,9 @@ import all Legendre.GammaBounds.DigammaVerticalDifference
 import all Legendre.GammaBounds.GammaRealVerticalDerivative
 import all Legendre.Layer4.FourthMoment.WeightedPrimitive
 import all Legendre.Layer4.FourthMoment.XiMellinKernelDerivative
+import all Legendre.Layer4.FourthMoment.DirichletMixedMean
+import all Legendre.Layer4.FourthMoment.XiMellinMixedMean
+import all Legendre.Layer4.FourthMoment.XiLeftMixedCorrelation
 import all Legendre.Layer4.ZetaShortIntervalLargeValues
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
@@ -10305,3 +10308,41 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_imaginary_axis_kernel_derivative_consumer"
+
+-- Mixed Dirichlet and finite Xi-contour head estimates.
+#print axioms Legendre.Density.Moment.sum_divisor_square_rpow_neg_le
+#print axioms Legendre.Density.continuous_dirichletMixedOffDiagonal
+#print axioms Legendre.Density.dirichletIndexEnergy.eq_1
+#print axioms Legendre.Density.dirichletIndexEnergy_mono
+#print axioms Legendre.Density.dirichletIndexEnergy_scale
+#print axioms Legendre.Density.dirichletMixedOffDiagonal.eq_1
+#print axioms Legendre.Density.dirichletMixedOffDiagonal_self
+#print axioms Legendre.Density.norm_integral_dirichletMixedOffDiagonal_weighted_le
+#print axioms Legendre.Literature.layer4_xi_finite_head_mean_comparator
+#print axioms Legendre.Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le
+#print axioms Legendre.Zeta.norm_integral_xiLeftRemainder_mul_conj_critical_le
+#print axioms Legendre.Zeta.norm_integral_xiMellinKernel_contour_mix_dirichlet_le
+#print axioms Legendre.Zeta.norm_integral_xiMellinKernel_mix_dirichlet_le
+#print axioms Legendre.Zeta.xiCriticalIndexEnergy_le
+#print axioms Legendre.Zeta.xiMellinKernel_signed_shell_bound
+#print axioms Legendre.Zeta.xiQuarterCritical_abs_pairing_le
+#print axioms Legendre.Zeta.xiQuarterIndexEnergy_le
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletIndexEnergy_le_of_norm_le_add"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletIndexEnergy_le_of_norm_le_add._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletIndexEnergy_scale._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletMixedOffDiagonal_balanced_scale"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletMixedOffDiagonal_polarization"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletMixedOffDiagonal_polarization._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletMixedOffDiagonal_polarization._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletPolynomial_add_coeff"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletPolynomial_const_coeff"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletPolynomial_sub_coeff"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.mul_conj_polarization"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.norm_integral_dirichletMixedOffDiagonal_le_unscaled"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.norm_integral_dirichletMixedOffDiagonal_self_le"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiLeftMixedCorrelation.0.Legendre.Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.continuous_xiMellinKernel_critical_pair"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.dirichletPolynomial_shifted_coeff"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.norm_integral_xiMellinKernel_contour_mix_dirichlet_le._simp_1_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_singleton_head_mean_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.xiCriticalPolynomial.eq_1"

@@ -18,29 +18,30 @@ private theorem sum_Icc_from_zero_eq_from_one {R : Type*} [AddCommMonoid R]
   rw [Finset.Icc_eq_cons_Ioc (Nat.zero_le _),Finset.sum_cons,ha,zero_add]
   congr 1
 
-/-- Partial summation charges the quarter-line divisor coefficient energy
-only three logarithms and the square root of the length. -/
-theorem sum_divisor_square_inv_sqrt_le (N : ℕ) (hN : 1 ≤ N) :
-    (∑ n ∈ Finset.Icc 1 N, (n.divisors.card : ℝ)^2/√(n : ℝ)) ≤
-      2*√(N : ℝ)*(1+Real.log N)^3 := by
+/-- Power weights below the harmonic exponent preserve the cubic
+logarithm of the summatory divisor-square bound. -/
+theorem sum_divisor_square_rpow_neg_le (N : ℕ) (hN : 1 ≤ N) {p : ℝ}
+    (hp : 0 ≤ p) (hp₁ : p < 1) :
+    (∑ n ∈ Finset.Icc 1 N, (n.divisors.card : ℝ)^2*(n : ℝ)^(-p)) ≤
+      (N : ℝ)^(1-p)*(1+Real.log N)^3/(1-p) := by
   let c := fun n : ℕ => (n.divisors.card : ℝ)^2
-  let f := fun x : ℝ => x^(-(1/2 : ℝ))
-  let g := fun x : ℝ => (-(1/2 : ℝ))*x^(-(3/2 : ℝ))
+  let f := fun x : ℝ => x^(-p)
+  let g := fun x : ℝ => (-p)*x^(-p-1)
   let L := (1+Real.log N)^3
   have hN₁ : (1 : ℝ) ≤ N := by exact_mod_cast hN
+  have hden : 0 < 1-p := sub_pos.mpr hp₁
   have hN₀ : (0 : ℝ) < N := zero_lt_one.trans_le hN₁
   have hL : 0 ≤ L := by dsimp [L]; exact pow_nonneg (by linarith only [Real.log_nonneg hN₁]) _
   have hc : c 0 = 0 := by simp [c]
   have hfD (x : ℝ) (hx : x ∈ Icc (1 : ℝ) N) : HasDerivAt f (g x) x := by
-    have h := Real.hasDerivAt_rpow_const (p := -(1/2 : ℝ))
+    have h := Real.hasDerivAt_rpow_const (p := -p)
       (.inl (zero_lt_one.trans_le hx.1).ne')
-    convert h using 1
-    norm_num [g]
+    exact h
   have hfI : IntegrableOn (deriv f) (Icc (1 : ℝ) N) := by
     have hcont : ContinuousOn g (Icc (1 : ℝ) N) := by
       apply continuousOn_const.mul
       intro x hx
-      have hh := (Real.hasDerivAt_rpow_const (p := -(3/2 : ℝ))
+      have hh := (Real.hasDerivAt_rpow_const (p := -p-1)
         (.inl (zero_lt_one.trans_le hx.1).ne')).continuousAt
       exact hh.continuousWithinAt
     apply hcont.integrableOn_Icc.congr_fun _ measurableSet_Icc
@@ -50,14 +51,14 @@ theorem sum_divisor_square_inv_sqrt_le (N : ℕ) (hN : 1 ≤ N) :
   rw [sum_Icc_from_zero_eq_from_one N c hc,
     sum_Icc_from_zero_eq_from_one N (fun n => f n*c n) (by rw [hc,mul_zero])] at h
   have hS : (∫ t in Ioc (1 : ℝ) N, -(deriv f t)*(∑ k ∈ Finset.Icc 0 ⌊t⌋₊, c k)) ≤
-      L*√(N : ℝ) := by
+      p*L*((N : ℝ)^(1-p)/(1-p)) := by
     have hI := integrableOn_mul_sum_Icc (m := 0) c (by norm_num : 0 ≤ (1 : ℝ)) hfI.neg
-    have hW : ContinuousOn (fun t : ℝ => (1/2 : ℝ)*t^(-(1/2 : ℝ))*L) (Icc 1 N) := by
+    have hW : ContinuousOn (fun t : ℝ => p*t^(-p)*L) (Icc 1 N) := by
       refine (continuousOn_const.mul ?_).mul continuousOn_const
       intro t ht
       exact (hfD t ht).continuousAt.continuousWithinAt
     have hpt : ∀ t ∈ Ioc (1 : ℝ) N, -(deriv f t)*(∑ k ∈ Finset.Icc 0 ⌊t⌋₊, c k) ≤
-        (1/2 : ℝ)*t^(-(1/2 : ℝ))*L := by
+        p*t^(-p)*L := by
       intro t ht
       have ht₁ : 1 ≤ t := ht.1.le
       have ht₀ : 0 < t := zero_lt_one.trans_le ht₁
@@ -76,21 +77,21 @@ theorem sum_divisor_square_inv_sqrt_le (N : ℕ) (hN : 1 ≤ N) :
       dsimp only [g]
       simp only [neg_mul,neg_neg]
       apply (mul_le_mul_of_nonneg_left hs (by positivity)).trans_eq
-      rw [show (1/2 : ℝ)*t^(-(3/2 : ℝ))*(t*L) =
-        (1/2 : ℝ)*(t^(-(3/2 : ℝ))*t)*L by ring,
-        ← Real.rpow_add_one ht₀.ne',show -(3/2 : ℝ)+1 = -(1/2) by norm_num]
+      rw [show p*t^(-p-1)*(t*L) = p*(t^(-p-1)*t)*L by ring,
+        ← Real.rpow_add_one ht₀.ne',show -p-1+1 = -p by ring]
     refine (setIntegral_mono_on (hI.mono_set Ioc_subset_Icc_self)
       (hW.integrableOn_Icc.mono_set Ioc_subset_Icc_self) measurableSet_Ioc hpt).trans ?_
     rw [← intervalIntegral.integral_of_le hN₁,intervalIntegral.integral_mul_const,
-        intervalIntegral.integral_const_mul,integral_rpow (Or.inl (by norm_num))]
-    rw [show -(1/2 : ℝ)+1 = 1/2 by norm_num,Real.one_rpow,← Real.sqrt_eq_rpow]
-    nlinarith only [hL]
-  have hMain : f N*(∑ n ∈ Finset.Icc 1 N, c n) ≤ √(N : ℝ)*L := by
+      intervalIntegral.integral_const_mul,integral_rpow (Or.inl (by linarith only [hp₁])),
+      show -p+1 = 1-p by ring,Real.one_rpow]
+    have he : ((N : ℝ)^(1-p)-1)/(1-p) ≤ (N : ℝ)^(1-p)/(1-p) :=
+      div_le_div_of_nonneg_right (sub_le_self _ zero_le_one) hden.le
+    exact (mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left he hp) hL).trans_eq (by ring)
+  have hMain : f N*(∑ n ∈ Finset.Icc 1 N, c n) ≤ (N : ℝ)^(1-p)*L := by
     have hs := Detector.Arithmetic.DivisorSquareMean.divisor_square_mean N
     apply (mul_le_mul_of_nonneg_left hs (by dsimp [f]; positivity)).trans_eq
     dsimp only [f,L]
-    rw [← mul_assoc,← Real.rpow_add_one hN₀.ne',show -(1/2 : ℝ)+1 = 1/2 by norm_num,
-      ← Real.sqrt_eq_rpow]
+    rw [← mul_assoc,← Real.rpow_add_one hN₀.ne',show -p+1 = 1-p by ring]
   have hEq : (∑ n ∈ Finset.Icc 1 N, f n*c n) =
       f N*(∑ n ∈ Finset.Icc 1 N, c n)+
       (∫ t in Ioc (1 : ℝ) N, -(deriv f t)*(∑ k ∈ Finset.Icc 0 ⌊t⌋₊, c k)) := by
@@ -102,11 +103,31 @@ theorem sum_divisor_square_inv_sqrt_le (N : ℕ) (hN : 1 ≤ N) :
   calc
     _ = ∑ n ∈ Finset.Icc 1 N, f n*c n := by
       apply Finset.sum_congr rfl
-      intro n hn
-      dsimp only [c,f]
-      rw [Real.rpow_neg (Nat.cast_nonneg _),← Real.sqrt_eq_rpow,div_eq_mul_inv,mul_comm]
-    _ ≤ √(N : ℝ)*L+L*√(N : ℝ) := hEq.le.trans (add_le_add hMain hS)
-    _ = _ := by dsimp only [L]; ring
+      intro n _
+      simp only [f,c,mul_comm]
+    _ ≤ (N : ℝ)^(1-p)*L+p*L*((N : ℝ)^(1-p)/(1-p)) :=
+      hEq.le.trans (add_le_add hMain hS)
+    _ = _ := by
+      dsimp only [L]
+      field_simp [hden.ne']
+      ring
+
+/-- Partial summation charges the quarter-line divisor coefficient energy
+only three logarithms and the square root of the length. -/
+theorem sum_divisor_square_inv_sqrt_le (N : ℕ) (hN : 1 ≤ N) :
+    (∑ n ∈ Finset.Icc 1 N, (n.divisors.card : ℝ)^2/√(n : ℝ)) ≤
+      2*√(N : ℝ)*(1+Real.log N)^3 := by
+  have h := sum_divisor_square_rpow_neg_le N hN (p := 1/2) (by norm_num) (by norm_num)
+  have he :
+      (∑ n ∈ Finset.Icc 1 N, (n.divisors.card : ℝ)^2/√(n : ℝ)) =
+        ∑ n ∈ Finset.Icc 1 N, (n.divisors.card : ℝ)^2*(n : ℝ)^(-(1/2 : ℝ)) := by
+    apply Finset.sum_congr rfl
+    intro n _
+    rw [Real.rpow_neg (Nat.cast_nonneg _),← Real.sqrt_eq_rpow,div_eq_mul_inv]
+  rw [he]
+  apply h.trans_eq
+  rw [show (1 : ℝ)-1/2 = 1/2 by norm_num,← Real.sqrt_eq_rpow]
+  ring
 
 private noncomputable def sqrtArithmeticFunction : ArithmeticFunction ℝ :=
   ⟨fun n => √(n : ℝ), by simp⟩

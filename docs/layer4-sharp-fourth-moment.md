@@ -314,3 +314,40 @@ This bounds pairing with any continuous complex function by the same
 factor times the supremum of its primitive from `T/2`. The literal
 derivative comparison is `XiMellinKernelHeightDerivativeBenchmark`,
 and the independent consumer evaluates the derivative at `w = i`.
+
+
+## Finite contour head
+
+On `[T/2,T]`, let `H_M` be the sum of the first `M` terms of the
+normalized ξ contour and let `P_M` be the critical divisor polynomial.
+For every `1 ≤ M ≤ T`, one absolute constant gives
+
+```text
+|∫ (H_M−P_M) overline(P_M)| ≪ T (1+log T)^3,
+|∫ |H_M|² − ∫ |P_M|²| ≪ T (1+log T)^3.
+```
+
+Polarizing the logarithmic Hilbert bound gives a mixed mean with
+independently scaled coefficient budgets. Kernel variation permits
+a smooth complex time weight. Integration over the contour parameter
+preserves the Gaussian bound. Partial summation controls the product of
+quarter-line and critical coefficients in the diagonal pairing by
+`O(M^(1/4) (1+log M)^3)`. The quarter-line factor `T^(-1/4)`
+absorbs the cutoff power. The squared remainder is already cubic-log,
+so expansion of the square gives the finite-head comparison.
+
+The comparator is `XiFiniteHeadMeanBenchmark`. The independent
+singleton check replaces the critical mean by the exact shell length
+`T/2`.
+
+### Remaining estimates
+
+The Layer 4 roadmap acceptance criteria are fulfilled. The next
+fourth-moment refinement is to improve the proved full-integral error
+from `O(T (1+log T)^(7/2))` to `O(T (1+log T)^3)`. The present
+comparison controls the left-line remainder of the finite head.
+Cubic-log bounds for the mixed integrals with the omitted middle and
+tail, including the terms with the reflected phase, remain open along
+this proof route. Formalizing the lower coefficients of the
+degree-four moment polynomial and a power-saving remainder would
+require further estimates.

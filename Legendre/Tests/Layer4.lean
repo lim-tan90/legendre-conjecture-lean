@@ -2032,6 +2032,25 @@ theorem layer4_xi_imaginary_axis_kernel_derivative_consumer :
   simpa only [Complex.ofReal_zero,Complex.ofReal_one,one_mul,zero_add,Real.rpow_zero,
     mul_one,div_mul_eq_mul_div] using he
 
+/-- A one-term contour head compares to the exact length of the shell. -/
+theorem layer4_xi_singleton_head_mean_consumer :
+    ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 1 ≤ T →
+      |(∫ t : ℝ in T/2..T,
+        ‖Zeta.xiSquareIntegralTerm ((1/2 : ℂ)+(t : ℂ)*Complex.I) 1‖^2)-T/2| ≤
+        C*T*(1+Real.log T)^3 := by
+  obtain ⟨C,hC,h⟩ := Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le
+  refine ⟨C,hC,?_⟩
+  intro T hT
+  have ht : (1 : ℝ) ≤ T := hT
+  have h' := h 1 T hT le_rfl (by simpa only [Nat.cast_one] using ht)
+  have he : Finset.Icc (1 : ℕ) 1 = {1} := by decide
+  have hp (t : ℝ) : Zeta.xiCriticalPolynomial 1 t = 1 := by
+    simp [Zeta.xiCriticalPolynomial,Moment.subsetPolynomial,exponentialSum,
+      verticalCoefficients,realPhase]
+  simp_rw [he,Finset.sum_singleton,hp,norm_one,one_pow] at h'
+  rw [intervalIntegral.integral_const,smul_eq_mul,mul_one,show T-T/2=T/2 by ring] at h'
+  exact h'
+
 open scoped ComplexConjugate in
 /-- The phase at zero is one, so the reflected value is real. -/
 theorem layer4_xi_reflected_at_zero_consumer (M : ℕ) :

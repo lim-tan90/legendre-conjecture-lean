@@ -118,6 +118,16 @@ def XiMellinKernelHeightDerivativeBenchmark : Prop :=
 theorem layer4_xi_mellin_height_derivative_comparator : XiMellinKernelHeightDerivativeBenchmark :=
   Zeta.xiMellinKernel_vertical_deriv_bound
 
+/-- The finite ξ-contour head has the critical-polynomial mean with a cubic log error. -/
+def XiFiniteHeadMeanBenchmark : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ (M : ℕ) (T : ℝ), 1 ≤ T → 1 ≤ M → (M : ℝ) ≤ T →
+    |(∫ t : ℝ in T/2..T, ‖∑ n ∈ Finset.Icc 1 M,
+        Zeta.xiSquareIntegralTerm ((1/2 : ℂ)+(t : ℂ)*Complex.I) n‖^2)-
+      (∫ t : ℝ in T/2..T, ‖Zeta.xiCriticalPolynomial M t‖^2)| ≤ C*T*(1+Real.log T)^3
+
+theorem layer4_xi_finite_head_mean_comparator : XiFiniteHeadMeanBenchmark :=
+  Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le
+
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=
   ∃ c C T₀ : ℝ, 0 < c ∧ 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →

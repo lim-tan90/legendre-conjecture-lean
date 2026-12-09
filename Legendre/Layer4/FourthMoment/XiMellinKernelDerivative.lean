@@ -315,6 +315,24 @@ private theorem signed_shell_height_rpow_le {T t c : ℝ}
   apply (div_le_iff₀ (Real.rpow_pos_of_pos hTp _)).1
   simpa only [R,Real.div_rpow hX.le hTp.le] using hp
 
+/-- The signed contour bound with one height parameter on the entire shell. -/
+theorem xiMellinKernel_signed_shell_bound {T t c : ℝ} (u : ℝ)
+    (hT : 1 ≤ T) (ht : t ∈ Set.Icc (T/2) T) (hc₁ : -(1/4 : ℝ) ≤ c) (hc₂ : c ≤ 1)
+    (hc₀ : c ≠ 0) :
+    ‖xiMellinKernel ((1/2 : ℂ)+(t : ℂ)*I) ((c : ℂ)+(u : ℂ)*I)‖ ≤
+      (4*(Real.pi*xiMellinConstant)/|c|)*T^c*momentGaussian u := by
+  have h := xiMellinKernel_signed_line (s := (1/2 : ℂ)+(t : ℂ)*I) (by simp) c u hc₁ hc₂ hc₀
+  have hIm : ((1/2 : ℂ)+(t : ℂ)*I).im = t := by simp
+  rw [hIm] at h
+  have hpow := signed_shell_height_rpow_le hT ht hc₁ hc₂
+  have hB : 0 < Real.pi*xiMellinConstant := mul_pos Real.pi_pos xiMellinConstant_pos
+  calc
+    _ ≤ (Real.pi*xiMellinConstant/|c|)*(|t|/2+2)^c*momentGaussian u := h
+    _ ≤ (Real.pi*xiMellinConstant/|c|)*(4*T^c)*momentGaussian u :=
+      mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hpow (by positivity))
+        (momentGaussian_pos u).le
+    _ = _ := by ring
+
 /-- On a dyadic height shell the endpoint and total variation of the
 signed Mellin kernel cost the same height power as its pointwise bound. -/
 theorem xiMellinKernel_vertical_variation_bound :
@@ -338,16 +356,8 @@ theorem xiMellinKernel_vertical_variation_bound :
   have hc : 0 < |c| := abs_pos.2 hc₀
   have hc' : |c| ≤ 1 := abs_le.2 ⟨by linarith only [hc₁],hc₂⟩
   have hkc : ContDiff ℝ 1 k := xiMellinKernel_critical_contDiff (hwr.symm ▸ hc₁)
-  have hEnd : ‖k T‖ ≤ (4*B/|c|)*T^c*G := by
-    have h := xiMellinKernel_signed_line (s := (1/2 : ℂ)+(T : ℂ)*I) (by simp) c u hc₁ hc₂ hc₀
-    have hIm : ((1/2 : ℂ)+(T : ℂ)*I).im = T := by simp
-    rw [hIm] at h
-    have hpow := signed_shell_height_rpow_le hT (show T ∈ Set.Icc (T/2) T from ⟨hAB,le_rfl⟩) hc₁ hc₂
-    calc
-      _ ≤ (B/|c|)*(|T|/2+2)^c*G := h
-      _ ≤ (B/|c|)*(4*T^c)*G :=
-        mul_le_mul_of_nonneg_right (mul_le_mul_of_nonneg_left hpow (by positivity)) hG.le
-      _ = _ := by ring
+  have hEnd : ‖k T‖ ≤ (4*B/|c|)*T^c*G :=
+    xiMellinKernel_signed_shell_bound u hT ⟨hAB,le_rfl⟩ hc₁ hc₂ hc₀
   have hpt (t : ℝ) (ht : t ∈ Set.Icc (T/2) T) :
       ‖deriv k t‖ ≤ (8*D*T^c/T)*G := by
     have ht₀ : 0 ≤ t := (by positivity : 0 ≤ T/2).trans ht.1
