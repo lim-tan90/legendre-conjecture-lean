@@ -293,6 +293,9 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 临界线均方也已得到两项展开。[平移公式](docs/layer4-sharp-fourth-moment.md#power-weights-and-shifted-polynomial-means)
 覆盖临界线两侧。
 
+再对长度为 `R` 的平移区间取平均后，临界线均方的两项展开适用于
+`HR≥M²`，包括 `H=R=M`。[正偏移相关和与双重均方](docs/layer4-sharp-fourth-moment.md#smoothing-at-the-polynomial-length)。
+
 **短除数多项式逼近（2026-12-02）。** 把有限 ξ 轮廓移至实部 `−1/4`，
 穿过的留数等于未平滑的除数多项式。均方误差保留被截掉的临界系数能量，
 长度为 `M` 的短头项带有 `sqrt(M/T)` 因子。
@@ -348,7 +351,7 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 该估计涵盖中段和无穷尾部。[反射混合积分估计](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral)也已证明。
 [证明与剩余估计](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean)。
 
-当前验证包括 **4,482 项构建**、**9,746 个定理的公理审计**、**468 个 Lean 文件**和 **266 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+当前验证包括 **4,486 项构建**、**9,794 个定理的公理审计**、**472 个 Lean 文件**和 **268 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
@@ -457,7 +460,7 @@ C 是包含 B 的固定正数表达式；已证明 B 有限，未计算其数值
 [`ZetaArgumentPrinciple.lean`](Legendre/ZetaArgumentPrinciple.lean) 另已证明高处圆盘在边界无零点时
 `∮ ζ′/ζ = 2πi localZetaDegree`，按解析重数计数。
 [范围检查表](docs/formalization-roadmap.md#layer-2--riemann-zeta-foundations) 现已为每项 Layer 2 范围与建议切片列出证明，
-包括全局 N(T) 界和局部辐角原理接口。零密度估计及短区间 PNT 误差仍属后续层级，尚未证明勒让德猜想。
+包括全局 N(T) 界和局部辐角原理接口。Layer 4 已证明零密度估计。Layer 5 的短区间 PNT 转换仍待完成，尚未证明勒让德猜想。
 
 **带误差的截断 Perron 公式（2026-10-31）**：
 [`PerronError.lean`](Legendre/PerronError.lean) 证明，对 x>0、σ>1、T>0，
@@ -1070,6 +1073,10 @@ Hermitian 矩阵及对偶性论证，以及既约分数的特化。
 [`ZeroDetector/FrequencyLCM.lean`](Legendre/ZeroDetector/FrequencyLCM.lean)、
 [`ZeroDetector/DivisorSquareMean.lean`](Legendre/ZeroDetector/DivisorSquareMean.lean) 和
 [`ZeroDetector/CoefficientEnergy.lean`](Legendre/ZeroDetector/CoefficientEnergy.lean)。
+[ShiftedDivisorCorrelation.lean](Legendre/Layer4/FourthMoment/ShiftedDivisorCorrelation.lean)
+通过上述本地模块改编了
+[Arithmetic/FrequencyLCM.lean](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/lean/OAI/NumberTheory/Ostmann/Arithmetic/FrequencyLCM.lean)
+的最大公约数坐标论证，将最大公约数限制为正偏移量的约数。
 [`Legendre/GammaBounds/`](Legendre/GammaBounds/) 中的 Gamma 商估计还改编
 `ZeroDensity/LogNormDerivative.lean`、`DigammaTailEstimate.lean`、
 `SharpDigammaStrip.lean`、`GammaNormDerivative.lean`、`SharpGammaHorizontal.lean`、

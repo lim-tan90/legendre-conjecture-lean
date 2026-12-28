@@ -457,7 +457,7 @@ sieve, and mean-value/large-value estimates for Dirichlet polynomials
 
 **Why.** This is the input that makes short intervals possible.
 
-**Current state (2026-12-02).** The Ingham curve has a uniform fifth-log
+**Current state.** The Ingham curve has a uniform fifth-log
 bound. Global Huxley `12/5`, the full curved Huxley and Guth–Maynard
 estimates, and the combined `30/13` bound cover all real parts in
 `[1/2,1]`, all `T≥2`, and analytic multiplicities. The zeta fourth moment
@@ -660,6 +660,13 @@ The closed-strip exponents are `1/2−2σ/3` for `σ≤1/2` and
 `T (log T)^4/(2π²)` with absolute error `O(T (1+log T)^3)` uniformly
 for every `T ≥ 2`.
 [Statement and proof](layer4-sharp-fourth-moment.md#quantitative-remainder).
+
+**Arithmetic refinements.** The harmonic divisor-square sum and finite
+divisor-polynomial means have two explicit logarithmic terms. The
+[smoothed estimate](layer4-sharp-fourth-moment.md#smoothing-at-the-polynomial-length)
+allows both averaging lengths to equal the polynomial length. The full
+fourth-moment polynomial and a power-saving remainder remain open.
+
 
 **Acceptance criteria.**
 

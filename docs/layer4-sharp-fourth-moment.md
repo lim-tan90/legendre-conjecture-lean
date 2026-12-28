@@ -153,6 +153,33 @@ integrals evaluate to `1/4` and `1/3`. These are estimates for finite
 Dirichlet polynomials. The full zeta fourth moment still requires
 control of the contour and reflection terms at the same precision.
 
+## Smoothing at the polynomial length
+
+For the critical polynomial `P(t)=∑_{n≤N} d(n)n^(−1/2−it)`, put `L=log N`
+and let `b` be the cubic coefficient of the harmonic divisor-square sum.
+For `N≥1`, real `A`, and nonnegative lengths with `HR≥N²`, Lean proves
+
+```text
+∫₀ᴿ ∫_{A}^{A+H} |P(t+s)|² dt ds
+  = HR (L⁴/(4π²) + b L³) + O(HR (1+L)²).
+```
+
+Both lengths can equal `N`. The extra average over translations is
+essential to this argument. The single-interval two-term estimate above
+still assumes `H≥N(1+log N)`.
+
+* [Shifted divisor correlation](../Legendre/Layer4/FourthMoment/ShiftedDivisorCorrelation.lean)
+  bounds `∑_{n≤N−h} d(n)d(n+h)` by `8N(1+log h)(1+log N)²` for positive
+  integer `h`. Pairing complementary divisors reduces the count to two
+  congruences with moduli at most `√N`. Their gcd divides the shift.
+* [Pair weights](../Legendre/Layer4/FourthMoment/DivisorPairWeight.lean)
+  sum this bound against `1/h²`. The series `∑ (1+log h)/h²` converges.
+* [Two interval kernels](../Legendre/Layer4/FourthMoment/DoubleMeanKernel.lean)
+  give a squared reciprocal frequency gap. Comparing it with the integer
+  gap yields an [off-diagonal error](../Legendre/Layer4/FourthMoment/DivisorDoubleMean.lean)
+  of `O(N²(1+log N)²)`, uniform in the endpoints. The condition on
+  `HR` lets the quadratic error of the arithmetic diagonal absorb it.
+
 ## Short divisor-polynomial approximation
 
 For a shell `[T/2,T]`, choose integers `1≤M≤T` and `10T≤N≤16T`

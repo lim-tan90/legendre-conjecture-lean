@@ -480,6 +480,10 @@ import all Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates
 import all Legendre.Layer4.FourthMoment.XiSquareMixedLimit
 import all Legendre.Layer4.FourthMoment.XiRightMixedCorrelation
 import all Legendre.Layer4.FourthMoment.XiSmoothedMeanRemainder
+import all Legendre.Layer4.FourthMoment.DivisorDoubleMean
+import all Legendre.Layer4.FourthMoment.DoubleMeanKernel
+import all Legendre.Layer4.FourthMoment.DivisorPairWeight
+import all Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation
 import all Legendre.Layer4.FourthMoment.ShiftedDivisorMean
 import all Legendre.Layer4.FourthMoment.DivisorSquareLogTilt
 import all Legendre.Layer4.FourthMoment.DivisorSquarePower
@@ -10579,3 +10583,53 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_right_shift_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_square_integer_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.divisorShift.eq_1"
+
+-- Shifted divisor correlations and the double mean.
+#print axioms Legendre.Density.Moment.abs_double_mean_sub_diagonal
+#print axioms Legendre.Density.Moment.pairWeight_bound
+#print axioms Legendre.Density.Moment.shifted_divisor_correlation
+#print axioms Legendre.Literature.layer4_critical_divisor_double_mean_comparator
+#print axioms Legendre.Literature.layer4_shifted_divisor_correlation_comparator
+#print axioms Legendre.Zeta.xiCriticalPolynomial_double_mean_error
+#print axioms Legendre.Zeta.xiCriticalPolynomial_double_mean_two_terms
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.coeff._proof_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.log_pair_bound"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.log_pair_bound._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_8"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.xiCriticalPolynomial_double_mean_error._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.xiCriticalPolynomial_double_mean_error._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight.eq_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_bound._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_8"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DoubleMeanKernel.0.Legendre.Density.Moment.averaged_kernel_identity"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DoubleMeanKernel.0.Legendre.Density.Moment.translated_diagonal"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_count"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_count._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_count._proof_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._proof_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._proof_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_lcm_sum"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_lcm_sum._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_lcm_sum._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_pair_bound"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_pair_bound._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.small_divisors"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_double_mean_boundary_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_successor_consumer"

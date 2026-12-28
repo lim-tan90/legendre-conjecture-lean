@@ -36,6 +36,10 @@ public import Legendre.Layer4.ZetaFourthMomentConcentration
 public import Legendre.Layer4.FourthMoment.XiMellinKernelDerivative
 public import Legendre.Layer4.FourthMoment.XiLeftMixedCorrelation
 public import Legendre.Layer4.FourthMoment.XiSmoothedMeanRemainder
+public import Legendre.Layer4.FourthMoment.DivisorDoubleMean
+public import Legendre.Layer4.FourthMoment.DoubleMeanKernel
+public import Legendre.Layer4.FourthMoment.DivisorPairWeight
+public import Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation
 public import Legendre.Layer4.FourthMoment.ShiftedDivisorMean
 public import Legendre.Layer4.FourthMoment.DivisorSquareLogTilt
 public import Legendre.Layer4.FourthMoment.DivisorSquarePower

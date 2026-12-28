@@ -1947,6 +1947,22 @@ theorem layer4_divisor_right_shift_consumer :
   refine ⟨C,hC,fun z M hz hM => ?_⟩
   simpa only [max_eq_right (Real.exp_le_one_iff.mpr hz),mul_one,Zeta.divisorShift] using h z M hM
 
+/-- The first positive shift has no loss in the logarithm of the shift. -/
+theorem layer4_divisor_successor_consumer (N : ℕ) (hN : 1 ≤ N) :
+    (∑ n ∈ Finset.Icc 1 (N-1), (n.divisors.card : ℝ)*((n+1).divisors.card : ℝ)) ≤
+      8*N*(1+Real.log N)^2 := by
+  simpa using Moment.shifted_divisor_correlation hN (show 0 < 1 by decide)
+
+/-- The two lengths may both equal the polynomial cutoff. -/
+theorem layer4_divisor_double_mean_boundary_consumer :
+    ∃ K : ℝ, 0 < K ∧ ∀ (N : ℕ) (A : ℝ), 1 ≤ N →
+      |(∫ s in (0 : ℝ)..N, ∫ t in A..A+N, ‖Zeta.xiCriticalPolynomial N (t+s)‖^2) -
+        (N : ℝ)^2*((Real.log N)^4/(4*Real.pi^2) + Moment.divisorSquareCubicCoeff*(Real.log N)^3)| ≤
+          K*(N : ℝ)^2*(1+Real.log N)^2 := by
+  obtain ⟨K,hK,h⟩ := Zeta.xiCriticalPolynomial_double_mean_two_terms
+  refine ⟨K,hK,fun N A hN => ?_⟩
+  simpa only [sq] using h N A N N hN (by positivity) (by positivity) (by rw [sq])
+
 /-- The first coefficient has residue one and a left-line mean-square saving. -/
 theorem layer4_xi_singleton_residue_mean_consumer :
     ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 1 ≤ T →

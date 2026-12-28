@@ -221,6 +221,26 @@ def ShiftedDivisorPolynomialMean : Prop :=
 theorem layer4_shifted_divisor_mean_comparator : ShiftedDivisorPolynomialMean :=
   Zeta.shiftedDivisorPolynomial_mean_two_terms
 
+/-- Both divisor arguments stay in the initial segment. -/
+def ShiftedDivisorCorrelation : Prop :=
+  ∀ N h : ℕ, 1 ≤ N → 0 < h →
+    (∑ n ∈ Finset.Icc 1 (N-h), (n.divisors.card : ℝ)*((n+h).divisors.card : ℝ)) ≤
+      8*N*(1+Real.log h)*(1+Real.log N)^2
+
+theorem layer4_shifted_divisor_correlation_comparator : ShiftedDivisorCorrelation :=
+  fun _ _ hN hh => Density.Moment.shifted_divisor_correlation hN hh
+
+/-- Smoothing by a second interval preserves both explicit arithmetic terms. -/
+def CriticalDivisorDoubleMean : Prop :=
+  ∃ K : ℝ, 0 < K ∧ ∀ (N : ℕ) (A H R : ℝ), 1 ≤ N → 0 ≤ H → 0 ≤ R → (N : ℝ)^2 ≤ H*R →
+    |(∫ s in (0 : ℝ)..R, ∫ t in A..A+H, ‖Density.dirichletPolynomial N
+      (Density.verticalCoefficients Zeta.zetaSquareCoefficient (1/2)) (t+s)‖^2) -
+      H*R*((Real.log N)^4/(4*Real.pi^2) + Density.Moment.divisorSquareCubicCoeff*(Real.log N)^3)| ≤
+        K*(H*R)*(1+Real.log N)^2
+
+theorem layer4_critical_divisor_double_mean_comparator : CriticalDivisorDoubleMean :=
+  Zeta.xiCriticalPolynomial_double_mean_two_terms
+
 /-- The normalized contour admits a short divisor-polynomial approximation
 with a length-dependent error and the actual omitted coefficient energy. -/
 def XiShortDivisorApproximation : Prop :=

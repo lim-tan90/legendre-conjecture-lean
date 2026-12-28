@@ -375,6 +375,10 @@ in the critical-line mean square on translated intervals of length
 `H≥M(1+log M)`. The [shifted formula](docs/layer4-sharp-fourth-moment.md#power-weights-and-shifted-polynomial-means)
 covers either side of the critical line.
 
+Averaging over translations of length `R` gives the two-term critical
+mean for `HR≥M²`, including `H=R=M`.
+[Shifted divisor bound and double mean](docs/layer4-sharp-fourth-moment.md#smoothing-at-the-polynomial-length).
+
 **Short divisor-polynomial approximation (2026-12-02).** A finite ξ-contour
 shift to real part `−1/4` recovers the unsmoothed divisor polynomial
 as its residue. The mean-square error retains the omitted critical
@@ -439,7 +443,7 @@ On `[T/2,T]` its squared norm integrates to
 infinite tail. The [reflection estimate](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral) supplies the remaining cancellation.
 [Proof and remaining estimates](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean).
 
-Current validation covers **4,482 build jobs**, **9,746 audited theorem declarations**, **468 Lean files** and **266 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+Current validation covers **4,486 build jobs**, **9,794 audited theorem declarations**, **472 Lean files** and **268 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -584,8 +588,8 @@ proves `∮ ζ′/ζ = 2πi localZetaDegree` on the high disk with zero-free bou
 The [scope checklist](docs/formalization-roadmap.md#layer-2--riemann-zeta-foundations)
 now has proof references for every Layer 2 scope item and suggested slice,
 including global N(T) bounds and the local argument-principle interface.
-Zero-density estimates and the needed short-interval PNT error terms remain
-later-layer work. Legendre's conjecture is not proved.
+Layer 4 now supplies the zero-density estimates. The short-interval PNT
+transfer remains open in Layer 5. Legendre's conjecture is not proved.
 
 **Truncated Perron formula with error (2026-10-31):**
 [`PerronError.lean`](Legendre/PerronError.lean) proves, for x>0, σ>1 and T>0,
@@ -1291,6 +1295,10 @@ The coefficient-energy slice also adapts
 [`ZeroDetector/FrequencyLCM.lean`](Legendre/ZeroDetector/FrequencyLCM.lean),
 [`ZeroDetector/DivisorSquareMean.lean`](Legendre/ZeroDetector/DivisorSquareMean.lean)
 and [`ZeroDetector/CoefficientEnergy.lean`](Legendre/ZeroDetector/CoefficientEnergy.lean).
+[ShiftedDivisorCorrelation.lean](Legendre/Layer4/FourthMoment/ShiftedDivisorCorrelation.lean)
+adapts the gcd-coordinate argument of
+[Arithmetic/FrequencyLCM.lean](https://github.com/openai/math/blob/4eaee87548250b2682affda7d05d947c05554bae/lean/OAI/NumberTheory/Ostmann/Arithmetic/FrequencyLCM.lean)
+through the local module above, restricting the gcd to divisors of a positive shift.
 The Gamma-quotient slice under [`Legendre/GammaBounds/`](Legendre/GammaBounds/)
 additionally adapts `ZeroDensity/LogNormDerivative.lean`, `DigammaTailEstimate.lean`,
 `SharpDigammaStrip.lean`, `GammaNormDerivative.lean`, `SharpGammaHorizontal.lean`,
