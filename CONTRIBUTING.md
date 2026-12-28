@@ -62,7 +62,10 @@ If you want to formalize a new paper's theorem:
    `*Paper` definitions and their `*_iff` bridge theorems.
 2. If you have a complete proof, put it in a new module and import it from
    `Legendre.lean`.
-3. Add `#print axioms` for every new theorem in `Legendre/Audit.lean`.
+3. In `Legendre/Audit.lean`, add `import all` for each new module and
+   `#print axioms` for each theorem you write. Use `#audit_private_axioms`
+   for private names. The audit discovers tactic-generated helpers
+   (`_proof_*`, `_simp_*`, `_abel_*`) from the compiled modules.
 4. Add the bibliographic row (with DOI/arXiv) to `docs/literature.md` and the
    proof map.
 5. If the step ports or adapts external formalization code, record it in the

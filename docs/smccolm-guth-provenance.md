@@ -38,8 +38,8 @@ source, commit, source filename, license and local changes in its header.
 
 | `LargeValuesLanguage.lean` | `AffineLanguage.lean` | Finite translations, signed scalings, affine images and floor energy; existing floor image/injectivity reused |
 | `LargeValuesAffine.lean` | `AffineTransform.lean` | Actual finite affine sum/J, sharp-to-smooth majorant, complete Poisson and convolution identities |
-| `LargeValuesAffineIteration.lean` | `AffineIteration.lean` | Lemma9.2 three-region/tail estimates and explicit finite natural-number descent; fixed-source Proposition9.1 |
-| `LargeValuesAffineHeight.lean` | `AffineHeight.lean` | Height-aware Fourier mass family, stable smoothing profiles and uniform Proposition9.1 |
+| `LargeValuesAffineIteration.lean` | `AffineIteration.lean` | Lemma 9.2 three-region and tail estimates, shared finite descent `gmAffineJ_descent_of_mass_recurrence` and fixed-source Proposition 9.1 |
+| `LargeValuesAffineHeight.lean` | `AffineHeight.lean` | Height-aware Fourier mass family and stable smoothing profiles, applying the shared descent to uniform Proposition 9.1 |
 | `LargeValuesS3Refined.lean` | `CubicThreeTailRefined.lean` | Actual normalized R-square Schwartz source, complete reflected centers and selected-block Proposition10.1 |
 | `LargeValuesEnergy.lean` | `EnergyDecomposition.lean` | Coefficient-preserving reflection, difference-bin energy, exact gcd decomposition and small/large-gcd slices |
 | `LargeValuesEnergyFinal.lean` | `EnergyFinal.lean` | Natural-division endpoint correction, gcd summation, physical Propositions10.1/11.1/11.2; existing interval-cardinality lemma reused |

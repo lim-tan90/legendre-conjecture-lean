@@ -351,7 +351,7 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 该估计涵盖中段和无穷尾部。[反射混合积分估计](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral)也已证明。
 [证明与剩余估计](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean)。
 
-当前验证包括 **4,486 项构建**、**9,794 个定理的公理审计**、**472 个 Lean 文件**和 **268 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+当前验证包括 **4,486 项构建**、**9,773 个定理的公理审计**、**472 个 Lean 文件**和 **268 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
@@ -782,8 +782,8 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 
 每一行都直接链接到 GitHub 源码中的精确声明；点击 `Lnn` 锚点即可跳到对应行。
 
-审计通过 `#print axioms` 完成：每个被审计定理只依赖
-`propext`、`Classical.choice`、`Quot.sound`。
+审计逐项对手写定理和从编译模块中自动识别的辅助证明执行 `#print axioms`，
+并用 Lean 的定理总数核对报告数量。允许的公理仅有 `propext`、`Classical.choice` 和 `Quot.sound`。
 
 </details>
 

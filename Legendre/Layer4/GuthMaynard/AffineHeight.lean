@@ -727,227 +727,25 @@ theorem exists_uniform_gmAffineJ_le_height_finite_descent
           gmAffineJ f M ≤ C * T ^ delta *
             ((M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
               (M : ℝ) ^ 4 * ∫ x : ℝ, f x ^ 2) := by
-  induction r generalizing depth delta with
-  | zero =>
-      refine ⟨36992, by norm_num, ?_⟩
-      intro T hT _hbudget f _hf _hsupp _hprofile M hM hMT
-      simpa using gmAffineJ_le_proposition9_base
-        (delta := delta) (T := T) (by simpa using hhigh) hT f hM hMT
-  | succ r ih =>
-      have hdeltaIH : 0 < 3 * delta / 2 := by positivity
-      have hhighIH : (100 : ℝ) ≤
-          (3 / 2 : ℝ) ^ r * (3 * delta / 2) := by
-        convert hhigh using 1
-        rw [pow_succ]
-        ring
-      obtain ⟨Cih, hCih, hIH⟩ :=
-        ih (depth := depth + 1) hdeltaIH hhighIH
-      have halpha : 0 < delta / 8 := by positivity
-      obtain ⟨n, Cdiv, _hn, hCdiv, hfamily⟩ :=
-        exists_n_Cdiv_forall_gmAffineLemma92HeightMassRecurrence halpha
-      let Dcur : ℝ := (2 : ℝ) ^ depth *
-        D₀ (gmAffineIterationEta (delta / 8)) n
-      let Acoef : ℝ := gmAffineRegionIConstant n ^ 2
-      let Bcoef : ℝ := Cdiv * gmAffineRegionIICoreConstant
-      let Rcoef : ℝ := gmAffineRegionIITailMassConstant n Cdiv Dcur +
-        2 * gmAffineRegionIIIEnvelopeMassConstant n Dcur ^ 2
-      let C : ℝ := Acoef + Rcoef + 4 * Bcoef * Real.sqrt Cih + 1
-      have hDcur : 0 ≤ Dcur := by
-        dsimp only [Dcur]
-        exact mul_nonneg (pow_nonneg (by norm_num) _)
-          (hD₀ (gmAffineIterationEta (delta / 8)) n)
-      have hAcoef : 0 ≤ Acoef := by dsimp only [Acoef]; positivity
-      have hBcoef : 0 ≤ Bcoef := by
-        dsimp only [Bcoef]
-        exact mul_nonneg hCdiv.le gmAffineRegionIICoreConstant_nonneg
-      have hRcoef : 0 ≤ Rcoef := by
-        dsimp only [Rcoef]
-        exact add_nonneg
-          (gmAffineRegionIITailMassConstant_nonneg n hCdiv.le) (by positivity)
-      have hC : 0 < C := by dsimp only [C]; positivity
-      refine ⟨C, hC, ?_⟩
-      intro T hT hbudget f hf hsupp hprofile M hM hMT
-      have hTpos : 0 < T := by linarith
-      have hTone : 1 ≤ T := by linarith
-      have hdepthBudget : 8 * (depth : ℝ) ≤ T := by
-        have hle : (depth : ℝ) ≤ ((depth + Nat.succ r : ℕ) : ℝ) := by
-          exact_mod_cast Nat.le_add_right depth (Nat.succ r)
-        linarith
-      have hiter : GMAffineIterationSupported f :=
-        hsupp.iterationSupported hdepthBudget hTpos
-      have hratio : GMAffineHeightFourierMassBound
-          (gmAffineIterationEta (delta / 8)) T n Dcur f := by
-        simpa only [Dcur] using
-          hprofile (gmAffineIterationEta (delta / 8))
-            (gmAffineIterationEta_pos halpha) n
-      have hmassRec := hfamily hT hDcur f hf hiter hratio hM hMT
-      unfold GMAffineLemma92MassRecurrenceAt at hmassRec
-      obtain ⟨M₁, M₂, M₃, hscale, hmassRec⟩ := hmassRec
-      rcases mem_gmAffineScaleTriples.mp hscale with
-        ⟨_hM₁, _hM₁M, hM₂, hM₂M, hM₃, _hM₃M⟩
-      let Q : ℝ := T ^ gmAffineIterationEta (delta / 8)
-      have hQ : 0 < Q := by
-        dsimp only [Q]
-        exact Real.rpow_pos_of_pos hTpos _
-      let S : ℝ := gmAffineSecondPoissonCutoff T Q M₂ M₃ / Q
-      have hS : 0 < S := by
-        dsimp only [S]
-        exact div_pos (gmAffineSecondPoissonCutoff_pos hTpos hQ) hQ
-      have hTS : T ≤ S := by
-        dsimp only [S]
-        exact gmAffineSecondPoissonSmoothingScale_ge hQ
-      let ft : SchwartzMap ℝ ℝ := gmAffineTildeSchwartz S hS f
-      have hftNonneg : ∀ x, 0 ≤ ft x := by
-        dsimp only [ft]
-        exact gmAffineTildeSchwartz_nonneg S hS f hf
-      have hftSupp : GMAffineWideDepthSupported T (depth + 1) ft := by
-        dsimp only [ft]
-        exact gmAffineTildeSchwartz_wideDepthSupported_succ
-          hTpos hS hTS f hsupp
-      have hftProfile :
-          GMAffineHeightFourierMassFamilyAtDepth T D₀ (depth + 1) ft := by
-        dsimp only [ft]
-        exact gmAffineTildeSchwartz_heightFourierMassFamilyAtDepth_succ
-          hTpos.le hS D₀ hD₀ f hf hprofile
-      have hnextBudget :
-          8 * (((depth + 1) + r : ℕ) : ℝ) ≤ T := by
-        convert hbudget using 1
-        push_cast
-        ring
-      have hM₂T : (M₂ : ℝ) ≤ T ^ 4 := by
-        exact (by exact_mod_cast hM₂M : (M₂ : ℝ) ≤ M).trans hMT
-      have hJft := hIH hT hnextBudget ft hftNonneg hftSupp hftProfile
-        hM₂ hM₂T
-      let W : ℝ := (M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
-        (M : ℝ) ^ 4 * ∫ x : ℝ, f x ^ 2
-      let Wt : ℝ := (M₂ : ℝ) ^ 6 * (∫ x : ℝ, ft x) ^ 2 +
-        (M₂ : ℝ) ^ 4 * ∫ x : ℝ, ft x ^ 2
-      have hW : 0 ≤ W := by dsimp only [W]; positivity
-      have hWtW : Wt ≤ 16 * W := by
-        dsimp only [Wt, W, ft]
-        exact gmAffineTildeSchwartz_weighted_norms_le_sixteen
-          hS f hf hM₂M
-      have hJft' : gmAffineJ ft M₂ ≤
-          16 * Cih * T ^ (3 * delta / 2) * W := by
-        calc
-          gmAffineJ ft M₂ ≤ Cih * T ^ (3 * delta / 2) * Wt := by
-            simpa only [Wt] using hJft
-          _ ≤ Cih * T ^ (3 * delta / 2) * (16 * W) := by
-            exact mul_le_mul_of_nonneg_left hWtW (by positivity)
-          _ = 16 * Cih * T ^ (3 * delta / 2) * W := by ring
-      have hsqrtJft : Real.sqrt (gmAffineJ ft M₂) ≤
-          4 * Real.sqrt Cih * T ^ (3 * delta / 4) * Real.sqrt W :=
-        sqrt_le_four_mul_sqrt_rpow_mul_sqrt hCih.le hTpos.le hJft'
-      have hmixed : (M : ℝ) ^ 2 *
-          Real.sqrt (∫ x : ℝ, f x ^ 2) * Real.sqrt W ≤ W := by
-        dsimp only [W]
-        exact gmAffine_mixed_weight_le f M
-      have hpowSeven :
-          T ^ (delta / 8) * T ^ (3 * delta / 4) =
-            T ^ (7 * delta / 8) := by
-        rw [← Real.rpow_add hTpos]
-        congr 1
-        ring
-      have hpowSevenLe : T ^ (7 * delta / 8) ≤ T ^ delta :=
-        Real.rpow_le_rpow_of_exponent_le hTone (by linarith)
-      have hpowAlphaLe : T ^ (delta / 8) ≤ T ^ delta :=
-        Real.rpow_le_rpow_of_exponent_le hTone (by linarith)
-      let X : ℝ := (M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2
-      let massSq : ℝ := (∫ x : ℝ, f x) ^ 2
-      have hX : 0 ≤ X := by dsimp only [X]; positivity
-      have hXW : X ≤ W := by
-        dsimp only [X, W]
-        exact le_add_of_nonneg_right (by positivity)
-      have hmassX : massSq ≤ X := by
-        have hMreal : (1 : ℝ) ≤ M := by exact_mod_cast hM
-        have hMpow : (1 : ℝ) ≤ (M : ℝ) ^ 6 := by
-          simpa using pow_le_pow_left₀ (by norm_num : (0 : ℝ) ≤ 1) hMreal 6
-        dsimp only [massSq, X]
-        nlinarith [mul_le_mul_of_nonneg_right hMpow
-          (sq_nonneg (∫ x : ℝ, f x))]
-      have hbase :
-          Acoef * T ^ (delta / 8) * X + Rcoef * massSq ≤
-            (Acoef + Rcoef) * T ^ delta * W := by
-        have hTpow : 1 ≤ T ^ delta := Real.one_le_rpow hTone hdelta.le
-        have hXscaled : X ≤ T ^ delta * W := by
-          calc
-            X ≤ W := hXW
-            _ = 1 * W := by ring
-            _ ≤ T ^ delta * W := mul_le_mul_of_nonneg_right hTpow hW
-        have hAterm : Acoef * T ^ (delta / 8) * X ≤
-            Acoef * T ^ delta * W := by
-          calc
-            _ ≤ Acoef * T ^ delta * X := by
-              exact mul_le_mul_of_nonneg_right
-                (mul_le_mul_of_nonneg_left hpowAlphaLe hAcoef) hX
-            _ ≤ Acoef * T ^ delta * W :=
-              mul_le_mul_of_nonneg_left hXW (by positivity)
-        have hRterm : Rcoef * massSq ≤ Rcoef * T ^ delta * W := by
-          simpa only [mul_assoc] using
-            mul_le_mul_of_nonneg_left (hmassX.trans hXscaled) hRcoef
-        calc
-          _ ≤ Acoef * T ^ delta * W + Rcoef * T ^ delta * W :=
-            add_le_add hAterm hRterm
-          _ = _ := by ring
-      have hcore :
-          Bcoef * T ^ (delta / 8) * (M : ℝ) ^ 2 *
-              (Real.sqrt (∫ x : ℝ, f x ^ 2) *
-                Real.sqrt (gmAffineJ ft M₂)) ≤
-            (4 * Bcoef * Real.sqrt Cih) * T ^ delta * W := by
-        calc
-          _ ≤ Bcoef * T ^ (delta / 8) * (M : ℝ) ^ 2 *
-              (Real.sqrt (∫ x : ℝ, f x ^ 2) *
-                (4 * Real.sqrt Cih * T ^ (3 * delta / 4) *
-                  Real.sqrt W)) := by
-            have hsqrtMul :
-                Real.sqrt (∫ x : ℝ, f x ^ 2) *
-                    Real.sqrt (gmAffineJ ft M₂) ≤
-                  Real.sqrt (∫ x : ℝ, f x ^ 2) *
-                    (4 * Real.sqrt Cih * T ^ (3 * delta / 4) *
-                      Real.sqrt W) :=
-              mul_le_mul_of_nonneg_left hsqrtJft (Real.sqrt_nonneg _)
-            exact mul_le_mul_of_nonneg_left hsqrtMul (by positivity)
-          _ = (4 * Bcoef * Real.sqrt Cih) * T ^ (7 * delta / 8) *
-              ((M : ℝ) ^ 2 * Real.sqrt (∫ x : ℝ, f x ^ 2) *
-                Real.sqrt W) := by rw [← hpowSeven]; ring
-          _ ≤ (4 * Bcoef * Real.sqrt Cih) * T ^ (7 * delta / 8) * W :=
-            mul_le_mul_of_nonneg_left hmixed (by positivity)
-          _ ≤ (4 * Bcoef * Real.sqrt Cih) * T ^ delta * W := by
-            exact mul_le_mul_of_nonneg_right
-              (mul_le_mul_of_nonneg_left hpowSevenLe (by positivity)) hW
-      have hrecNorm : gmAffineJ f M ≤
-          Acoef * T ^ (delta / 8) * X +
-            Bcoef * T ^ (delta / 8) * (M : ℝ) ^ 2 *
-              (Real.sqrt (∫ x : ℝ, f x ^ 2) *
-                Real.sqrt (gmAffineJ ft M₂)) + Rcoef * massSq := by
-        convert hmassRec using 1
-        all_goals
-          dsimp only [Acoef, Bcoef, Rcoef, Dcur, Q, S, ft, X, massSq]
-          ring
-      calc
-        gmAffineJ f M ≤ _ := hrecNorm
-        _ ≤ (Acoef + Rcoef) * T ^ delta * W +
-            (4 * Bcoef * Real.sqrt Cih) * T ^ delta * W := by
-          linarith
-        _ ≤ C * T ^ delta * W := by
-          let K : ℝ := 4 * Bcoef * Real.sqrt Cih
-          have hTW : 0 ≤ T ^ delta * W :=
-            mul_nonneg (Real.rpow_nonneg hTpos.le _) hW
-          have hcoeff : Acoef + Rcoef + K ≤ Acoef + Rcoef + K + 1 :=
-            le_add_of_nonneg_right (by norm_num)
-          calc
-            _ = (Acoef + Rcoef + K) * (T ^ delta * W) := by
-              dsimp only [K]
-              ring
-            _ ≤ (Acoef + Rcoef + K + 1) * (T ^ delta * W) :=
-              mul_le_mul_of_nonneg_right hcoeff hTW
-            _ = C * T ^ delta * W := by
-              dsimp only [C, K]
-              ring
-        _ = C * T ^ delta *
-            ((M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
-              (M : ℝ) ^ 4 * ∫ x : ℝ, f x ^ 2) := by
-          rfl
+  let P := fun (T : ℝ) (d : ℕ) (f : SchwartzMap ℝ ℝ) =>
+    GMAffineWideDepthSupported T d f ∧ GMAffineHeightFourierMassFamilyAtDepth T D₀ d f
+  have smooth : ∀ {T S : ℝ} {d : ℕ}, 0 < T → (hS : 0 < S) → T ≤ S →
+      ∀ f : SchwartzMap ℝ ℝ, (∀ x, 0 ≤ f x) → P T d f →
+        P T (d+1) (gmAffineTildeSchwartz S hS f) := by
+    intro T S d hT hS hTS f hf hp
+    exact ⟨gmAffineTildeSchwartz_wideDepthSupported_succ hT hS hTS f hp.1,
+      gmAffineTildeSchwartz_heightFourierMassFamilyAtDepth_succ hT.le hS D₀ hD₀ f hf hp.2⟩
+  have step := gmAffineJ_descent_of_mass_recurrence 8 (by norm_num) P smooth
+  obtain ⟨C,hC,h⟩ := step (by
+    intro d α hα
+    obtain ⟨n,Cdiv,_,hCdiv,hfamily⟩ :=
+      exists_n_Cdiv_forall_gmAffineLemma92HeightMassRecurrence hα
+    refine ⟨n,Cdiv,2^d*D₀ (gmAffineIterationEta α) n,hCdiv,?_⟩
+    intro T hT hb f hf hp M hM hMT
+    exact hfamily hT (mul_nonneg (by positivity) (hD₀ _ n)) f hf
+      (hp.1.iterationSupported hb (by linarith))
+      (hp.2 _ (gmAffineIterationEta_pos hα) n) hM hMT) r depth hdelta hhigh
+  exact ⟨C,hC,fun hT hb f hf hs hp => h hT hb f hf ⟨hs,hp⟩⟩
 
 /-- Correct height-family form of Guth--Maynard Proposition 9.1.  One
 The constant works simultaneously for every physical height and every source

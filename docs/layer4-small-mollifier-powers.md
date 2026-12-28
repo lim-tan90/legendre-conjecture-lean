@@ -103,9 +103,10 @@ curved-density obligation is the additional analytic input above sigma=5/6.
 threshold W^k/(kA). `HuxleyPoweredLengths.lean` turns the parameter selection
 into actual integer block lengths. `HuxleyPoweredCount.lean` bounds both
 analytic numerators by the curved exponent, with explicit amplitude,
-threshold and log^16 losses. `HuxleyShortBlock.lean` uses the divisor
-subpower bound and log absorption to prove, uniformly in the block and all
-sample real parts,
+threshold and log^16 losses. `HuxleyWindowBlockEpsilon.lean` absorbs the
+divisor and logarithmic losses once for both length windows.
+`HuxleyShortBlock.lean` selects the power for the fixed window and obtains,
+uniformly in the block and all sample real parts,
 
 ```
 R <= C_(r,delta,epsilon) W^(-6K) T^(3(1-sigma)/(3*sigma-1)+epsilon),

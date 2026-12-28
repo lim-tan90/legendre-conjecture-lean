@@ -184,6 +184,12 @@ def parse_axiom_output(output: str) -> dict[str, set[str]]:
 
 def check_axioms(lakefile: str, skip_build: bool) -> list[str]:
     errors: list[str] = []
+    audit_file = ROOT / "Legendre" / "Audit.lean"
+    imports = set(re.findall(r"^import all (Legendre\.\S+)", audit_file.read_text(encoding="utf-8"), re.M))
+    for path in audit_file.parent.rglob("*.lean"):
+        module = ".".join(path.relative_to(ROOT).with_suffix("").parts)
+        if path != audit_file and module not in imports:
+            errors.append(f"missing `import all {module}` in Legendre/Audit.lean")
 
     if not skip_build:
         build = run(["lake", "-f", lakefile, "build"])
@@ -206,36 +212,29 @@ def check_axioms(lakefile: str, skip_build: bool) -> list[str]:
         errors.append("axiom output mentions `sorryAx`")
 
     found = parse_axiom_output(output)
-    expected = expected_axiom_targets()
+    expected = set(expected_axiom_targets())
     if not expected:
-        errors.append("no `#print axioms` targets found in Legendre/Audit.lean")
-        return errors
+        errors.append("no explicit theorem targets found in Legendre/Audit.lean")
+    for name in sorted(expected - found.keys()):
+        errors.append(f"missing `#print axioms` output for `{name}`")
+    for name, axioms in found.items():
+        extra = axioms - ALLOWED_AXIOMS
+        if extra:
+            errors.append(f"`{name}` depends on non-whitelisted axioms: {sorted(extra)}")
 
-    for short_name in expected:
-        matches = [
-            name
-            for name in found
-            if name == short_name or name.endswith("." + short_name)
-        ]
-        if not matches:
-            errors.append(f"missing `#print axioms` output for `{short_name}`")
-            continue
-        for name in matches:
-            extra = found[name] - ALLOWED_AXIOMS
-            if extra:
-                errors.append(
-                    f"`{name}` depends on non-whitelisted axioms: "
-                    f"{sorted(extra)}"
-                )
-
-    # Guard against a parser change silently producing zero checks.
-    if len(found) < len(expected) // 2:
-        errors.append(
-            f"parsed only {len(found)} axiom lines for {len(expected)} targets; "
-            "refusing to trust the audit output"
-        )
-
-    print(f"\nParsed {len(found)} #print axioms entries, {len(expected)} expected.")
+    # Count all theorem declarations independently of the printed reports.
+    # An omitted manual entry or a skipped generated proof must fail CI.
+    inventory = re.findall(r"Project theorem inventory: (\d+) total, (\d+) generated", output)
+    if len(inventory) != 1:
+        errors.append("missing or ambiguous Lean theorem inventory")
+    else:
+        total, generated = map(int, inventory[0])
+        if len(found) != total or len(expected) + generated != total:
+            errors.append(
+                f"theorem inventory mismatch: {total} declarations, {len(found)} reports, "
+                f"{len(expected)} explicit targets and {generated} generated proofs"
+            )
+        print(f"\nParsed {len(found)} #print axioms entries, {total} expected.")
     return errors
 
 

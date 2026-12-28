@@ -6,12 +6,34 @@ Local epsilon absorption for powered blocks already in the useful window.
 The parameter selection is separate; sigma may range all the way to one.
 -/
 module
-public import Legendre.Layer4.HuxleyShortBlock
+public import Legendre.Layer4.HuxleyPoweredCount
 
 @[expose] public section
 namespace Legendre.Density.Moment
 open Complex Set
 open scoped BigOperators
+
+theorem exists_one_add_log_pow_le_rpow (j : ℕ) (ε : ℝ) (hε : 0 < ε) :
+    ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T → (1+Real.log T)^j ≤ C*T^ε := by
+  obtain ⟨C,hC,hb⟩ := Zeta.exists_log_pow_le_rpow j hε
+  have hl2 : 0 < Real.log 2 := Real.log_pos (by norm_num)
+  let D := 1+1/Real.log 2
+  have hD : 0 < D := by dsimp [D]; positivity
+  refine ⟨D^j*C,by positivity,?_⟩
+  intro T hT
+  have hlT : 0 ≤ Real.log T := Real.log_nonneg (by linarith)
+  have h2T : Real.log 2 ≤ Real.log T := Real.log_le_log (by norm_num) hT
+  have hL : 1+Real.log T ≤ D*Real.log T := by
+    have hh : 1 ≤ Real.log T/Real.log 2 := (le_div_iff₀ hl2).mpr (by simpa using h2T)
+    rw [div_eq_mul_inv] at hh
+    dsimp [D]
+    simp only [one_div]
+    nlinarith
+  calc
+    _ ≤ (D*Real.log T)^j := pow_le_pow_left₀ (by linarith) hL j
+    _ = D^j*(Real.log T)^j := mul_pow _ _ _
+    _ ≤ D^j*(C*T^ε) := mul_le_mul_of_nonneg_left (hb T hT) (by positivity)
+    _ = _ := by ring
 
 /-- Uniform epsilon-loss count for every actual powered block in the length window. -/
 theorem huxley_window_block_epsilon_count (r K : ℕ) (hK : 1 ≤ K) (ε : ℝ) (hε : 0 < ε) :

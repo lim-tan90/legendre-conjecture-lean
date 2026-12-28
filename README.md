@@ -443,7 +443,7 @@ On `[T/2,T]` its squared norm integrates to
 infinite tail. The [reflection estimate](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral) supplies the remaining cancellation.
 [Proof and remaining estimates](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean).
 
-Current validation covers **4,486 build jobs**, **9,794 audited theorem declarations**, **472 Lean files** and **268 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+Current validation covers **4,486 build jobs**, **9,773 audited theorem declarations**, **472 Lean files** and **268 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -966,8 +966,10 @@ global `30/13` bound.
 Each row links directly to the exact declaration in the GitHub source; click the
 `Lnn` anchor to jump to that line.
 
-The audit works by `#print axioms`: every audited theorem depends only on
-`propext`, `Classical.choice`, `Quot.sound`.
+The audit runs `#print axioms` for each explicitly listed theorem and for
+tactic-generated proofs discovered in the compiled modules. It checks the
+report count against Lean’s theorem inventory and permits only `propext`,
+`Classical.choice` and `Quot.sound`.
 
 </details>
 

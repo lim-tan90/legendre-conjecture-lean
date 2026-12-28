@@ -3,7 +3,7 @@ Copyright (c) 2026 The Legendre formalization contributors.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
-public import Legendre.Layer4.FourthMoment.ZetaFourthMomentCubicShell
+public import Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder
 
 @[expose] public section
 namespace Legendre.Zeta

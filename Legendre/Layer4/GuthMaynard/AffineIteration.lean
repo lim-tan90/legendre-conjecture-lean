@@ -8973,36 +8973,7 @@ theorem exists_n_Cdiv_forall_gmAffineLemma92MassRecurrence
   refine ⟨n, Cdiv, hn, hCdiv, ?_⟩
   intro f hf hsupp hratio T hT M hM hMT
   obtain ⟨Ctail, hCtail, hproduct, hrec⟩ := hfamily f hf hsupp
-  have hsource := hrec hT hM hMT
-  unfold GMAffineLemma92RecurrenceAt at hsource
-  obtain ⟨M₁, M₂, M₃, hscale, hsource⟩ := hsource
-  have htail :=
-    (gmAffineRegionIITailAbsorptionConstant_le_invariant
-      n f hCdiv.le hCtail hproduct).trans
-      (gmAffineRegionIITailInvariantBound_le_mass_sq
-        n f hf hCdiv.le hD hratio)
-  have hmass : 0 ≤ ∫ x : ℝ, f x := integral_nonneg hf
-  have henvNonneg := gmAffineRegionIIIEnvelopeConstant_nonneg n f
-  have henvMassNonneg :=
-    gmAffineRegionIIIEnvelopeMassConstant_nonneg n hD
-  have henv := gmAffineRegionIIIEnvelopeConstant_le_mass n f hratio
-  have henvSq :
-      gmAffineRegionIIIEnvelopeConstant n f ^ 2 ≤
-        (gmAffineRegionIIIEnvelopeMassConstant n D *
-          ∫ x : ℝ, f x) ^ 2 :=
-    (sq_le_sq₀ henvNonneg (mul_nonneg henvMassNonneg hmass)).2 henv
-  have hhigh :
-      2 * gmAffineRegionIIIEnvelopeConstant n f ^ 2 ≤
-        2 * gmAffineRegionIIIEnvelopeMassConstant n D ^ 2 *
-          (∫ x : ℝ, f x) ^ 2 := by
-    calc
-      _ ≤ 2 * (gmAffineRegionIIIEnvelopeMassConstant n D *
-          ∫ x : ℝ, f x) ^ 2 :=
-        mul_le_mul_of_nonneg_left henvSq (by norm_num)
-      _ = _ := by ring
-  unfold GMAffineLemma92MassRecurrenceAt
-  refine ⟨M₁, M₂, M₃, hscale, hsource.trans ?_⟩
-  exact add_le_add (add_le_add le_rfl (add_le_add le_rfl htail)) hhigh
+  exact (hrec hT hM hMT).toMassRecurrence hf hCdiv.le hCtail hproduct hD hratio
 
 /-- Uniform, iteratable conclusion of source Lemma 9.2 for every
 nonnegative input satisfying one selected Fourier-to-mass bound.  All
@@ -9131,32 +9102,10 @@ theorem exists_uniform_constants_gmAffineLemma92Recurrence
         (M : ℝ) ≤ T ^ 4 →
         GMAffineLemma92RecurrenceAt delta Cdiv Ctail n T
           (by linarith [hT]) f M := by
-  have hetaPos := gmAffineIterationEta_pos hdelta
-  obtain ⟨n, hn⟩ := exists_nat_mul_ge_of_pos
-    (eta := gmAffineIterationEta delta) (A := 31) hetaPos
-  have hnUpper : gmAffineIterationEta delta * n ≤ (n : ℝ) := by
-    have hetaUpper := gmAffineIterationEta_le_one delta
-    have hnNonneg : (0 : ℝ) ≤ n := by positivity
-    nlinarith
-  have hnReal : (31 : ℝ) ≤ n := hn.trans hnUpper
-  have hnNat : 31 ≤ n := by exact_mod_cast hnReal
-  have hnOne : 1 ≤ n := by omega
-  obtain ⟨Cdiv, Ctail, hCdiv, hCtail, huniform⟩ :=
-    exists_uniform_constants_gmAffineLemma92Components
-      hetaPos n hnOne f hf hsupp
-  refine ⟨n, Cdiv, Ctail, hn, hCdiv, hCtail, ?_⟩
-  intro T hT M hM hMT
-  have hTone : 1 ≤ T := by linarith
-  have hQ : 1 ≤ T ^ gmAffineIterationEta delta :=
-    one_le_rpow_gmAffineIterationEta hdelta hTone
-  have hY : 0 < T ^ (6 : ℕ) := pow_pos (by linarith) 6
-  have hQMY := gmAffineIterationQ_mul_M_le_four_Y
-    (delta := delta) hTone hMT
-  have hcomponents := huniform
-    (T := T) (Q := T ^ gmAffineIterationEta delta)
-    (Y := T ^ (6 : ℕ)) hTone hQ hY hM hMT hQMY
-  exact gmAffineLemma92ComponentsAt_to_recurrence
-    hdelta hT hCdiv.le f hMT hn hcomponents
+  obtain ⟨n, Cdiv, hn, hCdiv, hfamily⟩ :=
+    exists_n_Cdiv_forall_gmAffineLemma92Recurrence hdelta
+  obtain ⟨Ctail, hCtail, _, hrec⟩ := hfamily f hf hsupp
+  exact ⟨n, Cdiv, Ctail, hn, hCdiv, hCtail, hrec⟩
 
 /-- Guth--Maynard Lemma 9.2 after the source choices `Q=T^eta` and
 `Y=T^6`.  A single natural Fourier-decay order is chosen before the
@@ -9192,130 +9141,10 @@ theorem exists_gmAffineJ_le_source_lemma92_recurrence
                     · exact Real.rpow_pos_of_pos (by linarith) _) f) M₂)) +
             gmAffineRegionIITailAbsorptionConstant n f Cdiv Ctail) +
           2 * gmAffineRegionIIIEnvelopeConstant n f ^ 2 := by
-  have hTone : 1 ≤ T := by linarith
-  have hTpos : 0 < T := by linarith
-  have hetaPos := gmAffineIterationEta_pos hdelta
-  obtain ⟨n, hn⟩ := exists_nat_mul_ge_of_pos
-    (eta := gmAffineIterationEta delta) (A := 31) hetaPos
-  have hnUpper : gmAffineIterationEta delta * n ≤ (n : ℝ) := by
-    have hetaUpper := gmAffineIterationEta_le_one delta
-    have hnNonneg : (0 : ℝ) ≤ n := by positivity
-    nlinarith
-  have hnReal : (31 : ℝ) ≤ n := hn.trans hnUpper
-  have hnNat : 31 ≤ n := by exact_mod_cast hnReal
-  have hnOne : 1 ≤ n := by omega
-  obtain ⟨Cdiv, Ctail, hCdiv, hCtail, huniform⟩ :=
-    exists_uniform_constants_gmAffineLemma92Components
-      hetaPos n hnOne f hf hsupp
-  have hQ : 1 ≤ T ^ gmAffineIterationEta delta :=
-    one_le_rpow_gmAffineIterationEta hdelta hTone
-  have hY : 0 < T ^ (6 : ℕ) := pow_pos hTpos 6
-  have hQMY := gmAffineIterationQ_mul_M_le_four_Y
-    (delta := delta) hTone hMT
-  have hcomponents := huniform
-    (T := T) (Q := T ^ gmAffineIterationEta delta)
-    (Y := T ^ (6 : ℕ)) hTone hQ hY hM hMT hQMY
-  unfold GMAffineLemma92ComponentsAt at hcomponents
-  obtain ⟨M₁, M₂, M₃, hscale, hJ⟩ := hcomponents
-  rcases mem_gmAffineScaleTriples.mp hscale with
-    ⟨hM₁, hM₁M, hM₂, hM₂M, hM₃, hM₃M⟩
-  have hQcube := gmAffineIterationQ_cube_le hdelta hTone
-  have hregionI :
-      (gmAffineRegionIConstant n) ^ 2 *
-          (T ^ gmAffineIterationEta delta) ^ 3 * (M : ℝ) ^ 6 *
-            (∫ x : ℝ, f x) ^ 2 ≤
-        (gmAffineRegionIConstant n) ^ 2 * T ^ delta *
-          (M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 := by
-    gcongr
-  have hcoreScale := gmAffineIterationRegionIIScaleFactor_le
-    hdelta hT hM₁M hM₃ hMT
-  have hcore :
-      Cdiv * gmAffineRegionIICoreConstant *
-          (T ^ (6 : ℕ) + gmAffineFirstPoissonRadius M₁ M₃
-            (T ^ gmAffineIterationEta delta)) ^
-              gmAffineIterationEta delta *
-          (T ^ gmAffineIterationEta delta) ^ 3 * (M : ℝ) ^ 2 *
-          (Real.sqrt (∫ u : ℝ, f u ^ 2) *
-            Real.sqrt (gmAffineJ
-              (gmAffineTildeSchwartz
-                (gmAffineSecondPoissonCutoff T
-                  (T ^ gmAffineIterationEta delta) M₂ M₃ /
-                  (T ^ gmAffineIterationEta delta))
-                (by
-                  apply div_pos
-                  · exact gmAffineSecondPoissonCutoff_pos hTpos
-                      (Real.rpow_pos_of_pos hTpos _)
-                  · exact Real.rpow_pos_of_pos hTpos _) f) M₂)) ≤
-        Cdiv * gmAffineRegionIICoreConstant * T ^ delta *
-          (M : ℝ) ^ 2 *
-          (Real.sqrt (∫ u : ℝ, f u ^ 2) *
-            Real.sqrt (gmAffineJ
-              (gmAffineTildeSchwartz
-                (gmAffineSecondPoissonCutoff T
-                  (T ^ gmAffineIterationEta delta) M₂ M₃ /
-                  (T ^ gmAffineIterationEta delta))
-                (by
-                  apply div_pos
-                  · exact gmAffineSecondPoissonCutoff_pos hTpos
-                      (Real.rpow_pos_of_pos hTpos _)
-                  · exact Real.rpow_pos_of_pos hTpos _) f) M₂)) := by
-    have hcoeff : 0 ≤ Cdiv * gmAffineRegionIICoreConstant :=
-      mul_nonneg hCdiv.le gmAffineRegionIICoreConstant_nonneg
-    have hrest : 0 ≤ (M : ℝ) ^ 2 *
-        (Real.sqrt (∫ u : ℝ, f u ^ 2) *
-          Real.sqrt (gmAffineJ
-            (gmAffineTildeSchwartz
-              (gmAffineSecondPoissonCutoff T
-                (T ^ gmAffineIterationEta delta) M₂ M₃ /
-                (T ^ gmAffineIterationEta delta))
-              (by
-                apply div_pos
-                · exact gmAffineSecondPoissonCutoff_pos hTpos
-                    (Real.rpow_pos_of_pos hTpos _)
-                · exact Real.rpow_pos_of_pos hTpos _) f) M₂)) := by
-      positivity
-    calc
-      _ = (Cdiv * gmAffineRegionIICoreConstant) *
-          (((T ^ (6 : ℕ) + gmAffineFirstPoissonRadius M₁ M₃
-              (T ^ gmAffineIterationEta delta)) ^
-                gmAffineIterationEta delta *
-            (T ^ gmAffineIterationEta delta) ^ 3) *
-            ((M : ℝ) ^ 2 *
-              (Real.sqrt (∫ u : ℝ, f u ^ 2) *
-                Real.sqrt (gmAffineJ
-                  (gmAffineTildeSchwartz
-                    (gmAffineSecondPoissonCutoff T
-                      (T ^ gmAffineIterationEta delta) M₂ M₃ /
-                      (T ^ gmAffineIterationEta delta))
-                    (by
-                      apply div_pos
-                      · exact gmAffineSecondPoissonCutoff_pos hTpos
-                          (Real.rpow_pos_of_pos hTpos _)
-                      · exact Real.rpow_pos_of_pos hTpos _) f) M₂)))) := by ring
-      _ ≤ (Cdiv * gmAffineRegionIICoreConstant) *
-          (T ^ delta *
-            ((M : ℝ) ^ 2 *
-              (Real.sqrt (∫ u : ℝ, f u ^ 2) *
-                Real.sqrt (gmAffineJ
-                  (gmAffineTildeSchwartz
-                    (gmAffineSecondPoissonCutoff T
-                      (T ^ gmAffineIterationEta delta) M₂ M₃ /
-                      (T ^ gmAffineIterationEta delta))
-                    (by
-                      apply div_pos
-                      · exact gmAffineSecondPoissonCutoff_pos hTpos
-                          (Real.rpow_pos_of_pos hTpos _)
-                      · exact Real.rpow_pos_of_pos hTpos _) f) M₂)))) := by
-        apply mul_le_mul_of_nonneg_left _ hcoeff
-        exact mul_le_mul_of_nonneg_right hcoreScale hrest
-      _ = _ := by ring
-  have htail := gmAffineRegionIITailSourceBound_le_constant
-    (Ctail := Ctail) hdelta hT hCdiv.le f hMT hn
-  have hhigh := gmAffineRegionIIISourceBound_le_constant
-    (delta := delta) hTone f hMT (by omega : 8 ≤ n)
-  refine ⟨n, Cdiv, Ctail, M₁, M₂, M₃, hn, hCdiv, hCtail, hscale, ?_⟩
-  exact hJ.trans
-    (add_le_add (add_le_add hregionI (add_le_add hcore htail)) hhigh)
+  obtain ⟨n, Cdiv, Ctail, hn, hCdiv, hCtail, hrec⟩ :=
+    exists_uniform_constants_gmAffineLemma92Recurrence hdelta f hf hsupp
+  obtain ⟨M₁, M₂, M₃, hscale, hbound⟩ := hrec hT hM hMT
+  exact ⟨n, Cdiv, Ctail, M₁, M₂, M₃, hn, hCdiv, hCtail, hscale, hbound⟩
 
 /-- The source affine functional is nonnegative at every nonempty scale. -/
 theorem gmAffineJ_nonneg
@@ -9325,146 +9154,8 @@ theorem gmAffineJ_nonneg
   rw [← hEq]
   exact integral_nonneg fun _ => sq_nonneg _
 
-/-- Source conclusion of Lemma 9.2 with all explicit omitted-frequency
-constants absorbed into the coefficient.  The proof does not discard the
-tails: it first invokes `exists_gmAffineJ_le_source_lemma92_recurrence`,
-then divides their sum by the strictly positive mass term.  The zero input
-is handled separately by the crude affine estimate. -/
-theorem exists_gmAffineJ_le_source_lemma92
-    {delta T : ℝ} (hdelta : 0 < delta) (hT : 2 ≤ T)
-    (f : SchwartzMap ℝ ℝ) (hf : ∀ x, 0 ≤ f x)
-    (hsupp : GMAffineIterationSupported f)
-    {M : ℕ} (hM : 0 < M) (hMT : (M : ℝ) ≤ T ^ 4) :
-    ∃ C : ℝ, 0 < C ∧ ∃ M₁ M₂ M₃ : ℕ,
-      (M₁, M₂, M₃) ∈ gmAffineScaleTriples M ∧
-      gmAffineJ f M ≤ C * T ^ delta *
-        ((M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
-          (M : ℝ) ^ 2 *
-            (Real.sqrt (∫ u : ℝ, f u ^ 2) *
-              Real.sqrt (gmAffineJ
-                (gmAffineTildeSchwartz
-                  (gmAffineSecondPoissonCutoff T
-                    (T ^ gmAffineIterationEta delta) M₂ M₃ /
-                    (T ^ gmAffineIterationEta delta))
-                  (by
-                    apply div_pos
-                    · exact gmAffineSecondPoissonCutoff_pos
-                        (by linarith) (Real.rpow_pos_of_pos (by linarith) _)
-                    · exact Real.rpow_pos_of_pos (by linarith) _) f) M₂))) := by
-  obtain ⟨n, Cdiv, Ctail, M₁, M₂, M₃, hn, hCdiv, hCtail,
-      hscale, hrec⟩ :=
-    exists_gmAffineJ_le_source_lemma92_recurrence
-      hdelta hT f hf hsupp hM hMT
-  rcases mem_gmAffineScaleTriples.mp hscale with
-    ⟨hM₁, hM₁M, hM₂, hM₂M, hM₃, hM₃M⟩
-  have hTpos : 0 < T := by linarith
-  have hTpow : 1 ≤ T ^ delta := Real.one_le_rpow (by linarith) hdelta.le
-  have hfSqInt : Integrable (fun x : ℝ => f x ^ 2) := by
-    apply (memLp_two_iff_integrable_sq f.continuous.aestronglyMeasurable).1
-    simpa using f.memLp (2 : ENNReal)
-  by_cases hzero : f = 0
-  · have hJzero := gmAffineJ_le_crude hfSqInt hM
-    refine ⟨1, by norm_num, M₁, M₂, M₃, hscale, ?_⟩
-    have hJle : gmAffineJ f M ≤ 0 := by
-      simpa [hzero] using hJzero
-    exact hJle.trans (by positivity)
-  · obtain ⟨x, hx⟩ : ∃ x : ℝ, f x ≠ 0 := by
-      by_contra hall
-      push Not at hall
-      apply hzero
-      ext y
-      simpa using hall y
-    have hmass : 0 < ∫ x : ℝ, f x :=
-      integral_pos_of_integrable_nonneg_nonzero
-        f.continuous f.integrable hf hx
-    let X : ℝ := (M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2
-    let Y : ℝ := (M : ℝ) ^ 2 *
-      (Real.sqrt (∫ u : ℝ, f u ^ 2) *
-        Real.sqrt (gmAffineJ
-          (gmAffineTildeSchwartz
-            (gmAffineSecondPoissonCutoff T
-              (T ^ gmAffineIterationEta delta) M₂ M₃ /
-              (T ^ gmAffineIterationEta delta))
-            (by
-              apply div_pos
-              · exact gmAffineSecondPoissonCutoff_pos hTpos
-                  (Real.rpow_pos_of_pos hTpos _)
-              · exact Real.rpow_pos_of_pos hTpos _) f) M₂))
-    let A : ℝ := gmAffineRegionIConstant n ^ 2
-    let B : ℝ := Cdiv * gmAffineRegionIICoreConstant
-    let R : ℝ := gmAffineRegionIITailAbsorptionConstant n f Cdiv Ctail +
-      2 * gmAffineRegionIIIEnvelopeConstant n f ^ 2
-    have hX : 0 < X := by
-      dsimp only [X]
-      positivity
-    have hY : 0 ≤ Y := by
-      dsimp only [Y]
-      exact mul_nonneg (sq_nonneg _)
-        (mul_nonneg (Real.sqrt_nonneg _) (Real.sqrt_nonneg _))
-    have hA : 0 ≤ A := by dsimp only [A]; positivity
-    have hB : 0 ≤ B := by
-      dsimp only [B]
-      exact mul_nonneg hCdiv.le gmAffineRegionIICoreConstant_nonneg
-    have hR : 0 ≤ R := by
-      dsimp only [R]
-      exact add_nonneg
-        (gmAffineRegionIITailAbsorptionConstant_nonneg n f hCdiv.le)
-        (by positivity)
-    let D : ℝ := A + B + R / X
-    let C : ℝ := D + 1
-    have hRdiv : 0 ≤ R / X := div_nonneg hR hX.le
-    have hD : 0 ≤ D := by dsimp only [D]; positivity
-    have hC : 0 < C := by dsimp only [C]; linarith
-    have htailAbsorb : R ≤ (R / X) * T ^ delta * X := by
-      calc
-        R = 1 * R := by ring
-        _ ≤ T ^ delta * R := mul_le_mul_of_nonneg_right hTpow hR
-        _ = (R / X) * T ^ delta * X := by
-          field_simp [hX.ne']
-    have hpolynomial :
-        A * X + B * Y + (R / X) * X ≤ D * (X + Y) := by
-      dsimp only [D]
-      nlinarith [mul_nonneg hA hY, mul_nonneg hB hX.le,
-        mul_nonneg hRdiv hY]
-    have hscaled :
-        A * T ^ delta * X + B * T ^ delta * Y + R ≤
-          C * T ^ delta * (X + Y) := by
-      calc
-        A * T ^ delta * X + B * T ^ delta * Y + R ≤
-            A * T ^ delta * X + B * T ^ delta * Y +
-              (R / X) * T ^ delta * X := by linarith
-        _ = T ^ delta * (A * X + B * Y + (R / X) * X) := by ring
-        _ ≤ T ^ delta * (D * (X + Y)) :=
-          mul_le_mul_of_nonneg_left hpolynomial (Real.rpow_nonneg hTpos.le _)
-        _ ≤ T ^ delta * (C * (X + Y)) := by
-          have hDC : D ≤ C := by dsimp only [C]; linarith
-          apply mul_le_mul_of_nonneg_left
-          · exact mul_le_mul_of_nonneg_right hDC (add_nonneg hX.le hY)
-          · exact Real.rpow_nonneg hTpos.le _
-        _ = C * T ^ delta * (X + Y) := by ring
-    have hrecNorm : gmAffineJ f M ≤
-        A * T ^ delta * X +
-          (B * T ^ delta * Y +
-            gmAffineRegionIITailAbsorptionConstant n f Cdiv Ctail) +
-          2 * gmAffineRegionIIIEnvelopeConstant n f ^ 2 := by
-      convert hrec using 1
-      all_goals
-        dsimp only [A, B, X, Y]
-        ring
-    have hrec' : gmAffineJ f M ≤
-        A * T ^ delta * X + B * T ^ delta * Y + R := by
-      apply hrecNorm.trans_eq
-      dsimp only [R]
-      ring
-    refine ⟨C, hC, M₁, M₂, M₃, hscale, ?_⟩
-    change gmAffineJ f M ≤ C * T ^ delta * (X + Y)
-    exact hrec'.trans hscaled
-
-/-- Uniform-constant source conclusion of Guth--Maynard Lemma 9.2.  In
-contrast to `exists_gmAffineJ_le_source_lemma92`, the coefficient is chosen
-before the height and affine scale.  The two omitted-frequency constants are
-absorbed against the fixed positive mass `(∫ f)^2`; positivity of `M` then
-supplies the required `M^6` factor uniformly. -/
+/-- Uniform form of Lemma 9.2. Absorb the omitted frequencies before
+choosing the physical height and affine scale. -/
 theorem exists_uniform_gmAffineJ_le_source_lemma92
     {delta : ℝ} (hdelta : 0 < delta)
     (f : SchwartzMap ℝ ℝ) (hf : ∀ x, 0 ≤ f x)
@@ -9617,20 +9308,53 @@ theorem exists_uniform_gmAffineJ_le_source_lemma92
     change gmAffineJ f M ≤ C * T ^ delta * (X + Y)
     exact hrec'.trans hscaled
 
+
+/-- Specialization of the uniform bound to one height and scale. -/
+theorem exists_gmAffineJ_le_source_lemma92
+    {delta T : ℝ} (hdelta : 0 < delta) (hT : 2 ≤ T)
+    (f : SchwartzMap ℝ ℝ) (hf : ∀ x, 0 ≤ f x)
+    (hsupp : GMAffineIterationSupported f)
+    {M : ℕ} (hM : 0 < M) (hMT : (M : ℝ) ≤ T ^ 4) :
+    ∃ C : ℝ, 0 < C ∧ ∃ M₁ M₂ M₃ : ℕ,
+      (M₁, M₂, M₃) ∈ gmAffineScaleTriples M ∧
+      gmAffineJ f M ≤ C * T ^ delta *
+        ((M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
+          (M : ℝ) ^ 2 *
+            (Real.sqrt (∫ u : ℝ, f u ^ 2) *
+              Real.sqrt (gmAffineJ
+                (gmAffineTildeSchwartz
+                  (gmAffineSecondPoissonCutoff T
+                    (T ^ gmAffineIterationEta delta) M₂ M₃ /
+                    (T ^ gmAffineIterationEta delta))
+                  (by
+                    apply div_pos
+                    · exact gmAffineSecondPoissonCutoff_pos
+                        (by linarith) (Real.rpow_pos_of_pos (by linarith) _)
+                    · exact Real.rpow_pos_of_pos (by linarith) _) f) M₂))) := by
+  obtain ⟨C,hC,h⟩ := exists_uniform_gmAffineJ_le_source_lemma92 hdelta f hf hsupp
+  exact ⟨C,hC,h hT hM hMT⟩
+
 /-! ### Source Proposition 9.1 by finite natural-number descent -/
 
-/-- Uniform finite-depth form of Guth--Maynard Proposition 9.1.  The
-remaining descent length is a natural number; the source profile is fixed
-before the height and the varying smoothed input. -/
-theorem exists_uniform_gmAffineJ_le_finite_descent
-    (D₀ : ℕ → ℝ) (hD₀ : ∀ n, 0 ≤ D₀ n) (r depth : ℕ)
-    {delta : ℝ} (hdelta : 0 < delta)
+/-- Proposition 9.1 uses the same descent for a fixed profile and a
+height-dependent family. The invariant records support and Fourier control.
+At each depth the recurrence selects its constants before the input. -/
+theorem gmAffineJ_descent_of_mass_recurrence
+    (cost : ℝ) (hcost : 0 ≤ cost) (P : ℝ → ℕ → SchwartzMap ℝ ℝ → Prop)
+    (smooth : ∀ {T S : ℝ} {d : ℕ}, 0 < T → (hS : 0 < S) → T ≤ S →
+      ∀ f : SchwartzMap ℝ ℝ, (∀ x, 0 ≤ f x) → P T d f →
+        P T (d + 1) (gmAffineTildeSchwartz S hS f))
+    (step : ∀ d : ℕ, ∀ α : ℝ, 0 < α →
+      ∃ n : ℕ, ∃ Cdiv D : ℝ, 0 < Cdiv ∧
+        ∀ {T : ℝ}, (hT : 2 ≤ T) → cost * d ≤ T →
+          ∀ f : SchwartzMap ℝ ℝ, (∀ x, 0 ≤ f x) → P T d f →
+            ∀ {M : ℕ}, 0 < M → (M : ℝ) ≤ T ^ 4 →
+              GMAffineLemma92MassRecurrenceAt α Cdiv D n T (by linarith) f M)
+    (r depth : ℕ) {delta : ℝ} (hdelta : 0 < delta)
     (hhigh : (100 : ℝ) ≤ (3 / 2 : ℝ) ^ r * delta) :
     ∃ C : ℝ, 0 < C ∧
-      ∀ {T : ℝ}, 2 ≤ T → 4 * ((depth + r : ℕ) : ℝ) ≤ T →
-      ∀ (f : SchwartzMap ℝ ℝ), (∀ x, 0 ≤ f x) →
-        GMAffineDepthSupported T depth f →
-        GMAffineFourierMassProfileAtDepth D₀ depth f →
+      ∀ {T : ℝ}, 2 ≤ T → cost * ((depth + r : ℕ) : ℝ) ≤ T →
+      ∀ (f : SchwartzMap ℝ ℝ), (∀ x, 0 ≤ f x) → P T depth f →
         ∀ {M : ℕ}, 0 < M → (M : ℝ) ≤ T ^ 4 →
           gmAffineJ f M ≤ C * T ^ delta *
             ((M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
@@ -9638,7 +9362,7 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
   induction r generalizing depth delta with
   | zero =>
       refine ⟨36992, by norm_num, ?_⟩
-      intro T hT _hbudget f _hf _hsupp _hprofile M hM hMT
+      intro T hT _hbudget f _hf _hP M hM hMT
       simpa using gmAffineJ_le_proposition9_base
         (delta := delta) (T := T) (by simpa using hhigh) hT f hM hMT
   | succ r ih =>
@@ -9651,17 +9375,12 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
       obtain ⟨Cih, hCih, hIH⟩ :=
         ih (depth := depth + 1) hdeltaIH hhighIH
       have halpha : 0 < delta / 8 := by positivity
-      obtain ⟨n, Cdiv, _hn, hCdiv, hfamily⟩ :=
-        exists_n_Cdiv_forall_gmAffineLemma92Recurrence halpha
-      let Dcur : ℝ := (2 : ℝ) ^ depth * D₀ n
+      obtain ⟨n, Cdiv, Dcur, hCdiv, hfamily⟩ := step depth _ halpha
       let Acoef : ℝ := gmAffineRegionIConstant n ^ 2
       let Bcoef : ℝ := Cdiv * gmAffineRegionIICoreConstant
       let Rcoef : ℝ := gmAffineRegionIITailMassConstant n Cdiv Dcur +
         2 * gmAffineRegionIIIEnvelopeMassConstant n Dcur ^ 2
       let C : ℝ := Acoef + Rcoef + 4 * Bcoef * Real.sqrt Cih + 1
-      have hDcur : 0 ≤ Dcur := by
-        dsimp only [Dcur]
-        exact mul_nonneg (pow_nonneg (by norm_num) _) (hD₀ n)
       have hAcoef : 0 ≤ Acoef := by dsimp only [Acoef]; positivity
       have hBcoef : 0 ≤ Bcoef := by
         dsimp only [Bcoef]
@@ -9670,25 +9389,15 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
         dsimp only [Rcoef]
         exact add_nonneg
           (gmAffineRegionIITailMassConstant_nonneg n hCdiv.le) (by positivity)
-      have hC : 0 < C := by
-        dsimp only [C]
-        positivity
+      have hC : 0 < C := by dsimp only [C]; positivity
       refine ⟨C, hC, ?_⟩
-      intro T hT hbudget f hf hsupp hprofile M hM hMT
+      intro T hT hbudget f hf hP M hM hMT
       have hTpos : 0 < T := by linarith
       have hTone : 1 ≤ T := by linarith
-      have hdepthBudget : 4 * (depth : ℝ) ≤ T := by
-        have hle : (depth : ℝ) ≤ ((depth + Nat.succ r : ℕ) : ℝ) := by
-          exact_mod_cast Nat.le_add_right depth (Nat.succ r)
-        linarith
-      have hiter : GMAffineIterationSupported f :=
-        hsupp.iterationSupported hdepthBudget hTpos
-      obtain ⟨Ctail, hCtail, hproduct, hrawFamily⟩ := hfamily f hf hiter
-      have hraw := hrawFamily hT hM hMT
-      have hratio : GMAffineFourierMassBound n Dcur f := by
-        simpa only [Dcur] using hprofile n
-      have hmassRec := hraw.toMassRecurrence hf hCdiv.le hCtail hproduct
-        hDcur hratio
+      have hdepthBudget : cost * depth ≤ T :=
+        le_trans (mul_le_mul_of_nonneg_left
+          (Nat.cast_le.mpr (Nat.le_add_right depth (Nat.succ r))) hcost) hbudget
+      have hmassRec := hfamily hT hdepthBudget f hf hP hM hMT
       unfold GMAffineLemma92MassRecurrenceAt at hmassRec
       obtain ⟨M₁, M₂, M₃, hscale, hmassRec⟩ := hmassRec
       rcases mem_gmAffineScaleTriples.mp hscale with
@@ -9708,34 +9417,21 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
       have hftNonneg : ∀ x, 0 ≤ ft x := by
         dsimp only [ft]
         exact gmAffineTildeSchwartz_nonneg S hS f hf
-      have hftSupp : GMAffineDepthSupported T (depth + 1) ft := by
-        dsimp only [ft]
-        exact gmAffineTildeSchwartz_depthSupported_succ
-          hTpos hS hTS f hsupp
-      have hftProfile :
-          GMAffineFourierMassProfileAtDepth D₀ (depth + 1) ft := by
-        dsimp only [ft]
-        exact gmAffineTildeSchwartz_fourierMassProfileAtDepth_succ
-          hS D₀ hD₀ f hf hprofile
+      have hnext := smooth hTpos hS hTS f hf hP
       have hnextBudget :
-          4 * (((depth + 1) + r : ℕ) : ℝ) ≤ T := by
+          cost * (((depth + 1) + r : ℕ) : ℝ) ≤ T := by
         convert hbudget using 1
         push_cast
         ring
       have hM₂T : (M₂ : ℝ) ≤ T ^ 4 := by
         exact (by exact_mod_cast hM₂M : (M₂ : ℝ) ≤ M).trans hMT
-      have hJft := hIH hT hnextBudget ft hftNonneg hftSupp hftProfile
+      have hJft := hIH hT hnextBudget ft hftNonneg hnext
         hM₂ hM₂T
       let W : ℝ := (M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
         (M : ℝ) ^ 4 * ∫ x : ℝ, f x ^ 2
       let Wt : ℝ := (M₂ : ℝ) ^ 6 * (∫ x : ℝ, ft x) ^ 2 +
         (M₂ : ℝ) ^ 4 * ∫ x : ℝ, ft x ^ 2
-      have hW : 0 ≤ W := by
-        dsimp only [W]
-        positivity
-      have hWt : 0 ≤ Wt := by
-        dsimp only [Wt]
-        positivity
+      have hW : 0 ≤ W := by dsimp only [W]; positivity
       have hWtW : Wt ≤ 16 * W := by
         dsimp only [Wt, W, ft]
         exact gmAffineTildeSchwartz_weighted_norms_le_sixteen
@@ -9761,10 +9457,10 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
         rw [← Real.rpow_add hTpos]
         congr 1
         ring
-      have hpowSevenLe : T ^ (7 * delta / 8) ≤ T ^ delta := by
-        exact Real.rpow_le_rpow_of_exponent_le hTone (by linarith)
-      have hpowAlphaLe : T ^ (delta / 8) ≤ T ^ delta := by
-        exact Real.rpow_le_rpow_of_exponent_le hTone (by linarith)
+      have hpowSevenLe : T ^ (7 * delta / 8) ≤ T ^ delta :=
+        Real.rpow_le_rpow_of_exponent_le hTone (by linarith)
+      have hpowAlphaLe : T ^ (delta / 8) ≤ T ^ delta :=
+        Real.rpow_le_rpow_of_exponent_le hTone (by linarith)
       let X : ℝ := (M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2
       let massSq : ℝ := (∫ x : ℝ, f x) ^ 2
       have hX : 0 ≤ X := by dsimp only [X]; positivity
@@ -9781,14 +9477,12 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
       have hbase :
           Acoef * T ^ (delta / 8) * X + Rcoef * massSq ≤
             (Acoef + Rcoef) * T ^ delta * W := by
-        have hTpow : 1 ≤ T ^ delta :=
-          Real.one_le_rpow hTone hdelta.le
+        have hTpow : 1 ≤ T ^ delta := Real.one_le_rpow hTone hdelta.le
         have hXscaled : X ≤ T ^ delta * W := by
           calc
             X ≤ W := hXW
             _ = 1 * W := by ring
-            _ ≤ T ^ delta * W :=
-              mul_le_mul_of_nonneg_right hTpow hW
+            _ ≤ T ^ delta * W := mul_le_mul_of_nonneg_right hTpow hW
         have hAterm : Acoef * T ^ (delta / 8) * X ≤
             Acoef * T ^ delta * W := by
           calc
@@ -9825,8 +9519,8 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
           _ = (4 * Bcoef * Real.sqrt Cih) * T ^ (7 * delta / 8) *
               ((M : ℝ) ^ 2 * Real.sqrt (∫ x : ℝ, f x ^ 2) *
                 Real.sqrt W) := by rw [← hpowSeven]; ring
-          _ ≤ (4 * Bcoef * Real.sqrt Cih) * T ^ (7 * delta / 8) * W := by
-            exact mul_le_mul_of_nonneg_left hmixed (by positivity)
+          _ ≤ (4 * Bcoef * Real.sqrt Cih) * T ^ (7 * delta / 8) * W :=
+            mul_le_mul_of_nonneg_left hmixed (by positivity)
           _ ≤ (4 * Bcoef * Real.sqrt Cih) * T ^ delta * W := by
             exact mul_le_mul_of_nonneg_right
               (mul_le_mul_of_nonneg_left hpowSevenLe (by positivity)) hW
@@ -9837,7 +9531,7 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
                 Real.sqrt (gmAffineJ ft M₂)) + Rcoef * massSq := by
         convert hmassRec using 1
         all_goals
-          dsimp only [Acoef, Bcoef, Rcoef, Dcur, Q, S, ft, X, massSq]
+          dsimp only [Acoef, Bcoef, Rcoef, Q, S, ft, X, massSq]
           ring
       calc
         gmAffineJ f M ≤ _ := hrecNorm
@@ -9863,6 +9557,44 @@ theorem exists_uniform_gmAffineJ_le_finite_descent
             ((M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
               (M : ℝ) ^ 4 * ∫ x : ℝ, f x ^ 2) := by
           rfl
+
+
+/-- Uniform finite-depth form of Guth--Maynard Proposition 9.1.  The
+remaining descent length is a natural number; the source profile is fixed
+before the height and the varying smoothed input. -/
+theorem exists_uniform_gmAffineJ_le_finite_descent
+    (D₀ : ℕ → ℝ) (hD₀ : ∀ n, 0 ≤ D₀ n) (r depth : ℕ)
+    {delta : ℝ} (hdelta : 0 < delta)
+    (hhigh : (100 : ℝ) ≤ (3 / 2 : ℝ) ^ r * delta) :
+    ∃ C : ℝ, 0 < C ∧
+      ∀ {T : ℝ}, 2 ≤ T → 4 * ((depth + r : ℕ) : ℝ) ≤ T →
+      ∀ (f : SchwartzMap ℝ ℝ), (∀ x, 0 ≤ f x) →
+        GMAffineDepthSupported T depth f →
+        GMAffineFourierMassProfileAtDepth D₀ depth f →
+        ∀ {M : ℕ}, 0 < M → (M : ℝ) ≤ T ^ 4 →
+          gmAffineJ f M ≤ C * T ^ delta *
+            ((M : ℝ) ^ 6 * (∫ x : ℝ, f x) ^ 2 +
+              (M : ℝ) ^ 4 * ∫ x : ℝ, f x ^ 2) := by
+  let P := fun (T : ℝ) (d : ℕ) (f : SchwartzMap ℝ ℝ) =>
+    GMAffineDepthSupported T d f ∧ GMAffineFourierMassProfileAtDepth D₀ d f
+  suffices ∃ C : ℝ, 0 < C ∧ ∀ {T : ℝ}, 2 ≤ T → 4 * ((depth+r : ℕ) : ℝ) ≤ T →
+      ∀ f : SchwartzMap ℝ ℝ, (∀ x, 0 ≤ f x) → P T depth f →
+      ∀ {M : ℕ}, 0 < M → (M : ℝ) ≤ T^4 →
+        gmAffineJ f M ≤ C*T^delta*((M : ℝ)^6*(∫ x, f x)^2+(M : ℝ)^4*∫ x, f x^2) by
+    obtain ⟨C,hC,h⟩ := this
+    exact ⟨C,hC,fun hT hb f hf hs hp => h hT hb f hf ⟨hs,hp⟩⟩
+  apply gmAffineJ_descent_of_mass_recurrence 4 (by norm_num) P _ _ r depth hdelta hhigh
+  · intro T S d hT hS hTS f hf hp
+    exact ⟨gmAffineTildeSchwartz_depthSupported_succ hT hS hTS f hp.1,
+      gmAffineTildeSchwartz_fourierMassProfileAtDepth_succ hS D₀ hD₀ f hf hp.2⟩
+  · intro d α hα
+    obtain ⟨n,Cdiv,_,hCdiv,hfamily⟩ := exists_n_Cdiv_forall_gmAffineLemma92Recurrence hα
+    refine ⟨n,Cdiv,2^d*D₀ n,hCdiv,?_⟩
+    intro T hT hb f hf hp M hM hMT
+    have hs := hp.1.iterationSupported hb (by linarith)
+    obtain ⟨Ctail,ht,hprod,hraw⟩ := hfamily f hf hs
+    exact (hraw hT hM hMT).toMassRecurrence hf hCdiv.le ht hprod
+      (mul_nonneg (by positivity) (hD₀ n)) (hp.2 n)
 
 /-- Exact source-facing asymptotic statement of Guth--Maynard Proposition
 9.1 for a fixed nonnegative smooth cutoff. -/

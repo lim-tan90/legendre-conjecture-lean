@@ -659,6 +659,82 @@ private theorem gmCutoffPhase_eq_mellinIntegral
   rw [hRatioInv]
   rw [hRatioInvC]
 
+/-- Pointwise identification of the inner Fubini integral used in the Mellin
+reflection formula.  Naming this equality is essential for retaining the
+finite Dirichlet polynomial inside the outer Mellin integral. -/
+private theorem intervalIntegral_gmMellinReflectionIntegrand_eq
+    (cutoff : GMSmoothCutoff) (t r : ℝ) {N m M : ℕ}
+    (hN : 0 < N) (hm : 1 ≤ m) (hmM : m ≤ M) :
+    (∫ v in (N : ℝ)..(2 * N * M : ℝ),
+        gmMellinReflectionIntegrand cutoff t (N * m) v r) =
+      ((N * m : ℕ) : ℂ) * ((N * m : ℕ) : ℂ) ^ ((r : ℂ) * I) *
+        gmCutoffMellin cutoff r *
+          gmReflectionIntegral (t - r) N (2 * N * M) := by
+  have hAB : (N : ℝ) ≤ 2 * N * M := by
+    have hNReal : (0 : ℝ) < N := by exact_mod_cast hN
+    have hMReal : (1 : ℝ) ≤ M := by exact_mod_cast hm.trans hmM
+    nlinarith
+  have hNReal : (0 : ℝ) < N := by exact_mod_cast hN
+  have hqNat : 0 < N * m := Nat.mul_pos hN (lt_of_lt_of_le Nat.zero_lt_one hm)
+  have hqReal : (0 : ℝ) < N * m := by exact_mod_cast hqNat
+  unfold gmReflectionIntegral
+  rw [← intervalIntegral.integral_const_mul]
+  apply intervalIntegral.integral_congr
+  intro v hv
+  have hvPos : 0 < v := hNReal.trans_le
+    ((Set.uIcc_of_le hAB ▸ hv).1)
+  unfold gmMellinReflectionIntegrand
+  change
+    ((v : ℂ) / (((N : ℝ) * m : ℝ) : ℂ))⁻¹ *
+          Complex.exp (-(((r * Real.log (v / ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
+        gmCutoffMellin cutoff r *
+          Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
+      ((N * m : ℕ) : ℂ) * ((N * m : ℕ) : ℂ) ^ ((r : ℂ) * I) *
+        gmCutoffMellin cutoff r *
+          ((v : ℂ)⁻¹ * Complex.exp
+            (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)))
+  have hlog : Real.log (v / ((N : ℝ) * m)) =
+      Real.log v - Real.log ((N : ℝ) * m) :=
+    Real.log_div hvPos.ne' hqReal.ne'
+  rw [hlog]
+  have hqComplex : (((N : ℝ) * m : ℝ) : ℂ) = ((N * m : ℕ) : ℂ) := by
+    norm_num
+  rw [← hqComplex]
+  rw [Complex.cpow_def_of_ne_zero (Complex.ofReal_ne_zero.mpr hqReal.ne')]
+  rw [← Complex.ofReal_log hqReal.le]
+  have hRatioInv :
+      ((v : ℂ) / (((N : ℝ) * m : ℝ) : ℂ))⁻¹ =
+        (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ := by
+    field_simp [Complex.ofReal_ne_zero.mpr hqReal.ne',
+      Complex.ofReal_ne_zero.mpr hvPos.ne']
+  have hExpEq :
+      Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
+          Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
+        Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
+          Complex.exp (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) := by
+    rw [← Complex.exp_add, ← Complex.exp_add]
+    congr 1
+    push_cast
+    ring
+  rw [hRatioInv]
+  calc
+    (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ *
+          Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
+        gmCutoffMellin cutoff r *
+          Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
+      (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ * gmCutoffMellin cutoff r *
+        (Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
+          Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by ring
+    _ = (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ * gmCutoffMellin cutoff r *
+        (Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
+          Complex.exp (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by
+      rw [hExpEq]
+    _ = (((N : ℝ) * m : ℝ) : ℂ) *
+          Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
+        gmCutoffMellin cutoff r *
+          ((v : ℂ)⁻¹ * Complex.exp
+            (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by ring
+
 /-- Exact Mellin-reflection identity for the cutoff-weighted common
 interval.  This is the Fubini step in Guth--Maynard Lemma 6.2. -/
 theorem gmRescaledCutoffIntegral_eq_mellinReflection
@@ -710,63 +786,7 @@ theorem gmRescaledCutoffIntegral_eq_mellinReflection
         congr 1
         apply MeasureTheory.integral_congr_ae
         filter_upwards with r
-        unfold gmReflectionIntegral
-        rw [← intervalIntegral.integral_const_mul]
-        apply intervalIntegral.integral_congr
-        intro v hv
-        have hvPos : 0 < v := hNReal.trans_le
-          ((Set.uIcc_of_le hAB ▸ hv).1)
-        unfold gmMellinReflectionIntegrand
-        change
-          ((v : ℂ) / (((N : ℝ) * m : ℝ) : ℂ))⁻¹ *
-                Complex.exp (-(((r * Real.log (v / ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
-              gmCutoffMellin cutoff r *
-                Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
-            ((N * m : ℕ) : ℂ) * ((N * m : ℕ) : ℂ) ^ ((r : ℂ) * I) *
-              gmCutoffMellin cutoff r *
-                ((v : ℂ)⁻¹ * Complex.exp
-                  (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)))
-        have hlog : Real.log (v / ((N : ℝ) * m)) =
-            Real.log v - Real.log ((N : ℝ) * m) :=
-          Real.log_div hvPos.ne' hqReal.ne'
-        rw [hlog]
-        have hqComplex : (((N : ℝ) * m : ℝ) : ℂ) = ((N * m : ℕ) : ℂ) := by
-          norm_num
-        rw [← hqComplex]
-        rw [Complex.cpow_def_of_ne_zero (Complex.ofReal_ne_zero.mpr hqReal.ne')]
-        rw [← Complex.ofReal_log hqReal.le]
-        have hRatioInv :
-            ((v : ℂ) / (((N : ℝ) * m : ℝ) : ℂ))⁻¹ =
-              (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ := by
-          field_simp [Complex.ofReal_ne_zero.mpr hqReal.ne',
-            Complex.ofReal_ne_zero.mpr hvPos.ne']
-        have hExpEq :
-            Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
-                Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
-              Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
-                Complex.exp (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) := by
-          rw [← Complex.exp_add, ← Complex.exp_add]
-          congr 1
-          push_cast
-          ring
-        rw [hRatioInv]
-        calc
-          (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ *
-                Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
-              gmCutoffMellin cutoff r *
-                Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
-            (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ * gmCutoffMellin cutoff r *
-              (Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
-                Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by ring
-          _ = (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ * gmCutoffMellin cutoff r *
-              (Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
-                Complex.exp (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by
-            rw [hExpEq]
-          _ = (((N : ℝ) * m : ℝ) : ℂ) *
-                Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
-              gmCutoffMellin cutoff r *
-                ((v : ℂ)⁻¹ * Complex.exp
-                  (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by ring
+        exact intervalIntegral_gmMellinReflectionIntegrand_eq cutoff t r hN hm hmM
 
 /-- The unit-modulus primitive used for integration by parts away from the
 stationary point. -/
@@ -1152,82 +1172,6 @@ theorem intervalIntegrable_gmReflectionIntegrand {tau a b : ℝ}
   exact (Complex.continuous_ofReal.continuousAt.comp continuousAt_id).inv₀
       (Complex.ofReal_ne_zero.mpr hvPos.ne') |>.mul
     ((Complex.continuous_ofReal.continuousAt.comp hPhase).mul continuousAt_const).cexp
-
-/-- Pointwise identification of the inner Fubini integral used in the Mellin
-reflection formula.  Naming this equality is essential for retaining the
-finite Dirichlet polynomial inside the outer Mellin integral. -/
-private theorem intervalIntegral_gmMellinReflectionIntegrand_eq
-    (cutoff : GMSmoothCutoff) (t r : ℝ) {N m M : ℕ}
-    (hN : 0 < N) (hm : 1 ≤ m) (hmM : m ≤ M) :
-    (∫ v in (N : ℝ)..(2 * N * M : ℝ),
-        gmMellinReflectionIntegrand cutoff t (N * m) v r) =
-      ((N * m : ℕ) : ℂ) * ((N * m : ℕ) : ℂ) ^ ((r : ℂ) * I) *
-        gmCutoffMellin cutoff r *
-          gmReflectionIntegral (t - r) N (2 * N * M) := by
-  have hAB : (N : ℝ) ≤ 2 * N * M := by
-    have hNReal : (0 : ℝ) < N := by exact_mod_cast hN
-    have hMReal : (1 : ℝ) ≤ M := by exact_mod_cast hm.trans hmM
-    nlinarith
-  have hNReal : (0 : ℝ) < N := by exact_mod_cast hN
-  have hqNat : 0 < N * m := Nat.mul_pos hN (lt_of_lt_of_le Nat.zero_lt_one hm)
-  have hqReal : (0 : ℝ) < N * m := by exact_mod_cast hqNat
-  unfold gmReflectionIntegral
-  rw [← intervalIntegral.integral_const_mul]
-  apply intervalIntegral.integral_congr
-  intro v hv
-  have hvPos : 0 < v := hNReal.trans_le
-    ((Set.uIcc_of_le hAB ▸ hv).1)
-  unfold gmMellinReflectionIntegrand
-  change
-    ((v : ℂ) / (((N : ℝ) * m : ℝ) : ℂ))⁻¹ *
-          Complex.exp (-(((r * Real.log (v / ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
-        gmCutoffMellin cutoff r *
-          Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
-      ((N * m : ℕ) : ℂ) * ((N * m : ℕ) : ℂ) ^ ((r : ℂ) * I) *
-        gmCutoffMellin cutoff r *
-          ((v : ℂ)⁻¹ * Complex.exp
-            (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)))
-  have hlog : Real.log (v / ((N : ℝ) * m)) =
-      Real.log v - Real.log ((N : ℝ) * m) :=
-    Real.log_div hvPos.ne' hqReal.ne'
-  rw [hlog]
-  have hqComplex : (((N : ℝ) * m : ℝ) : ℂ) = ((N * m : ℕ) : ℂ) := by
-    norm_num
-  rw [← hqComplex]
-  rw [Complex.cpow_def_of_ne_zero (Complex.ofReal_ne_zero.mpr hqReal.ne')]
-  rw [← Complex.ofReal_log hqReal.le]
-  have hRatioInv :
-      ((v : ℂ) / (((N : ℝ) * m : ℝ) : ℂ))⁻¹ =
-        (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ := by
-    field_simp [Complex.ofReal_ne_zero.mpr hqReal.ne',
-      Complex.ofReal_ne_zero.mpr hvPos.ne']
-  have hExpEq :
-      Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
-          Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
-        Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
-          Complex.exp (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) := by
-    rw [← Complex.exp_add, ← Complex.exp_add]
-    congr 1
-    push_cast
-    ring
-  rw [hRatioInv]
-  calc
-    (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ *
-          Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
-        gmCutoffMellin cutoff r *
-          Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I)) =
-      (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ * gmCutoffMellin cutoff r *
-        (Complex.exp (-(((r * (Real.log v - Real.log ((N : ℝ) * m)) : ℝ) : ℂ) * I)) *
-          Complex.exp ((((t * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by ring
-    _ = (((N : ℝ) * m : ℝ) : ℂ) * (v : ℂ)⁻¹ * gmCutoffMellin cutoff r *
-        (Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
-          Complex.exp (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by
-      rw [hExpEq]
-    _ = (((N : ℝ) * m : ℝ) : ℂ) *
-          Complex.exp ((Real.log ((N : ℝ) * m) : ℂ) * ((r : ℂ) * I)) *
-        gmCutoffMellin cutoff r *
-          ((v : ℂ)⁻¹ * Complex.exp
-            (((((t - r) * Real.log v - 2 * Real.pi * v : ℝ) : ℂ) * I))) := by ring
 
 /-- Uniform first/second-derivative estimate for the common reflection
 integral.  This is the `T₀⁻¹/²` analytic core of Guth--Maynard Lemma 6.2. -/

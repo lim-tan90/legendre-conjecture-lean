@@ -996,7 +996,6 @@ elab "#audit_private_axioms " target:str : command => do
 
 /- Layer 3: every theorem in the selected PNT+ slice and the downstream bridge. -/
 #print axioms AnalyticOn.norm_le_of_norm_le_on_sphere
-#print axioms B1._proof_1
 #print axioms B1.eq_1
 #print axioms BddAboveOnRect
 #print axioms BddAbove_on_rectangle_of_bdd_near
@@ -1008,8 +1007,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms BorelCaratheodoryDeriv
 #print axioms CS.bounded
 #print axioms CS.continuous
-#print axioms CS.deriv._proof_1
-#print axioms CS.deriv._proof_2
 #print axioms CS.deriv.eq_1
 #print axioms CS.deriv_apply
 #print axioms CS.deriv_scale
@@ -1021,22 +1018,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms CS.h2
 #print axioms CS.hasDerivAt
 #print axioms CS.hasDerivAt_scale
-#print axioms CS.instCoeRealComplex._proof_1
-#print axioms CS.instCoeRealComplex._proof_2
 #print axioms CS.mk.congr_simp
 #print axioms CS.mk.inj
 #print axioms CS.mk.injEq
 #print axioms CS.mk.sizeOf_spec
-#print axioms CS.neg._proof_1
-#print axioms CS.neg._proof_2
 #print axioms CS.neg_apply
-#print axioms CS.scale._proof_1
-#print axioms CS.scale._proof_2
-#print axioms CS.scale._proof_3
-#print axioms CS.scale._proof_4
 #print axioms CS.scale.eq_1
-#print axioms CS.smul._proof_1
-#print axioms CS.smul._proof_2
 #print axioms CS.smul_apply
 #print axioms CS.tendsto_scale
 #print axioms Cf.eq_1
@@ -1090,7 +1077,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms DifferentiableAt.ofReal_comp
 #print axioms DifferentiableAt.ofReal_comp_iff
 #print axioms DiskBound
-#print axioms E._proof_1
 #print axioms EinIoo
 #print axioms FLogTtoDeltaT
 #print axioms F_add
@@ -1118,7 +1104,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms GapSize
 #print axioms GenStrengthPNT
 #print axioms GlobalBound
-#print axioms HIntegral'._proof_1
 #print axioms HIntegral.eq_1
 #print axioms HIntegral_symm
 #print axioms HasDerivAt.of_hasDerivAt_ofReal_comp
@@ -1149,11 +1134,9 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms IntervalIntegral.integral_eq_integral_of_support_subset_Icc
 #print axioms Ioi_union_Iio_mem_cocompact
 #print axioms IsBigO_to_BddAbove
-#print axioms I₁._proof_1
 #print axioms I₄.eq_1
 #print axioms I₅.eq_1
 #print axioms I₆.eq_1
-#print axioms JBlaschke._proof_1
 #print axioms JBlaschke.congr_simp
 #print axioms JBlaschkeDerivBound
 #print axioms Legendre.PNT.classicalError.eq_1
@@ -1163,7 +1146,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.PNT.eventually_classicalError_bounds
 #print axioms Legendre.PNT.exists_smoothed_truncated_formula
 #print axioms Legendre.PNT.exp_le_two_mul_classicalErrorDeriv
-#print axioms Legendre.PNT.logarithmicIntegral._proof_1
 #print axioms Legendre.PNT.logarithmicIntegral.eq_1
 #print axioms Legendre.PNT.logarithmicIntegral_eq
 #print axioms Legendre.PNT.pnt_classical_error
@@ -1183,7 +1165,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms LogDerivZetaBoundedAndHolo99
 #print axioms LogDerivZetaBoundedAndHoloGen
 #print axioms LogDerivZetaFinalBound
-#print axioms LogDerivZetaHasBound._proof_1
 #print axioms LogDerivZetaHolcLargeT1
 #print axioms LogDerivZetaHolcLargeT9
 #print axioms LogDerivZetaHolcLargeTGen
@@ -1312,8 +1293,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms VIntegral_symm
 #print axioms VerticalIntegral.eq_1
 #print axioms W1.continuous
-#print axioms W1.deriv._proof_1
-#print axioms W1.deriv._proof_2
 #print axioms W1.differentiable
 #print axioms W1.hasDerivAt
 #print axioms W1.integrable
@@ -1322,30 +1301,16 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms W1.mk.inj
 #print axioms W1.mk.injEq
 #print axioms W1.mk.sizeOf_spec
-#print axioms W1.of_Schwartz._proof_1
 #print axioms W1.smooth
-#print axioms W1.sub._proof_1
-#print axioms W1.sub._proof_2
 #print axioms W21.hf
 #print axioms W21.hf'
 #print axioms W21.hf''
-#print axioms W21.instHMulCSOfNatNatComplex._proof_1
-#print axioms W21.instHMulCSOfNatNatComplex._proof_2
-#print axioms W21.instHMulCSOfNatNatRealComplex._proof_1
-#print axioms W21.instHMulCSOfNatNatRealComplex._proof_2
-#print axioms W21.norm._proof_1
 #print axioms W21.norm_nonneg
-#print axioms W21.ofCS2._proof_1
-#print axioms W21.ofCS2._proof_2
 #print axioms W21_approximation
-#print axioms ZeroFactor._proof_1
 #print axioms ZeroFactor.eq_1
 #print axioms ZeroFactorization
 #print axioms ZeroInequality
 #print axioms ZeroInequalitySpec
-#print axioms ZeroWindow._proof_1
-#print axioms ZeroWindow._proof_2
-#print axioms ZeroWindow._proof_3
 #print axioms ZeroWindow.eq_1
 #print axioms ZeroWindowFinite
 #print axioms ZerosBound
@@ -1406,920 +1371,24 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms ZetaUpperBnd'
 #print axioms ZetaZeroFree1
 #print axioms ZetaZeroFree9
-#print axioms ZetaZeroFreeGenProp._proof_1
 #print axioms Zeta_diff_Bnd
 #print axioms Zeta_eq_int_derivZeta
-#audit_private_axioms "_private.Legendre.PNT.EulerMaclaurin.0.abs_B1_le_half._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.EulerMaclaurin.0.abs_B1_le_half._proof_1_2"
-#audit_private_axioms "_private.Legendre.PNT.EulerMaclaurin.0.integral_deriv_mul_add_const._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.fourierIntegral_self_add_deriv_deriv._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.fourierIntegral_self_add_deriv_deriv._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.fourierIntegral_self_add_deriv_deriv._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.fourierIntegral_self_add_deriv_deriv._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.fourierIntegral_self_add_deriv_deriv._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.fourierIntegral_self_add_deriv_deriv._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.fourierIntegral_self_add_deriv_deriv._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.fourierIntegral_self_add_deriv_deriv._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div_abs._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div_abs._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div_abs._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div_abs._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div_abs._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div_abs._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div_abs._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.Fourier.0.norm_oscillatory_integral_le_integral_deriv_div_abs._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.GenStrengthPNT._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_17"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I1Bound._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I2GenBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I2GenBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I2GenBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I2GenBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I2GenBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I3GenBound._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I4GenBound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_17"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_18"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.I5Bound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.IBound_aux1._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.LogDerivZetaBoundedAndHoloGen._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.LogDerivZetaBoundedAndHoloGen._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.LogDerivZetaBoundedAndHoloGen._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.MediumPNT._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._proof_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._proof_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._proof_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_19"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevClose_aux._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet_aux_integrable._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet_aux_tsum_integral._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet_aux_tsum_integral._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet_aux_tsum_integral._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevDirichlet_aux_tsum_integral._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull1._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2_aux1._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2_aux1._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.SmoothedChebyshevPull2_aux1._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.integral_evaluation._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.integral_evaluation._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.integral_evaluation._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.integral_evaluation._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.integral_evaluation._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.integral_evaluation._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.integral_evaluation._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.integral_evaluation._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.log_pow_over_xsq_integral_bounded._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.log_pow_over_xsq_integral_bounded._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.log_pow_over_xsq_integral_bounded._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.log_pow_over_xsq_integral_bounded._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MediumPNT.0.log_pow_over_xsq_integral_bounded._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Complex.ofReal_rpow._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeMass._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeMass._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeSupport_aux._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeSupport_aux._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeSupport_aux._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeSupport_aux._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeSupport_aux._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeSupport_aux._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeSupport_aux._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.DeltaSpikeSupport_aux._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Function.support_abs._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Function.support_mul_subset_of_subset._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Function.support_of_along_fiber_subset_subset._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_inv_I0i_haar._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_inv_I0i_haar._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_inv_I0i_haar._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_inv_I0i_haar._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_inv_I0i_haar._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_inv_I0i_haar._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_inv_I0i_haar._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_rpow_I0i_haar_real._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_rpow_I0i_haar_real._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_rpow_I0i_haar_real._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_rpow_I0i_haar_real._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_rpow_I0i_haar_real._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_rpow_I0i_haar_real._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MeasureTheory.integral_comp_rpow_I0i_haar_real._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinConvNonNeg_of_NonNeg._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinConvolutionTransform._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinConvolutionTransform._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinConvolutionTransform._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinConvolutionTransform._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinConvolutionTransform._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinConvolutionTransform._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinConvolutionTransform._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfPsi._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfPsi_aux._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfPsi_aux._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfPsi_aux._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfSmooth1a._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfSmooth1a._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfSmooth1a._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfSmooth1a._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfSmooth1a._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfSmooth1a._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfSmooth1a._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.MellinOfSmooth1a._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1ContinuousAt._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1ContinuousAt._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1ContinuousAt._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1ContinuousAt._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1ContinuousAt._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1ContinuousAt._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1ContinuousAt._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne_aux._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne_aux._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne_aux._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne_aux._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne_aux._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne_aux._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1LeOne_aux._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1MellinConvergent._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1MellinDifferentiable._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above_aux._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above_aux._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above_aux._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above_aux._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above_aux._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above_aux._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_above_aux._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_below._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_below._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_below._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_below._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_below._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_below._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_estimate._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_estimate._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_estimate._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_estimate._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1Properties_estimate._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.Smooth1_def_ite._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.MellinCalculus.0.support_MellinConvolution_subsets._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.Complex.nhds_hasBasis_square._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.rectangleBorder_disjoint_singleton._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.rectangleBorder_disjoint_singleton._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.rectangle_in_convex._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.rectangle_mem_nhds_iff._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.segment_reProdIm_segment_eq_convexHull._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.segment_reProdIm_segment_eq_convexHull._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.segment_reProdIm_segment_eq_convexHull._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.Rectangle.0.segment_reProdIm_segment_eq_convexHull._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.BddAbove_on_rectangle_of_bdd_near._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.BddAbove_on_rectangle_of_bdd_near._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.BddAbove_on_rectangle_of_bdd_near._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.BddAbove_on_rectangle_of_bdd_near._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.DiffVertRect_eq_UpperLowerUs._abel_1_4"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.HIntegral_congr_codiscreteWithin"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.IsBigO_to_BddAbove._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.IsBigO_to_BddAbove._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.IsBigO_to_BddAbove._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.IsBigO_to_BddAbove._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.IsBigO_to_BddAbove._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.RectangleIntegral'_eq_sumResiduesIn._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.RectangleIntegral'_eq_sumResiduesIn._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.RectangleIntegral.translate._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.RectangleIntegral.translate._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.RectangleIntegralHSplit._abel_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.RectanglePullToNhdOfPole'._abel_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin'._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin'._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin'._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin'._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin'._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin'._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin'._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin_aux1c'._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin_aux1c._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin_aux2c'._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremAtOrigin_aux2c._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.ResidueTheoremInRectangle._simp_1_9"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.VIntegral_congr_codiscreteWithin"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.holoPart_holomorphicOn"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.horizontalPath_not_eventuallyConst"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_re_add_self._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_re_add_self._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_re_add_self._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_re_add_self._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_re_add_self._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_re_add_self._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_re_add_self._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_sq_add_sq._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_sq_add_sq._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_const_div_sq_add_sq._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_self_div_sq_add_sq._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_self_div_sq_add_sq._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_self_div_sq_add_sq._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_self_div_sq_add_sq._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_self_div_sq_add_sq._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_self_div_sq_add_sq._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.integral_self_div_sq_add_sq._simp_1_7"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.intervalIntegral_congr_ae_of_codiscreteWithin_along_path"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.meromorphicOrderAt_eq_neg_one_of_simplePole"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.meromorphicOrderAt_eq_neg_one_of_simplePole._proof_1_1"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.meromorphicOrderAt_sub_principalPart_nonneg"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.principalPart_borderIntegrable"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.principalPart_meromorphicOn"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.rectangleIntegral'_sum_div_sub"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.rectangleIntegral'_toMeromorphicNFOn_eq"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.rectangleIntegral_symm._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.rectangleIntegral_symm_re._abel_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.rectangleIntegral_symm_re._simp_1_2"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.rectangle_mem_nhds_of_interior"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.rectangle_mem_nhds_of_interior._simp_1_1"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.residue_toMeromorphicNFOn_eq_residue"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.sub_principalPart_analyticAt_of_not_mem_poles"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.sum_div_rectangleBorderIntegrable"
 #audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.toMeromorphicNFOn_add_integral"
-#audit_private_axioms "_private.Legendre.PNT.ResidueCalcOnRectangles.0.verticalIntegral_split_three._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.SmoothExistence._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_17"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_18"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_19"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.SmoothExistence.0.smooth_urysohn_support_Ioo._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.Sobolev.0.W21_approximation._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.Sobolev.0.W21_approximation._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.Sobolev.0.W21_approximation._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.Sobolev.0.W21_approximation._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.Sobolev.0.W21_approximation._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.BlaschkeNonzero._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.BlaschkeNonzero._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.BlaschkeNonzero._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.BlaschkeOfZero._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.CfAnalytic._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DerivativeBound._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DiskBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DiskBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DiskBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DiskBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DiskBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DiskBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.DiskBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinIoo._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinIoo._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinIoo._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_17"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_18"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_19"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_20"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_21"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_22"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_23"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_26"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.FinalBound._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.GlobalBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.GlobalBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.GlobalBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.GlobalBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.HasProd.nnnorm._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaBdd_of_Re_ge_three_halves._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaFinalBound._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBound._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_18"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_19"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_20"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_21"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_22"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_23"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_24"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_25"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_26"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_27"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_28"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_29"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogDerivZetaUniformLogSquaredBoundStrip._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogOfAnalyticFunction._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogOfAnalyticFunction._proof_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogOfAnalyticFunction._proof_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogOfAnalyticFunction._proof_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.LogOfAnalyticFunction._proof_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_17"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_18"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftOneBound._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftTwoBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftTwoBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftTwoBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftTwoBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftTwoBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftTwoBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftTwoBound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_17"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_18"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_19"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_20"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_21"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_22"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_23"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_24"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_25"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ShiftZeroBound._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.StrongPNT._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundI._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundII._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundII._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundII._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundII._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundII._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.SumBoundII._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_17"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_18"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_19"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_20"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_21"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_22"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_23"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroInequality._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroWindowFinite._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroWindowFinite._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroWindowFinite._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroWindowFinite._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroWindowFinite._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroWindowFinite._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroWindowFinite._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZeroWindowFinite._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.Zeta1AltFormula._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.Zeta1AltFormula._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.Zeta1AltFormula._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.Zeta1AltFormula._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.Zeta1AltFormula._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.Zeta1AltFormula._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.Zeta1AltFormula._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZetaFixedLowerBound._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZetaShiftFiniteZeros._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZetaShiftFiniteZeros._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZetaShiftFiniteZeros._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZetaShiftFiniteZeros._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZetaZeroFree1._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.ZetaZeroFree1._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.analyticOrderNatAt_fun_comp_add_left._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.analyticOrderNatAt_fun_comp_add_left._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.analyticOrderNatAt_fun_comp_add_left._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.analyticOrderNatAt_fun_comp_add_right._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.analyticOrderNatAt_fun_comp_add_right._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.analyticOrderNatAt_fun_comp_add_right._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.analyticOrderNatAt_fun_div_const._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.norm_fOfZero_le_norm_BlaschkeOfZero._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.norm_zeta_strict_mono_ofReal._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.StrongPNT.0.norm_zeta_strict_mono_ofReal._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.BddAbove_to_IsBigO._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.BddAbove_to_IsBigO._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.BddAbove_to_IsBigO._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.BddAbove_to_IsBigO._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.BddAbove_to_IsBigO._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux1._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux1._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux1._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux5._proof_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux5._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux7._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux7_1._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux7_1._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux7_1._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux7_1._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux7_1._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux7_1._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.DerivUpperBnd_aux7_1._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc0_eq._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc_eq_Ico._proof_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc_eq_Ico._proof_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc_eq_Ico._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Icc_eq_Ico._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Ioc_eq_Icc._proof_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Ioc_eq_Icc._proof_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Ioc_eq_Icc._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Ioc_eq_Icc._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Ioc_eq_Ico._proof_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Ioc_eq_Ico._proof_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Ioc_eq_Ico._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Finset.Ioc_eq_Ico._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.HasDerivAtZeta0._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Ioi_union_Iio_mem_cocompact._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBnd._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_17"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaBndUnif99._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT'._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT'._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT'._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT'._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT'._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT'._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.LogDerivZetaHolcSmallT._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Nat.self_div_floor_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Real.log_natCast_monotone._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueMult._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueMult._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ResidueOfTendsTo._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Tendsto_nhdsWithin_punctured_map_add._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.UpperBnd_aux._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.UpperBnd_aux3._proof_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.UpperBnd_aux3._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta0EqZeta._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta0EqZeta._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta0EqZeta._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta0EqZeta._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta0EqZeta._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaBnd_aux2._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaCont._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaCont._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaCont._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd_aux2._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBnd_aux2._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound1._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound1._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound1._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound1._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound1._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound1._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound2._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound2._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound2._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound2._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaInvBound2._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_16"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_18"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_19"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_26"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_29"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_30"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_31"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_32"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_33"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_34"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBnd._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound1._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound1._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound1_aux1._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound3._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound3._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound3._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound3._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound3._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaLowerBound3._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNear1BndExact._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNear1BndExact._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNear1BndExact._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNear1BndExact._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNear1BndExact._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNear1BndExact._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNear1BndExact._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNear1BndFilter._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaNoZerosInBox._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaSum_aux1._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaSum_aux1_4'._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaSum_aux1φDiff._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaSum_aux1₁._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaUpperBnd'._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaUpperBnd'._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.ZetaUpperBnd'._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta_diff_Bnd._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta_eq_int_derivZeta._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta_eq_int_derivZeta._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta_eq_int_derivZeta._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.Zeta_eq_int_derivZeta._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.deriv_f_minus_A_inv_sub_clean._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.deriv_inv_sub._proof_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.div_rpow_neg_eq_rpow_div._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.div_rpow_neg_eq_rpow_div._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.div_rpow_neg_eq_rpow_div._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.div_rpow_neg_eq_rpow_div._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.div_rpow_neg_eq_rpow_div._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.div_rpow_neg_eq_rpow_div._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.div_rpow_neg_eq_rpow_div._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.harmonic_eq_sum_Icc0_aux._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.harmonic_eq_sum_Icc0_aux._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.harmonic_eq_sum_Icc0_aux._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.harmonic_eq_sum_Icc0_aux._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.harmonic_eq_sum_Icc0_aux._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._proof_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.hasDerivAt_Zeta0Integral._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.integrableOn_of_Zeta0_fun._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.integrableOn_of_Zeta0_fun_log._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.integrableOn_of_Zeta0_fun_log._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.integrableOn_of_Zeta0_fun_log._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.integrableOn_of_Zeta0_fun_log._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.integrableOn_of_Zeta0_fun_log._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.integrableOn_of_Zeta0_fun_log._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.isPathConnected_aux._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.isPathConnected_aux._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_12"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_13"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_15"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.logDerivResidue'._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.lt_abs_mem_cocompact._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.lt_abs_mem_cocompact._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.lt_abs_mem_cocompact._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.lt_abs_mem_cocompact._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.lt_abs_mem_cocompact._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.norm_add₅_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.norm_add₆_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZeta0_zero_aux._proof_1_7"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZeta0_zero_aux._proof_1_8"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZeta0_zero_aux._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZeta0_zero_aux._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZeta0_zero_aux._simp_1_3"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZeta0_zero_aux._simp_1_4"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZeta0_zero_aux._simp_1_5"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZeta0_zero_aux._simp_1_6"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZetaLogDerivResidue._simp_1_1"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.riemannZetaLogDerivResidue._simp_1_2"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.triv_bound_zeta._simp_1_10"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.triv_bound_zeta._simp_1_11"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.triv_bound_zeta._simp_1_14"
-#audit_private_axioms "_private.Legendre.PNT.ZetaBounds.0.triv_bound_zeta._simp_1_9"
-#audit_private_axioms "_private.Legendre.PNT.ZetaConj.0.deriv_riemannZeta_conj._simp_1_1"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.logarithmicIntegral_eq._simp_1_2"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.logarithmicIntegral_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.logarithmicIntegral_eq._simp_1_4"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.logarithmicIntegral_eq._simp_1_5"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.logarithmicIntegral_eq._simp_1_6"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.logarithmicIntegral_eq._simp_1_7"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.logarithmicIntegral_eq._simp_1_8"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_error_of_theta._simp_1_1"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_error_of_theta._simp_1_2"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_error_of_theta._simp_1_3"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_error_of_theta._simp_1_4"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_error_of_theta._simp_1_5"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_error_of_theta._simp_1_6"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_error_of_theta._simp_1_7"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_sub_logarithmicIntegral._simp_1_3"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_sub_logarithmicIntegral._simp_1_4"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_sub_logarithmicIntegral._simp_1_5"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_sub_logarithmicIntegral._simp_1_6"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_sub_logarithmicIntegral._simp_1_7"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_sub_logarithmicIntegral._simp_1_8"
-#audit_private_axioms "_private.Legendre.PrimeNumberTheorem.0.Legendre.PNT.primeCount_sub_logarithmicIntegral._simp_1_9"
 #print axioms abs_B1_le_half
 #print axioms ae_volume_of_contains_compl_singleton_zero
 #print axioms aestronglyMeasurable_B1
@@ -2353,9 +1422,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms dlog_riemannZeta_bdd_on_vertical_lines
 #print axioms dlog_riemannZeta_bdd_on_vertical_lines_explicit
 #print axioms dlog_riemannZeta_bdd_on_vertical_lines_generalized
-#print axioms e._proof_1
-#print axioms e._proof_2
-#print axioms e._proof_3
 #print axioms e_apply
 #print axioms existsDifferentiableOn_of_bddAbove
 #print axioms finiteSetOfZeros_mono
@@ -2442,7 +1508,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms residue_analyticAt_eq_zero
 #print axioms residue_eq_of_tendsto
 #print axioms residue_eq_zero_of_not_pole_of_meromorphicAt
-#print axioms riemannZeta0._proof_1
 #print axioms riemannZeta0.eq_1
 #print axioms riemannZeta0_apply
 #print axioms riemannZeta0_zero_aux
@@ -2496,7 +1561,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.exists_perron_boundary_bound
 #print axioms Legendre.Zeta.exists_symmetricZeroCutoff
 #print axioms Legendre.Zeta.exists_truncated_explicit_formula
-#print axioms Legendre.Zeta.halfWeightedPsi._proof_1
 #print axioms Legendre.Zeta.halfWeightedPsi_explicit
 #print axioms Legendre.Zeta.isCompact_rectangleBorder
 #print axioms Legendre.Zeta.mem_perronRectangle
@@ -2537,65 +1601,20 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeroMultiplicity_pos_of_zero
 #print axioms Legendre.Zeta.zeta_meromorphicOrder_eq_multiplicity
 #print axioms VIntegral'.eq_1
-#audit_private_axioms "_private.Legendre.PerronExplicit.0.Legendre.Zeta.VIntegral'_eq_truncatedPerron._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronExplicit.0.Legendre.Zeta.VIntegral'_eq_truncatedPerron._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronExplicit.0.Legendre.Zeta.VIntegral'_eq_truncatedPerron._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronExplicit.0.Legendre.Zeta.VIntegral'_eq_truncatedPerron._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronExplicit.0.Legendre.Zeta.VIntegral'_eq_truncatedPerron._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronExplicit.0.Legendre.Zeta.VIntegral'_eq_truncatedPerron._simp_1_7"
-#audit_private_axioms "_private.Legendre.PerronExplicit.0.Legendre.Zeta.VIntegral'_eq_truncatedPerron._simp_1_8"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.norm_perron_left_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.norm_perron_left_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.norm_perron_left_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.norm_perron_left_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.norm_perron_left_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.norm_perron_left_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.norm_perron_left_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.perron_horizontal_mem_boundary._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.perron_left_mem_boundary._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronExplicitBounds.0.Legendre.Zeta.perron_left_mem_boundary._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronRectangle.0.Legendre.Zeta.mem_perronRectangle._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronRectangle.0.Legendre.Zeta.mem_perronRectangle._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronRectangle.0.Legendre.Zeta.mem_perronRectangle._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronRectangle.0.Legendre.Zeta.one_not_mem_perronRectangleBorder._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronRectangle.0.Legendre.Zeta.perronRectangleBorder_nonvanishing._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronRectangle.0.Legendre.Zeta.perronRectangleBorder_nonvanishing._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronRectangle.0.Legendre.Zeta.perronRectangleBorder_nonvanishing._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronResidues.0.Legendre.Zeta.tendsto_mul_logDeriv_of_analytic._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronResidues.0.Legendre.Zeta.tendsto_mul_logDeriv_of_analytic._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronResidues.0.Legendre.Zeta.tendsto_mul_logDeriv_of_analytic._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronResidues.0.Legendre.Zeta.tendsto_mul_logDeriv_of_analytic._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronResidues.0.Legendre.Zeta.tendsto_mul_logDeriv_of_analytic._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronResidues.0.Legendre.Zeta.tendsto_mul_logDeriv_of_analytic._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronResidues.0.Legendre.Zeta.tendsto_mul_logDeriv_of_analytic._simp_1_7"
 
-/- Quantitative good heights: all theorem declarations, including generated helpers. -/
+/- Quantitative good heights: authored theorems. -/
 #print axioms Legendre.Zeta.exists_good_height_logDeriv_bound
 #print axioms Legendre.Zeta.exists_good_height_log_separation
 #print axioms Legendre.Zeta.exists_good_height_perron_horizontal_bound
 #print axioms Legendre.Zeta.exists_good_height_quantitative
 #print axioms Legendre.Zeta.exists_height_avoiding_finset
 #print axioms Legendre.Zeta.exists_truncated_explicit_formula_good_height
-#print axioms Legendre.Zeta.goodHeightGap._proof_1
-#print axioms Legendre.Zeta.goodHeightGap._proof_2
-#print axioms Legendre.Zeta.goodHeightGap._proof_3
-#print axioms Legendre.Zeta.goodHeightGap._proof_4
-#print axioms Legendre.Zeta.goodHeightGap._proof_5
 #print axioms Legendre.Zeta.goodHeightGap_bounds
 #print axioms Legendre.Zeta.goodHeightGap_ge_inv_log
-#print axioms Legendre.Zeta.goodHeightLogDerivativeConstant._proof_1
-#print axioms Legendre.Zeta.goodHeightLogDerivativeConstant._proof_2
-#print axioms Legendre.Zeta.goodHeightLogDerivativeConstant._proof_3
-#print axioms Legendre.Zeta.goodHeightLogDerivativeConstant._proof_4
-#print axioms Legendre.Zeta.goodHeightLogDerivativeConstant._proof_5
 #print axioms Legendre.Zeta.goodHeightLogDerivativeConstant_pos
-#print axioms Legendre.Zeta.goodHeightSeparationConstant._proof_1
-#print axioms Legendre.Zeta.goodHeightSeparationConstant._proof_2
 #print axioms Legendre.Zeta.goodHeightSeparationConstant_pos
 #print axioms Legendre.Zeta.localZeta_log_le_at_good_height
 #print axioms Legendre.Zeta.mem_nearbyZeroOrdinates
-#print axioms Legendre.Zeta.nearbyHeightZeros._proof_1
-#print axioms Legendre.Zeta.nearbyHeightZeros._proof_2
 #print axioms Legendre.Zeta.nearbyZeroOrdinates_card_le_counts
 #print axioms Legendre.Zeta.nearbyZeroOrdinates_card_le_log
 #print axioms Legendre.Zeta.nontrivialZero_exists_positive_ordinate
@@ -2616,12 +1635,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zero_distance_of_height_separation
 #print axioms Legendre.Zeta.zeta_ne_zero_at_good_height
 #print axioms Legendre.Zeta.zeta_ne_zero_of_local_separation
-#audit_private_axioms "_private.Legendre.ZetaGoodHeight.0.Legendre.Zeta.nearbyZeroOrdinates_card_le_counts._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaLogDerivativeSeparated.0.Legendre.Zeta.norm_logDeriv_localZetaRegularized_le_wide._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaLogDerivativeSeparated.0.Legendre.Zeta.norm_logDeriv_localZetaRegularized_le_wide._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaLogDerivativeSeparated.0.Legendre.Zeta.norm_logDeriv_localZetaRegularized_le_wide._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaLogDerivativeSeparated.0.Legendre.Zeta.norm_logDeriv_localZetaRegularized_le_wide._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaUnitCounting.0.Legendre.Zeta.zeroCount_increment_le_unitZeroCount._proof_1_1"
 
 /- Layer 3 completion: every theorem declaration in PrimeIntervals and Layer3. -/
 #print axioms Legendre.PNT.classicalError_le_two_mul
@@ -2645,57 +1658,25 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer3.0.Legendre.Tests.near_one_power_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer3.0.Legendre.Tests.one_percent_interval_consumer"
 
-/- Exhaustive project-wide dependency coverage, including older generated/private lemmas. -/
-#print axioms Legendre.BakerHarman._proof_1
-#print axioms Legendre.BakerHarman._proof_2
+/- Exhaustive project-wide dependency coverage, including older private lemmas. -/
 #print axioms Legendre.BakerHarman.eq_1
-#print axioms Legendre.BakerHarmanPaper._proof_1
-#print axioms Legendre.BakerHarmanPaper._proof_2
 #print axioms Legendre.BakerHarmanPaper.eq_1
-#print axioms Legendre.BakerHarmanPintz._proof_1
 #print axioms Legendre.BakerHarmanPintz.eq_1
-#print axioms Legendre.BakerHarmanPintzPaper._proof_1
 #print axioms Legendre.BakerHarmanPintzPaper.eq_1
 #print axioms Legendre.HasPrimeIn.mono
-#print axioms Legendre.HeathBrownIwaniec._proof_1
-#print axioms Legendre.HeathBrownIwaniec._proof_2
 #print axioms Legendre.HeathBrownIwaniec.eq_1
-#print axioms Legendre.HeathBrownIwaniecPaper._proof_1
-#print axioms Legendre.HeathBrownIwaniecPaper._proof_2
 #print axioms Legendre.HeathBrownIwaniecPaper.eq_1
-#print axioms Legendre.Hoheisel._proof_1
-#print axioms Legendre.Hoheisel._proof_2
 #print axioms Legendre.Hoheisel.eq_1
-#print axioms Legendre.HoheiselPaper._proof_1
-#print axioms Legendre.HoheiselPaper._proof_2
 #print axioms Legendre.HoheiselPaper.eq_1
-#print axioms Legendre.Huxley._proof_1
-#print axioms Legendre.Huxley._proof_2
 #print axioms Legendre.Huxley.eq_1
-#print axioms Legendre.HuxleyPaper._proof_1
-#print axioms Legendre.HuxleyPaper._proof_2
 #print axioms Legendre.HuxleyPaper.eq_1
-#print axioms Legendre.Ingham577._proof_1
-#print axioms Legendre.Ingham577._proof_2
 #print axioms Legendre.Ingham577.eq_1
-#print axioms Legendre.Ingham577Paper._proof_1
-#print axioms Legendre.Ingham577Paper._proof_2
 #print axioms Legendre.Ingham577Paper.eq_1
-#print axioms Legendre.Ingham58._proof_1
-#print axioms Legendre.Ingham58._proof_2
 #print axioms Legendre.Ingham58.eq_1
-#print axioms Legendre.Ingham58Paper._proof_1
-#print axioms Legendre.Ingham58Paper._proof_2
 #print axioms Legendre.Ingham58Paper.eq_1
-#print axioms Legendre.IwaniecPintz._proof_1
-#print axioms Legendre.IwaniecPintz._proof_2
 #print axioms Legendre.IwaniecPintz.eq_1
-#print axioms Legendre.IwaniecPintzPaper._proof_1
-#print axioms Legendre.IwaniecPintzPaper._proof_2
 #print axioms Legendre.IwaniecPintzPaper.eq_1
-#print axioms Legendre.Mozzochi._proof_1
 #print axioms Legendre.Mozzochi.eq_1
-#print axioms Legendre.MozzochiPaper._proof_1
 #print axioms Legendre.MozzochiPaper.eq_1
 #print axioms Legendre.Nagura.consecutivePrime_ratio_of_naguraWitness
 #print axioms Legendre.Nagura.consecutivePrimes_ratio_finite
@@ -2746,7 +1727,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Nagura.naguraChebyshevSum_le_stirling_elementary
 #print axioms Legendre.Nagura.naguraDivisorLogSum_eq_log_factorial
 #print axioms Legendre.Nagura.naguraDivisorLogSum_eq_sum_log
-#print axioms Legendre.Nagura.naguraFactorialLogLower._proof_1
 #print axioms Legendre.Nagura.naguraFactorialLogLower.eq_1
 #print axioms Legendre.Nagura.naguraFactorialLogLower_le_log_factorial
 #print axioms Legendre.Nagura.naguraFactorialLogUpper.eq_1
@@ -2768,10 +1748,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Nagura.naguraLowerChebyshevCombination.eq_1
 #print axioms Legendre.Nagura.naguraLowerChebyshevCombination_gt_0_916_mul
 #print axioms Legendre.Nagura.naguraLowerChebyshevCombination_le_psi
-#print axioms Legendre.Nagura.naguraLowerMainCoefficient._proof_1
 #print axioms Legendre.Nagura.naguraLowerMainCoefficient.eq_1
 #print axioms Legendre.Nagura.naguraLowerMainCoefficient_gt_0_9209
-#print axioms Legendre.Nagura.naguraLowerRoundingError._proof_1
 #print axioms Legendre.Nagura.naguraLowerRoundingError.eq_1
 #print axioms Legendre.Nagura.naguraLowerRoundingError_le_half
 #print axioms Legendre.Nagura.naguraLowerStirlingMinorant.eq_1
@@ -2779,14 +1757,9 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Nagura.naguraLowerStirlingMinorant_le_combination
 #print axioms Legendre.Nagura.naguraLowerStirlingRemainder.eq_1
 #print axioms Legendre.Nagura.naguraLowerWeight.eq_1
-#print axioms Legendre.Nagura.naguraLowerWeightArithmetic._proof_1
 #print axioms Legendre.Nagura.naguraLowerWeightArithmetic.eq_1
 #print axioms Legendre.Nagura.naguraLowerWeightArithmetic_apply
 #print axioms Legendre.Nagura.naguraLowerWeightPrefix_mem_unitInterval
-#print axioms Legendre.Nagura.naguraMainCoefficient._proof_1
-#print axioms Legendre.Nagura.naguraMainCoefficient._proof_2
-#print axioms Legendre.Nagura.naguraMainCoefficient._proof_3
-#print axioms Legendre.Nagura.naguraMainCoefficient._proof_4
 #print axioms Legendre.Nagura.naguraMainCoefficient.eq_1
 #print axioms Legendre.Nagura.naguraMainCoefficient_lt_1_0827
 #print axioms Legendre.Nagura.naguraMainCoefficient_lt_1_083
@@ -2794,14 +1767,10 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Nagura.naguraMainCoefficient_lt_1_086
 #print axioms Legendre.Nagura.naguraStirlingMajorant.eq_1
 #print axioms Legendre.Nagura.naguraStirlingMajorant_eq_main_add_remainder
-#print axioms Legendre.Nagura.naguraStirlingRemainder._proof_1
 #print axioms Legendre.Nagura.naguraStirlingRemainder.eq_1
 #print axioms Legendre.Nagura.naguraStirlingRemainder_lt_zero
 #print axioms Legendre.Nagura.naguraStrictUpper.eq_1
 #print axioms Legendre.Nagura.naguraStrictUpper_spec
-#print axioms Legendre.Nagura.naguraUpperRoundingError._proof_1
-#print axioms Legendre.Nagura.naguraUpperRoundingError._proof_2
-#print axioms Legendre.Nagura.naguraUpperRoundingError._proof_3
 #print axioms Legendre.Nagura.naguraUpperRoundingError.eq_1
 #print axioms Legendre.Nagura.naguraUpperRoundingError_le_two_point_five
 #print axioms Legendre.Nagura.naguraWeight.eq_1
@@ -2831,50 +1800,25 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Nagura.two_sqrt_mul_log_lt_div_one_hundred
 #print axioms Legendre.ShortIntervalExponent.eq_1
 #print axioms Legendre.Zeta.countingDegree.eq_1
-#print axioms Legendre.Zeta.countingDivisor._proof_1
-#print axioms Legendre.Zeta.countingDivisor._proof_2
-#print axioms Legendre.Zeta.countingDivisor._proof_3
 #print axioms Legendre.Zeta.countingDivisor.eq_1
-#print axioms Legendre.Zeta.countingHeight._proof_1
-#print axioms Legendre.Zeta.countingHeight._proof_2
-#print axioms Legendre.Zeta.globalZeroCountConstant._proof_1
-#print axioms Legendre.Zeta.globalZeroCountConstant._proof_2
-#print axioms Legendre.Zeta.globalZeroCountConstant._proof_3
-#print axioms Legendre.Zeta.globalZeroCountConstant._proof_4
-#print axioms Legendre.Zeta.globalZeroCountConstant._proof_5
 #print axioms Legendre.Zeta.localZetaDegree.eq_1
-#print axioms Legendre.Zeta.localZetaDivisor._proof_1
-#print axioms Legendre.Zeta.localZetaDivisor._proof_2
-#print axioms Legendre.Zeta.localZetaDivisor._proof_3
 #print axioms Legendre.Zeta.localZetaDivisor.eq_1
 #print axioms Legendre.Zeta.localZetaFactor.eq_1
-#print axioms Legendre.Zeta.localZetaLogBound._proof_1
-#print axioms Legendre.Zeta.localZetaLogBound._proof_2
-#print axioms Legendre.Zeta.localZetaLogBound._proof_3
-#print axioms Legendre.Zeta.localZetaLogBound._proof_4
-#print axioms Legendre.Zeta.localZetaRegularized._proof_1
 #print axioms Legendre.Zeta.localZetaRegularized.eq_1
-#print axioms Legendre.Zeta.lowCountingSet._proof_1
 #print axioms Legendre.Zeta.perronErrorConstant.eq_1
 #print axioms Legendre.Zeta.perronHorizontal.eq_1
 #print axioms Legendre.Zeta.perronIntegrand.eq_1
-#print axioms Legendre.Zeta.perronKernelBound._proof_1
 #print axioms Legendre.Zeta.perronKernelBound.eq_1
 #print axioms Legendre.Zeta.perronOscPrimitive.eq_1
 #print axioms Legendre.Zeta.perronPoleNumerator.eq_1
 #print axioms Legendre.Zeta.perronReciprocalDeriv.eq_1
 #print axioms Legendre.Zeta.perronRegularizedWeight.eq_1
-#print axioms Legendre.Zeta.perronScalarError._proof_1
 #print axioms Legendre.Zeta.perronScalarError.eq_1
 #print axioms Legendre.Zeta.perronSeriesTerm.eq_1
 #print axioms Legendre.Zeta.perronWeight.eq_1
 #print axioms Legendre.Zeta.poleRemovedZeta.eq_1
-#print axioms Legendre.Zeta.rightHalfZero._proof_1
-#print axioms Legendre.Zeta.scalarPerronValue._proof_1
 #print axioms Legendre.Zeta.scalarPerronValue.eq_1
-#print axioms Legendre.Zeta.truncatedPerron._proof_1
 #print axioms Legendre.Zeta.truncatedPerron.eq_1
-#print axioms Legendre.Zeta.truncatedPerronKernel._proof_1
 #print axioms Legendre.Zeta.truncatedPerronKernel.eq_1
 #print axioms Legendre.Zeta.zeroCount.eq_1
 #print axioms Legendre.Zeta.zeroDensityCount.eq_1
@@ -2883,12 +1827,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zerosUpTo.eq_1
 #print axioms Legendre.Zeta.zetaFractionalPart.eq_1
 #print axioms Legendre.Zeta.zetaMellinRemainder.eq_1
-#print axioms Legendre.Zeta.zetaZeroFreeConstant._proof_1
-#print axioms Legendre.Zeta.zetaZeroFreeCost._proof_1
-#print axioms Legendre.Zeta.zetaZeroFreeCost._proof_2
-#print axioms Legendre.Zeta.zetaZeroFreeCost._proof_3
-#print axioms Legendre.Zeta.zetaZeroFreeK._proof_1
-#print axioms Legendre.Zeta.zetaZeroFreeK._proof_2
 #print axioms Legendre.almostPrimeSquareAtMost_one_iff
 #print axioms Legendre.almostPrimeSquareAtMost_one_of_conjecture
 #print axioms Legendre.bakerHarmanPaper_iff
@@ -2948,323 +1886,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.statement_of_shortIntervalExponentLimit
 #print axioms Legendre.theta_lower_explicit
 #print axioms Legendre.theta_upper_explicit
-#audit_private_axioms "_private.Legendre.Basic.0.Legendre.sq_interval_length._proof_1_1"
-#audit_private_axioms "_private.Legendre.Conditional.0.Legendre.conjecture_of_almostPrimeSquareAtMost_one._proof_1_1"
-#audit_private_axioms "_private.Legendre.Conditional.0.Legendre.prime_of_isAtMostAlmostPrime_one._proof_1_1"
-#audit_private_axioms "_private.Legendre.ExplicitBounds.0.Legendre.exists_prime_of_theta_lt._simp_1_1"
-#audit_private_axioms "_private.Legendre.ExplicitBounds.0.Legendre.exists_prime_of_theta_lt._simp_1_2"
-#audit_private_axioms "_private.Legendre.ExplicitBounds.0.Legendre.hasPrimeIn_self._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer5.Statements.0.Legendre.bakerHarmanPaper_iff._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer5.Statements.0.Legendre.bakerHarmanPintzPaper_iff._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer5.Statements.0.Legendre.hasPrimeInShortInterval_of_primeGapBound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer5.Statements.0.Legendre.hasPrimeInShortInterval_of_primeGapBound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer5.Statements.0.Legendre.hasPrimeInShortInterval_of_primeGapBound._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer5.Statements.0.Legendre.hasPrimeInShortInterval_of_primeGapBound._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer5.Statements.0.Legendre.hasPrimeInShortInterval_of_primeGapBound._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer5.Statements.0.Legendre.hasPrimeInShortInterval_of_primeGapBound._proof_1_6"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.consecutivePrime_ratio_of_naguraWitness._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.consecutivePrimes_ratio_finite._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.consecutivePrimes_ratio_finite._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.consecutivePrimes_ratio_finite._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.consecutivePrimes_ratio_finite._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1046959_to_1482617._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1046959_to_1482617._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1482617_to_16000000._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1482617_to_16000000._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1482617_to_3538187._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1482617_to_3538187._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1482617_to_3538187._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1482617_to_3538187._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_1482617_to_3538187._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_218737_to_522059._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_218737_to_522059._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_218737_to_522059._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_218737_to_522059._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_218737_to_522059._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_3538187_to_8443433._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_3538187_to_8443433._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_3538187_to_8443433._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_3538187_to_8443433._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_3538187_to_8443433._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_522059_to_1046959._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_522059_to_1046959._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_522059_to_1046959._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_522059_to_1046959._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_8443433_to_16000000._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_8443433_to_16000000._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_8443433_to_16000000._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_8443433_to_16000000._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_8443433_to_16000000._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_91639_to_16000000._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_91639_to_218737._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_91639_to_218737._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_91639_to_218737._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_91639_to_218737._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_91639_to_218737._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_below_91639._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_10"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_11"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_12"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_13"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_14"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_15"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_16"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_17"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_18"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_19"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_20"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_21"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_22"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_23"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_24"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_25"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_26"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_27"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_28"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_29"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_6"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_7"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_8"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_finite._proof_1_9"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_10"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_11"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_12"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_13"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_14"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_15"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_16"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_17"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_18"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_19"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_20"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_6"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_7"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_8"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_medium._proof_1_9"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_to_1482617._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_to_1482617._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.FiniteCertificates.0.Legendre.Nagura.exists_prime_nagura_to_1482617._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.first_sub_1806_le_nagura_weighted_sum._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.first_sub_1806_le_nagura_weighted_sum._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.first_sub_1806_le_nagura_weighted_sum._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.first_sub_1806_le_nagura_weighted_sum._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.log_factorial_le_integral_upper._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraChebyshevSum_eq_sum_log._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraChebyshevSum_eq_sum_log._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraChebyshevSum_eq_sum_log._simp_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraChebyshevSum_eq_sum_log._simp_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraDivisorLogSum_eq_log_factorial._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraFactorialLogUpper_div_le_coarse._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraFloorFactorialCoarseModel_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraFloorFactorialLowerModel_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerCombination_gt_0_916_mul._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_10"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_6"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_7"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_8"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralLowerModel_le_combination._proof_1_9"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_10"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_11"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_6"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_7"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_8"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_le_model._proof_1_9"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_lt_1_083_mul._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_lt_1_083_mul._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperCombination_lt_1_0851_mul._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperModel_le_coarse._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperModel_le_coarse._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperModel_le_coarse._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperModel_le_coarse._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraGeneralUpperModel_le_coarse._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraLowerChebyshevCombination_gt_0_916_mul._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraLowerStirlingMinorant_le_combination._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraLowerStirlingMinorant_le_combination._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraLowerStirlingMinorant_le_combination._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraLowerStirlingMinorant_le_combination._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraLowerWeightPrefix_mem_unitInterval._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.naguraWeightPrefix_nonneg._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.one_le_naguraWeightPrefix._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_gt_0_916_mul_sub_27_48._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_gt_0_916_mul_sub_27_48._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_gt_0_916_mul_sub_27_48._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_lt_1_086_mul_add_1961_316._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_lt_1_086_mul_add_1961_316._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_lt_1_086_mul_add_1961_316._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_nat_lt_1_086_mul._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_sub_psi_div_1806_le_generalUpperCombination._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_sub_psi_le_naguraChebyshevCombination._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_sub_psi_le_naguraChebyshevCombination._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.psi_sub_psi_le_naguraChebyshevCombination._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.sum_Ioc_zero_eq_sum_range_succ._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.sum_Ioc_zero_eq_sum_range_succ._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.sum_lowerWeight_mul_psi_eq_sum_vonMangoldt_mul_prefix._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.sum_naguraWeight_mul_psi_eq_combination._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.sum_naguraWeight_mul_psi_eq_combination._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.sum_naguraWeight_mul_psi_eq_combination._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.sum_naguraWeight_mul_psi_eq_combination._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.PsiBounds.0.Legendre.Nagura.sum_naguraWeight_mul_psi_eq_combination._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_Ioc_of_theta_lt._simp_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_Ioc_of_theta_lt._simp_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_nagura._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_nagura._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_nagura_analytic_tail._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_nagura_analytic_tail._proof_1_2"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_nagura_analytic_tail._proof_1_3"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_nagura_analytic_tail._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.exists_prime_nagura_analytic_tail._proof_1_5"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.hasNaguraPrime_of_psi_gap._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.naguraStrictUpper_spec._proof_1_1"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.naguraStrictUpper_spec._proof_1_4"
-#audit_private_axioms "_private.Legendre.Nagura.Theorem.0.Legendre.Nagura.naguraStrictUpper_spec._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronContour.0.Legendre.Zeta.exists_perronIntegrand_circleIntegral._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronContour.0.Legendre.Zeta.perronIntegrand_eventuallyEq_poleNumerator._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronContour.0.Legendre.Zeta.perronIntegrand_eventuallyEq_poleNumerator._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronContour.0.Legendre.Zeta.perronIntegrand_eventuallyEq_poleNumerator._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronContour.0.Legendre.Zeta.perronIntegrand_eventuallyEq_poleNumerator._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronContour.0.Legendre.Zeta.perronIntegrand_eventuallyEq_poleNumerator._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronContour.0.Legendre.Zeta.perronIntegrand_eventuallyEq_poleNumerator._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronContour.0.Legendre.Zeta.perronIntegrand_eventuallyEq_poleNumerator._simp_1_7"
-#audit_private_axioms "_private.Legendre.PerronError.0.Legendre.Zeta.perronScalarError_le_bound._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronError.0.Legendre.Zeta.perronScalarError_le_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronError.0.Legendre.Zeta.perronScalarError_le_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronError.0.Legendre.Zeta.perronScalarError_le_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronError.0.Legendre.Zeta.perronScalarError_le_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronError.0.Legendre.Zeta.perronScalarError_le_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.PerronError.0.Legendre.Zeta.perronScalarError_le_bound._simp_1_8"
-#audit_private_axioms "_private.Legendre.PerronInversion.0.Legendre.Zeta.vonMangoldt_mul_scalarPerronValue_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronInversion.0.Legendre.Zeta.vonMangoldt_scalarPerronValue_tsum_eq_psi._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronInversion.0.Legendre.Zeta.vonMangoldt_scalarPerronValue_tsum_eq_psi._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronInversion.0.Legendre.Zeta.vonMangoldt_scalarPerronValue_tsum_eq_psi._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.tendsto_truncatedPerronKernel_one._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.tendsto_truncatedPerronKernel_one._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.tendsto_truncatedPerronKernel_one._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.tendsto_truncatedPerronKernel_one._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.tendsto_truncatedPerronKernel_one._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.tendsto_truncatedPerronKernel_one._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.tendsto_truncatedPerronKernel_one._simp_1_7"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.truncatedPerronKernel_one._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.truncatedPerronKernel_one._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.truncatedPerronKernel_one._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.truncatedPerronKernel_one._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.truncatedPerronKernel_one._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.truncatedPerronKernel_one._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronKernel.0.Legendre.Zeta.truncatedPerronKernel_one._simp_1_7"
-#audit_private_axioms "_private.Legendre.PerronResidue.0.Legendre.Zeta.truncatedPerronKernel_crossing_sub_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronResidue.0.Legendre.Zeta.truncatedPerronKernel_crossing_sub_eq._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronResidue.0.Legendre.Zeta.truncatedPerronKernel_crossing_sub_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronResidue.0.Legendre.Zeta.truncatedPerronKernel_crossing_sub_eq._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronResidue.0.Legendre.Zeta.truncatedPerronKernel_crossing_sub_eq._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronResidue.0.Legendre.Zeta.truncatedPerronKernel_crossing_sub_eq._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronResidue.0.Legendre.Zeta.truncatedPerronKernel_crossing_sub_eq._simp_1_7"
-#audit_private_axioms "_private.Legendre.PerronResidue.0.Legendre.Zeta.truncatedPerronKernel_crossing_sub_eq._simp_1_8"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.perronWeight_rectangle._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.truncatedPerronKernel_sub_eq_horizontal._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.truncatedPerronKernel_sub_eq_horizontal._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.truncatedPerronKernel_sub_eq_horizontal._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.truncatedPerronKernel_sub_eq_horizontal._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.truncatedPerronKernel_sub_eq_horizontal._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.truncatedPerronKernel_sub_eq_horizontal._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.truncatedPerronKernel_sub_eq_horizontal._simp_1_7"
-#audit_private_axioms "_private.Legendre.PerronShift.0.Legendre.Zeta.truncatedPerronKernel_sub_eq_horizontal._simp_1_8"
-#audit_private_axioms "_private.Legendre.PerronTail.0.Legendre.Zeta.perronOscPrimitive_hasDerivAt._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronTail.0.Legendre.Zeta.perronOscPrimitive_hasDerivAt._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronTail.0.Legendre.Zeta.perronOscPrimitive_hasDerivAt._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronTail.0.Legendre.Zeta.perronOscPrimitive_hasDerivAt._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronTail.0.Legendre.Zeta.perronOscPrimitive_hasDerivAt._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronTail.0.Legendre.Zeta.perronOscPrimitive_hasDerivAt._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronTail.0.Legendre.Zeta.perronOscPrimitive_hasDerivAt._simp_1_7"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.eventually_legendre_of_gap_exponent_lt_half._proof_1_1"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.eventually_legendre_of_gap_exponent_lt_half._proof_1_2"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.eventually_legendre_of_gap_exponent_lt_half._proof_1_3"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.eventually_legendre_of_gap_exponent_lt_half._proof_1_4"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.eventually_legendre_of_gap_exponent_lt_half._proof_1_5"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.eventually_legendre_of_gap_exponent_lt_half._proof_1_6"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.eventually_legendre_of_gap_exponent_lt_half._proof_1_7"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.legendre_of_gap_lt_two_sqrt._proof_1_1"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.legendre_of_gap_lt_two_sqrt._proof_1_2"
-#audit_private_axioms "_private.Legendre.Reduction.0.Legendre.legendre_of_gap_lt_two_sqrt._proof_1_3"
-#audit_private_axioms "_private.Legendre.ZetaArgumentPrinciple.0.Legendre.Zeta.localZetaDivisor_mem_ball._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaCounting.0.Legendre.Zeta.zeroCount_eq_zero_of_nonpos._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaCounting.0.Legendre.Zeta.zeroDensityCount_eq_zero_of_one_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaCountingCover.0.Legendre.Zeta.countingHeightIndex_lt._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaCountingDisks.0.Legendre.Zeta.counting_disk_coordinates._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaCountingDisks.0.Legendre.Zeta.norm_riemannZeta_counting_disk_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaGlobalCounting.0.Legendre.Zeta.sum_zeroMultiplicity_union_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaGlobalCounting.0.Legendre.Zeta.zeroCount_le_mul_log._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaGlobalCounting.0.Legendre.Zeta.zeroCount_le_mul_log._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaGlobalCounting.0.Legendre.Zeta.zeroCount_le_mul_log._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaGlobalCounting.0.Legendre.Zeta.zeroCount_le_mul_log._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaGlobalCounting.0.Legendre.Zeta.zeroCount_le_mul_log._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaGlobalCounting.0.Legendre.Zeta.zeroCount_le_mul_log._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaGlobalCounting.0.Legendre.Zeta.zeroCount_le_mul_log._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.poleRemovedZeta_eq_euler_sum._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.poleRemovedZeta_eq_euler_sum._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.poleRemovedZeta_eq_euler_sum._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.poleRemovedZeta_eq_euler_sum._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.poleRemovedZeta_eq_euler_sum._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.poleRemovedZeta_eq_euler_sum._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.poleRemovedZeta_eq_euler_sum._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.poleRemovedZeta_eq_euler_sum._simp_1_8"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.riemannZeta_eq_euler_sum._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.riemannZeta_eq_euler_sum._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.riemannZeta_eq_euler_sum._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.riemannZeta_eq_euler_sum._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.riemannZeta_eq_euler_sum._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.riemannZeta_eq_euler_sum._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaGrowth.0.Legendre.Zeta.riemannZeta_eq_euler_sum._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaHalfPlane.0.Legendre.Zeta.tsum_nat_rpow_neg_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaHalfPlane.0.Legendre.Zeta.tsum_nat_rpow_neg_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaHalfPlane.0.Legendre.Zeta.tsum_nat_rpow_neg_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaHalfPlane.0.Legendre.Zeta.tsum_nat_rpow_neg_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaHalfPlane.0.Legendre.Zeta.tsum_nat_rpow_neg_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaHalfPlane.0.Legendre.Zeta.tsum_nat_rpow_neg_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaHalfPlane.0.Legendre.Zeta.tsum_nat_rpow_neg_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaLocalBound.0.Legendre.Zeta.norm_riemannZeta_disk_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaLocalBound.0.Legendre.Zeta.zeta_disk_coordinates._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaLogDerivative.0.Legendre.Zeta.zeroDensityCount_eq_zero_of_zero_free._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaLogDerivativeLocal.0.Legendre.Zeta.neg_logDeriv_re_le_local_sub_zero._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaPole.0.Legendre.Zeta.poleRemovedZeta_continuousAt_one._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaPoleBounds.0.Legendre.Zeta.norm_deriv_poleRemovedZeta_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaPoleBounds.0.Legendre.Zeta.norm_deriv_zetaMellinRemainder_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_8"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.exists_localZetaLog._simp_1_9"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.norm_logDeriv_localZetaRegularized_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.norm_logDeriv_localZetaRegularized_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.norm_logDeriv_localZetaRegularized_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaRegularizedBound.0.Legendre.Zeta.norm_logDeriv_localZetaRegularized_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaZeroRemoval.0.Legendre.Zeta.norm_localZetaFactor_center_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaZeroRemoval.0.Legendre.Zeta.one_fourth_pow_le_norm_localZetaFactor._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaZeroRemoval.0.Legendre.Zeta.one_fourth_pow_le_norm_localZetaFactor._simp_1_2"
 
--- Full-strip uniform Perron refinement: all public, private and generated theorems.
+-- Full-strip uniform Perron refinement: all public and private theorems.
 #print axioms Legendre.Zeta.Gamma_analyticAt_one
 #print axioms Legendre.Zeta.centeredEuler_integrable
 #print axioms Legendre.Zeta.centeredEuler_integral
@@ -3279,12 +1902,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.exists_uniform_perron_left_bound
 #print axioms Legendre.Zeta.exists_wideZetaLog
 #print axioms Legendre.Zeta.exists_wideZetaLog_bounded
-#print axioms Legendre.Zeta.fullGoodHeightLogDerivativeConstant._proof_1
-#print axioms Legendre.Zeta.fullGoodHeightLogDerivativeConstant._proof_2
-#print axioms Legendre.Zeta.fullGoodHeightLogDerivativeConstant._proof_3
-#print axioms Legendre.Zeta.fullGoodHeightLogDerivativeConstant._proof_4
-#print axioms Legendre.Zeta.fullGoodHeightLogDerivativeConstant._proof_5
-#print axioms Legendre.Zeta.fullGoodHeightLogDerivativeConstant._proof_6
 #print axioms Legendre.Zeta.fullGoodHeightLogDerivativeConstant_pos
 #print axioms Legendre.Zeta.fullPerronCandidates_finite
 #print axioms Legendre.Zeta.fullPerronCandidates_subset_rectangle
@@ -3322,12 +1939,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.perronIntegrand_hasSimplePolesOn_all
 #print axioms Legendre.Zeta.perronIntegrand_meromorphicAt_all
 #print axioms Legendre.Zeta.perronIntegrand_order_origin_ge
-#print axioms Legendre.Zeta.perronLeftHighConstant._proof_1
-#print axioms Legendre.Zeta.perronLeftHighConstant._proof_2
-#print axioms Legendre.Zeta.perronLeftHighConstant._proof_3
-#print axioms Legendre.Zeta.perronLeftHighConstant._proof_4
-#print axioms Legendre.Zeta.perronLeftHighConstant._proof_5
-#print axioms Legendre.Zeta.perronLeftHighConstant._proof_6
 #print axioms Legendre.Zeta.perronLeftHighConstant.eq_1
 #print axioms Legendre.Zeta.perronLeftHighConstant_pos
 #print axioms Legendre.Zeta.perron_left_norm_geometry
@@ -3345,9 +1956,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.wideZetaDegree.eq_1
 #print axioms Legendre.Zeta.wideZetaDegree_cast
 #print axioms Legendre.Zeta.wideZetaDegree_le
-#print axioms Legendre.Zeta.wideZetaDivisor._proof_1
-#print axioms Legendre.Zeta.wideZetaDivisor._proof_2
-#print axioms Legendre.Zeta.wideZetaDivisor._proof_3
 #print axioms Legendre.Zeta.wideZetaDivisor.eq_1
 #print axioms Legendre.Zeta.wideZetaDivisor_eq_multiplicity
 #print axioms Legendre.Zeta.wideZetaDivisor_eq_zero_of_ne_zero
@@ -3362,16 +1970,11 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.wideZetaFactor_logDeriv
 #print axioms Legendre.Zeta.wideZetaFactor_ne_zero
 #print axioms Legendre.Zeta.wideZetaFactor_order
-#print axioms Legendre.Zeta.wideZetaLogBound._proof_1
-#print axioms Legendre.Zeta.wideZetaLogBound._proof_2
-#print axioms Legendre.Zeta.wideZetaLogBound._proof_3
-#print axioms Legendre.Zeta.wideZetaLogBound._proof_4
 #print axioms Legendre.Zeta.wideZetaLogBound_pos
 #print axioms Legendre.Zeta.wideZetaLog_re_le
 #print axioms Legendre.Zeta.wideZetaPrincipalPart_re_nonneg
 #print axioms Legendre.Zeta.wideZetaQuotient_meromorphicOn
 #print axioms Legendre.Zeta.wideZetaQuotient_order
-#print axioms Legendre.Zeta.wideZetaRegularized._proof_1
 #print axioms Legendre.Zeta.wideZetaRegularized.eq_1
 #print axioms Legendre.Zeta.wideZetaRegularized_analyticOnNhd
 #print axioms Legendre.Zeta.wideZetaRegularized_eq
@@ -3384,17 +1987,14 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.wide_zeta_disk_coordinates
 #print axioms Legendre.Zeta.wide_zeta_disk_ne_one
 #print axioms Legendre.Zeta.zero_not_mem_fullPerron_border
-#print axioms Legendre.Zeta.zetaCenteredFractionalPart._proof_1
 #print axioms Legendre.Zeta.zetaCenteredFractionalPart.eq_1
 #print axioms Legendre.Zeta.zetaCenteredFractionalPart_eq
 #print axioms Legendre.Zeta.zetaCenteredFractionalPart_measurable
-#print axioms Legendre.Zeta.zetaEulerPrimitive._proof_1
 #print axioms Legendre.Zeta.zetaEulerPrimitive.eq_1
 #print axioms Legendre.Zeta.zetaEulerPrimitive_continuous
 #print axioms Legendre.Zeta.zetaEulerPrimitive_hasDerivWithinAt_right
 #print axioms Legendre.Zeta.zetaEulerPrimitive_int
 #print axioms Legendre.Zeta.zetaMellinRemainder_eq_second
-#print axioms Legendre.Zeta.zetaOriginFunctionalFactor._proof_1
 #print axioms Legendre.Zeta.zetaOriginFunctionalFactor_analyticAt
 #print axioms Legendre.Zeta.zetaOriginFunctionalFactor_hasDerivAt
 #print axioms Legendre.Zeta.zetaOrigin_functional_eventuallyEq
@@ -3414,63 +2014,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_ne_zero_at_full_good_height
 #print axioms Legendre.Zeta.zeta_ne_zero_of_wide_separation
 #print axioms Legendre.Zeta.zeta_wide_divisor_sum_le
-#audit_private_axioms "_private.Legendre.PerronFullRectangle.0.Legendre.Zeta.fullPerron_border_nonvanishing._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronFullRectangle.0.Legendre.Zeta.fullPerron_border_nonvanishing._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronFullRectangle.0.Legendre.Zeta.fullPerron_border_nonvanishing._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronFullRectangle.0.Legendre.Zeta.zero_not_mem_fullPerron_border._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronOriginResidue.0.Legendre.Zeta.residue_perronIntegrand_origin._simp_1_1"
-#audit_private_axioms "_private.Legendre.PerronOriginResidue.0.Legendre.Zeta.residue_perronIntegrand_origin._simp_1_2"
-#audit_private_axioms "_private.Legendre.PerronOriginResidue.0.Legendre.Zeta.residue_perronIntegrand_origin._simp_1_3"
-#audit_private_axioms "_private.Legendre.PerronOriginResidue.0.Legendre.Zeta.residue_perronIntegrand_origin._simp_1_4"
-#audit_private_axioms "_private.Legendre.PerronOriginResidue.0.Legendre.Zeta.residue_perronIntegrand_origin._simp_1_5"
-#audit_private_axioms "_private.Legendre.PerronOriginResidue.0.Legendre.Zeta.residue_perronIntegrand_origin._simp_1_6"
-#audit_private_axioms "_private.Legendre.PerronOriginResidue.0.Legendre.Zeta.residue_perronIntegrand_origin._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer3.0.Legendre.Tests.evaluated_origin_residue_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer3.0.Legendre.Tests.full_formula_shared_height_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer3.0.Legendre.Tests.full_negative_horizontal_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer3.0.Legendre.Tests.small_x_left_integrability_consumer"
-#audit_private_axioms "_private.Legendre.ZetaNegativeStrip.0.Legendre.Zeta.cos_functional_factor_ne_zero._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOriginFunctionalFactor_hasDerivAt._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOriginFunctionalFactor_hasDerivAt._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOriginFunctionalFactor_hasDerivAt._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOriginFunctionalFactor_hasDerivAt._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOriginFunctionalFactor_hasDerivAt._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOriginFunctionalFactor_hasDerivAt._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOriginFunctionalFactor_hasDerivAt._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOrigin_functional_eventuallyEq._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOrigin_functional_eventuallyEq._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOrigin_functional_eventuallyEq._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOrigin_functional_eventuallyEq._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOrigin_functional_eventuallyEq._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOrigin_functional_eventuallyEq._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaOriginValue.0.Legendre.Zeta.zetaOrigin_functional_eventuallyEq._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaPerronLeft.0.Legendre.Zeta.exists_uniform_perron_left_bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaPerronLeft.0.Legendre.Zeta.exists_uniform_perron_left_bound._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaPerronLeft.0.Legendre.Zeta.exists_uniform_perron_left_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaPerronLeft.0.Legendre.Zeta.exists_uniform_perron_left_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaPerronLeft.0.Legendre.Zeta.exists_uniform_perron_left_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaPerronLeft.0.Legendre.Zeta.exists_uniform_perron_left_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaPerronLeft.0.Legendre.Zeta.exists_uniform_perron_left_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaWideLocalBound.0.Legendre.Zeta.norm_riemannZeta_wide_disk_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaWideLocalBound.0.Legendre.Zeta.wide_zeta_disk_coordinates._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_8"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.exists_wideZetaLog._simp_1_9"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.norm_logDeriv_wideZetaRegularized_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.norm_logDeriv_wideZetaRegularized_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.norm_logDeriv_wideZetaRegularized_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaWideRegularizedBound.0.Legendre.Zeta.norm_logDeriv_wideZetaRegularized_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaWideZeroRemoval.0.Legendre.Zeta.norm_wideZetaFactor_center_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaWideZeroRemoval.0.Legendre.Zeta.one_fourth_pow_le_norm_wideZetaFactor._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaWideZeroRemoval.0.Legendre.Zeta.one_fourth_pow_le_norm_wideZetaFactor._simp_1_2"
 
--- Layer 4: all public, private and generated theorem declarations.
+-- Layer 4: all public and private theorem declarations.
 #print axioms Legendre.Density.abs_integral_dirichletPolynomial_sub_diagonal_le
 #print axioms Legendre.Density.abs_integral_dirichletPolynomial_sub_diagonal_le_log
 #print axioms Legendre.Density.abs_integral_exponentialSum_sub_diagonal_le
@@ -3494,7 +2043,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.inv_abs_log_gap_le
 #print axioms Legendre.Density.inv_log_gap_le
 #print axioms Legendre.Density.log_gap_lower
-#print axioms Legendre.Density.meanValueError._proof_1
 #print axioms Legendre.Density.meanValueError_eq_sum
 #print axioms Legendre.Density.meanValueError_le_energy
 #print axioms Legendre.Density.norm_meanValueOffDiagonal_le
@@ -3512,41 +2060,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.sum_inv_right_gaps_le
 #print axioms Legendre.Density.tendsto_dirichletPolynomial_mean_square
 #print axioms Legendre.Density.tendsto_exponentialSum_mean_square
-#print axioms Legendre.Zeta.HasZeroDensityEstimate._proof_1
 #print axioms Legendre.Zeta.HasZeroDensityEstimate.mono
 #print axioms Legendre.Zeta.exists_log_pow_le_rpow
 #print axioms Legendre.Zeta.hasZeroDensityEstimate_of_log_bound
 #print axioms Legendre.Zeta.zeroDensityCount_le_low_of_near_one
 #print axioms Legendre.Zeta.zeroDensityCount_rational_near_one
 #print axioms Legendre.Zeta.zero_height_lt_three_of_near_one
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.log_gap_lower._simp_1_1"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.log_gap_lower._simp_1_2"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.log_gap_lower._simp_1_3"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.log_gap_lower._simp_1_4"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.log_gap_lower._simp_1_5"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.log_gap_lower._simp_1_6"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.log_gap_lower._simp_1_7"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_abs_nat_gaps_le._proof_1_5"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_abs_nat_gaps_le._proof_1_6"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_abs_nat_gaps_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_abs_nat_gaps_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_abs_nat_gaps_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_abs_nat_gaps_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_left_gaps_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_left_gaps_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_left_gaps_le._proof_1_3"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_right_gaps_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_right_gaps_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.DirichletSpacing.0.Legendre.Density.sum_inv_right_gaps_le._proof_1_3"
-#audit_private_axioms "_private.Legendre.ExponentialKernel.0.Legendre.Density.conj_realPhase._simp_1_2"
-#audit_private_axioms "_private.Legendre.ExponentialKernel.0.Legendre.Density.realPhase_mul_conj._simp_1_2"
-#audit_private_axioms "_private.Legendre.ExponentialMeanValue.0.Legendre.Density.tendsto_exponentialSum_mean_square._simp_1_1"
-#audit_private_axioms "_private.Legendre.ExponentialMeanValue.0.Legendre.Density.tendsto_exponentialSum_mean_square._simp_1_2"
-#audit_private_axioms "_private.Legendre.ExponentialMeanValue.0.Legendre.Density.tendsto_exponentialSum_mean_square._simp_1_3"
-#audit_private_axioms "_private.Legendre.ExponentialMeanValue.0.Legendre.Density.tendsto_exponentialSum_mean_square._simp_1_4"
-#audit_private_axioms "_private.Legendre.ExponentialMeanValue.0.Legendre.Density.tendsto_exponentialSum_mean_square._simp_1_5"
-#audit_private_axioms "_private.Legendre.ExponentialMeanValue.0.Legendre.Density.tendsto_exponentialSum_mean_square._simp_1_6"
-#audit_private_axioms "_private.Legendre.ExponentialMeanValue.0.Legendre.Density.tendsto_exponentialSum_mean_square._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.coefficientEnergy.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.dirichletPolynomial.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.exponentialSum.eq_1"
@@ -3594,7 +2113,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.weighted_neighbor_le
 #print axioms Legendre.LargeSieve.additiveSieveSum.eq_1
 #print axioms Legendre.LargeSieve.additive_large_sieve
-#print axioms Legendre.LargeSieve.centeredCircleRemainder._proof_1
 #print axioms Legendre.LargeSieve.centeredCircleRemainder_bounds
 #print axioms Legendre.LargeSieve.circleSeparated_inverse_square_row
 #print axioms Legendre.LargeSieve.circleSeparated_remainders
@@ -3609,7 +2127,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.LargeSieve.cosecantMatrix.eq_1
 #print axioms Legendre.LargeSieve.cosecantMatrix_hermitian
 #print axioms Legendre.LargeSieve.cosecantMatrix_norm_bound
-#print axioms Legendre.LargeSieve.cosecantRowWeight._proof_1
 #print axioms Legendre.LargeSieve.cosecantRowWeight.eq_1
 #print axioms Legendre.LargeSieve.cosecantRowWeight_abs
 #print axioms Legendre.LargeSieve.cosecantRowWeight_bound
@@ -3654,7 +2171,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.LargeSieve.separated_realPhase_large_sieve
 #print axioms Legendre.LargeSieve.separated_sampling
 #print axioms Legendre.LargeSieve.separated_set_inverse_squares
-#print axioms Legendre.LargeSieve.sieveAdditivePhase._proof_1
 #print axioms Legendre.LargeSieve.sieveAdditivePhase_eq_half
 #print axioms Legendre.LargeSieve.sieveHalfPhase.eq_1
 #print axioms Legendre.LargeSieve.sieveHalfPhase_add
@@ -3664,7 +2180,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.LargeSieve.sieveHalfPhase_star
 #print axioms Legendre.LargeSieve.sieveHalfPhase_two_step
 #print axioms Legendre.LargeSieve.sieveHalfPhase_zero
-#print axioms Legendre.LargeSieve.sievePhaseMatrix._proof_1
 #print axioms Legendre.LargeSieve.sievePhaseMatrix.eq_1
 #print axioms Legendre.LargeSieve.sievePhaseMatrix_adjoint
 #print axioms Legendre.LargeSieve.sieve_dual_energy_bound
@@ -3678,69 +2193,22 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.LargeSieve.sum_local_integrals_le
 #print axioms Legendre.LargeSieve.twistedCosecantSum.eq_1
 #print axioms Legendre.LargeSieve.twisted_cosecant_bound
-#print axioms Legendre.Zeta.densityLocalMassBound._proof_1
-#print axioms Legendre.Zeta.densityLocalMassBound._proof_2
-#print axioms Legendre.Zeta.densityLocalMassBound._proof_3
-#print axioms Legendre.Zeta.densityLocalMassBound._proof_4
-#print axioms Legendre.Zeta.densityLocalMassBound._proof_5
-#print axioms Legendre.Zeta.densityLocalMassBound._proof_6
 #print axioms Legendre.Zeta.densityLocalMassBound_le_log
-#print axioms Legendre.Zeta.densitySelectionConstant._proof_1
 #print axioms Legendre.Zeta.densitySelectionConstant_pos
 #print axioms Legendre.Zeta.density_window_le_unit_count
 #print axioms Legendre.Zeta.density_window_mass_le
 #print axioms Legendre.Zeta.exists_density_separated_representatives
 #print axioms Legendre.Zeta.zeroDensityCount_le_of_dirichlet_detector
-#audit_private_axioms "_private.Legendre.GramLargeValues.0.Legendre.Density.complex_quadratic_le_norm_rows._simp_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.AdditiveSieveProof.0.Legendre.LargeSieve.publishedAdditiveLargeSieve._proof_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.AdditiveSieveProof.0.Legendre.LargeSieve.reducedFractionPoint_separated._proof_1_5"
-#audit_private_axioms "_private.Legendre.LargeSieve.AdditiveSieveProof.0.Legendre.LargeSieve.reducedFractionPoint_separated._proof_1_6"
-#audit_private_axioms "_private.Legendre.LargeSieve.AdditiveSieveProof.0.Legendre.LargeSieve.reducedFractionPoint_separated._simp_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.AdditiveSieveProof.0.Legendre.LargeSieve.reducedFractionPoint_separated._simp_1_3"
-#audit_private_axioms "_private.Legendre.LargeSieve.AdditiveSieveProof.0.Legendre.LargeSieve.reducedFractionPoint_separated._simp_1_4"
-#audit_private_axioms "_private.Legendre.LargeSieve.ReducedFractionSeparation.0.Legendre.LargeSieve.reduced_fraction_circle_separation._proof_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.ReducedFractionSeparation.0.Legendre.LargeSieve.reduced_fraction_circle_separation._simp_1_2"
-#audit_private_axioms "_private.Legendre.LargeSieve.ReducedFractionSeparation.0.Legendre.LargeSieve.reduced_fraction_circle_separation._simp_1_3"
-#audit_private_axioms "_private.Legendre.LargeSieve.ReducedFractionSeparation.0.Legendre.LargeSieve.reduced_fraction_circle_separation._simp_1_4"
-#audit_private_axioms "_private.Legendre.LargeSieve.ReducedFractionSeparation.0.Legendre.LargeSieve.reduced_fraction_circle_separation._simp_1_5"
-#audit_private_axioms "_private.Legendre.LargeSieve.ReducedFractionSeparation.0.Legendre.LargeSieve.reduced_fraction_circle_separation._simp_1_6"
-#audit_private_axioms "_private.Legendre.LargeSieve.ReducedFractionSeparation.0.Legendre.LargeSieve.reduced_fraction_circle_separation._simp_1_7"
-#audit_private_axioms "_private.Legendre.LargeSieve.ReducedFractionSeparation.0.Legendre.LargeSieve.reduced_fraction_circle_separation._simp_1_8"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedInverseSquares.0.Legendre.LargeSieve.ordered_separated_lower._proof_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedSampling.0.Legendre.LargeSieve.separated_sampling._simp_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedSampling.0.Legendre.LargeSieve.separated_sampling._simp_1_2"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedSampling.0.Legendre.LargeSieve.separated_sampling._simp_1_3"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedSampling.0.Legendre.LargeSieve.separated_sampling._simp_1_4"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedSampling.0.Legendre.LargeSieve.separated_sampling._simp_1_5"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedSampling.0.Legendre.LargeSieve.separated_sampling._simp_1_6"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedSampling.0.Legendre.LargeSieve.separated_sampling._simp_1_7"
-#audit_private_axioms "_private.Legendre.LargeSieve.SeparatedSelection.0.Legendre.LargeSieve.exists_separated_cover._proof_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.SieveDualEnergy.0.Legendre.LargeSieve.sieve_dual_energy_identity._simp_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.SieveDualEnergy.0.Legendre.LargeSieve.sieve_dual_energy_identity._simp_1_2"
-#audit_private_axioms "_private.Legendre.LargeSieve.SievePhaseGram.0.Legendre.LargeSieve.finite_complex_norm_expansion._simp_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.SkewKernelSquare.0.Legendre.LargeSieve.skew_kernel_square_entry._simp_1_1"
-#audit_private_axioms "_private.Legendre.LargeSieve.SkewKernelSquare.0.Legendre.LargeSieve.skew_kernel_square_entry._simp_1_2"
-#audit_private_axioms "_private.Legendre.LargeSieve.SymmetricQuadraticBound.0.Legendre.LargeSieve.real_symmetric_quadratic_upper._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.dirichletDerivativeCoefficients.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_additive_sieve_shift_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_constant_derivative_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_phase_normalization_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_touching_samples_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_weighted_cluster_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_weighted_cluster_consumer._proof_1_1"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_weighted_cluster_consumer._proof_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zero_detector_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zero_large_samples_consumer"
-#audit_private_axioms "_private.Legendre.WeightedSeparation.0.Legendre.Density.sum_nat_weight_union_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaDensitySelection.0.Legendre.Zeta.densityLocalMassBound_le_log._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaDensitySelection.0.Legendre.Zeta.densityLocalMassBound_le_log._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaDensitySelection.0.Legendre.Zeta.densityLocalMassBound_le_log._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaDensitySelection.0.Legendre.Zeta.densityLocalMassBound_le_log._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaDensitySelection.0.Legendre.Zeta.densityLocalMassBound_le_log._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaDensitySelection.0.Legendre.Zeta.densityLocalMassBound_le_log._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaDensitySelection.0.Legendre.Zeta.densityLocalMassBound_le_log._simp_1_7"
 
--- Linear-error mean values and optimized sampling: all public/private/generated theorems.
+-- Linear-error mean values and optimized sampling: all public and private theorems.
 #print axioms Legendre.Density.abs_integral_dirichletPolynomial_sub_diagonal_le_linear
 #print axioms Legendre.Density.abs_integral_exponentialSum_sub_diagonal_le_separation
 #print axioms Legendre.Density.abs_norm_sq_derivative_le_weighted
@@ -3765,9 +2233,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.LargeSieve.reciprocal_hilbert_bound
 #print axioms Legendre.LargeSieve.reciprocal_row_budget
 #print axioms Legendre.Zeta.zeroDensityCount_le_of_dirichlet_detector_linear_log
-#audit_private_axioms "_private.Legendre.DirichletMeanValueSharp.0.Legendre.Density.dirichlet_frequencies_separated._proof_1_1"
-#audit_private_axioms "_private.Legendre.SeparatedMeanValue.0.Legendre.Density.integral_exponentialSum_hilbert_decomposition._simp_1_1"
-#audit_private_axioms "_private.Legendre.SeparatedMeanValue.0.Legendre.Density.integral_exponentialSum_hilbert_decomposition._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_sharp_reversed_interval_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_sharp_touching_samples_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_sharp_zero_energy_detector_consumer"
@@ -3793,7 +2258,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.actual_zero_compensated_product_le
 #print axioms Legendre.Density.Detector.actual_zero_detector_alternative
 #print axioms Legendre.Density.Detector.actual_zero_sample_card_le
-#print axioms Legendre.Density.Detector.complexSampleCoefficient._proof_1
 #print axioms Legendre.Density.Detector.complexSampleCoefficient.eq_1
 #print axioms Legendre.Density.Detector.detectorPolynomial_eq_complexDirichlet
 #print axioms Legendre.Density.Detector.detector_large_of_small_product
@@ -3814,7 +2278,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.norm_mollifier_finiteSeries_le
 #print axioms Legendre.Density.Detector.norm_poleCompensation_le
 #print axioms Legendre.Density.Detector.poleCompensation.eq_1
-#print axioms Legendre.Density.Detector.truncate._proof_1
 #print axioms Legendre.Density.Detector.truncate_apply
 #print axioms Legendre.Density.Detector.truncated_summable
 #print axioms Legendre.Density.Detector.zetaDetectorLength.eq_1
@@ -3838,49 +2301,13 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.ofReal_B1_eq_zetaCenteredFractionalPart
 #print axioms Legendre.Zeta.riemannZeta_eq_finite_euler
 #print axioms Legendre.Zeta.zetaEulerTail_integrable
-#audit_private_axioms "_private.Legendre.ComplexDirichlet.0.Legendre.Density.complexDirichletPolynomial_hasDerivAt_beta._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Detector.finiteSeries.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_actual_zero_detector_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_actual_zero_detector_consumer._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_euler_cutoff_one_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_mollifier_endpoint_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_varying_real_parts_consumer"
-#audit_private_axioms "_private.Legendre.ZeroDetector.ActualZetaDetector.0.Legendre.Density.Detector.zetaDetectorLength_ge._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.CoefficientEnergy.0.Legendre.Density.Detector.dyadic_coefficient_energy_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DetectorSamples.0.Legendre.Density.Detector.actual_zero_sample_card_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DetectorSamples.0.Legendre.Density.Detector.actual_zero_sample_card_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DetectorSamples.0.Legendre.Density.Detector.detectorPolynomial_eq_complexDirichlet._proof_1_4"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DetectorSamples.0.Legendre.Density.Detector.detectorPolynomial_eq_complexDirichlet._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DetectorSamples.0.Legendre.Density.Detector.detectorPolynomial_eq_complexDirichlet._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DetectorSamples.0.Legendre.Density.Detector.detectorPolynomial_eq_complexDirichlet._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.divisor_square_sum_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.divisors_eq_bounded_filter._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.divisors_eq_bounded_filter._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.divisors_eq_bounded_filter._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.sum_dvd_indicator._proof_1_5"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.sum_dvd_indicator._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.sum_dvd_indicator._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.sum_dvd_indicator._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZeroDetector.DivisorSquareMean.0.Legendre.Density.Detector.Arithmetic.DivisorSquareMean.sum_dvd_indicator._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.LSeries_eq_finiteSeries_of_support._proof_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.LSeries_eq_finiteSeries_of_support._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.finiteSeries_zeta_eq._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.mollifier_polynomial_split._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.mollifier_polynomial_split._proof_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.mollifier_polynomial_split._proof_1_3"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.mollifier_polynomial_split._proof_1_4"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.mollifier_polynomial_split._proof_1_6"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.mollifier_polynomial_split._proof_1_7"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.mollifier_polynomial_split._proof_1_8"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FiniteMollifier.0.Legendre.Density.Detector.mollifier_polynomial_split._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FrequencyLCM.0.Legendre.Density.Detector.Arithmetic.FrequencyLCM.reciprocal_lcm_sum_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.FrequencyLCM.0.Legendre.Density.Detector.Arithmetic.FrequencyLCM.reciprocal_lcm_sum_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZeroDetector.Mollifier.0.Legendre.Density.Detector.mollifierCoefficient_support._proof_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.Mollifier.0.Legendre.Density.Detector.mollifierCoefficient_vanish._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaFiniteEuler.0.Legendre.Zeta.finite_sum_cpow_euler._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaFiniteEuler.0.Legendre.Zeta.riemannZeta_eq_finite_euler._simp_1_1"
 
--- Tail density and moment kernel: all public/private/generated declarations.
+-- Tail density and moment kernel: all public and private declarations.
 #print axioms Complex.cauchySeq_logGammaSeq
 #print axioms Complex.exp_logGammaSeq
 #print axioms Complex.hasSum_digamma_of_re_pos
@@ -3895,11 +2322,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Complex.sum_inv_natCast_add_one_real
 #print axioms Complex.summable_one_div_natCast_add_one_sq
 #print axioms Complex.tsum_one_div_natCast_add_add_one_sq_le
-#print axioms Legendre.Density.Detector.actualDetectorSampleBound._proof_1
-#print axioms Legendre.Density.Detector.actualDetectorSampleBound._proof_2
 #print axioms Legendre.Density.Detector.actual_zero_sample_card_le_explicit
 #print axioms Legendre.Density.Detector.complexSampleCoefficient_nonneg
-#print axioms Legendre.Density.Detector.detectorTailEnergyBound._proof_1
 #print axioms Legendre.Density.Detector.detector_tail_energy_eq
 #print axioms Legendre.Density.Detector.detector_tail_energy_le
 #print axioms Legendre.Density.Detector.dyadic_density_ratio_lt_one
@@ -3913,9 +2337,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GammaBounds.densityDigammaTerm.eq_1
 #print axioms Legendre.Density.GammaBounds.density_digamma_hasSum
 #print axioms Legendre.Density.GammaBounds.density_digamma_tail_bound
-#print axioms Legendre.Density.GammaBounds.gammaGaussianConstant._proof_1
-#print axioms Legendre.Density.GammaBounds.gammaGaussianConstant._proof_2
-#print axioms Legendre.Density.GammaBounds.gammaGaussianConstant._proof_3
 #print axioms Legendre.Density.GammaBounds.gammaGaussianConstant.eq_1
 #print axioms Legendre.Density.GammaBounds.gammaReal_shift_quotient
 #print axioms Legendre.Density.GammaBounds.gammaSquareGaussianWeight.eq_1
@@ -3961,14 +2382,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zetaXi_strip_bound
 #print axioms Legendre.Zeta.zetaXi_zero
 #print axioms Legendre.Zeta.zetaXi_zero_iff
-#audit_private_axioms "_private.Legendre.GammaBounds.SharpDigammaStrip.0.Legendre.Density.GammaBounds.sharp_digamma_strip._proof_1_1"
-#audit_private_axioms "_private.Legendre.GammaBounds.SharpGammaVertical.0.Legendre.Density.GammaBounds.sharp_gamma_quotient._simp_1_1"
-#audit_private_axioms "_private.Legendre.GammaBounds.SharpGammaVertical.0.Legendre.Density.GammaBounds.sharp_gamma_quotient._simp_1_2"
-#audit_private_axioms "_private.Legendre.GammaBounds.SharpGammaVertical.0.Legendre.Density.GammaBounds.sharp_gamma_quotient._simp_1_3"
-#audit_private_axioms "_private.Legendre.GammaBounds.SharpGammaVertical.0.Legendre.Density.GammaBounds.sharp_gamma_quotient._simp_1_4"
-#audit_private_axioms "_private.Legendre.GammaBounds.SharpGammaVertical.0.Legendre.Density.GammaBounds.sharp_gamma_quotient._simp_1_5"
-#audit_private_axioms "_private.Legendre.GammaBounds.SharpGammaVertical.0.Legendre.Density.GammaBounds.sharp_gamma_quotient._simp_1_6"
-#audit_private_axioms "_private.Legendre.GammaBounds.SharpGammaVertical.0.Legendre.Density.GammaBounds.sharp_gamma_quotient._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_actual_density_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_empty_mollifier_energy_consumer"
@@ -3977,33 +2390,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_kernel_zero_shift_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_pole_values_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.xiSquareKernelWeight.eq_1"
-#audit_private_axioms "_private.Legendre.XiSquareKernel.0.Legendre.Zeta.xiSquareGaussian_normalized._simp_1_2"
-#audit_private_axioms "_private.Legendre.XiSquareKernel.0.Legendre.Zeta.xiSquareGaussian_normalized._simp_1_3"
-#audit_private_axioms "_private.Legendre.XiSquareKernel.0.Legendre.Zeta.xiSquareGaussian_normalized._simp_1_4"
-#audit_private_axioms "_private.Legendre.XiSquareKernel.0.Legendre.Zeta.xiSquareGaussian_normalized._simp_1_5"
-#audit_private_axioms "_private.Legendre.XiSquareKernel.0.Legendre.Zeta.xiSquareGaussian_normalized._simp_1_6"
-#audit_private_axioms "_private.Legendre.XiSquareKernel.0.Legendre.Zeta.xiSquareGaussian_normalized._simp_1_7"
-#audit_private_axioms "_private.Legendre.XiSquareKernel.0.Legendre.Zeta.xiSquareGaussian_normalized._simp_1_8"
-#audit_private_axioms "_private.Legendre.ZeroDetector.TailEnergy.0.Legendre.Density.Detector.detector_tail_energy_eq._proof_1_4"
-#audit_private_axioms "_private.Legendre.ZeroDetector.TailEnergy.0.Legendre.Density.Detector.detector_tail_energy_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.TailEnergy.0.Legendre.Density.Detector.detector_tail_energy_eq._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.TailEnergy.0.Legendre.Density.Detector.detector_tail_energy_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZeroDetector.TailEnergy.0.Legendre.Density.Detector.dyadic_tail_coefficient_energy_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.TailEnergy.0.Legendre.Density.Detector.high_tail_coefficient_energy_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZeroDetector.TailEnergy.0.Legendre.Density.Detector.high_tail_coefficient_energy_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.ZeroDetector.TailEnergy.0.Legendre.Density.Detector.sum_dyadic_blocks._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaDetectedDensity.0.Legendre.Zeta.zeroDensityCount_le_actual_detector._proof_1_1"
-#audit_private_axioms "_private.Legendre.ZetaDetectedDensity.0.Legendre.Zeta.zeroDensityCount_le_of_high_sample_bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_eq_gamma_poleRemoved._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_eq_gamma_poleRemoved._simp_1_2"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_eq_gamma_poleRemoved._simp_1_3"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_eq_gamma_poleRemoved._simp_1_4"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_eq_gamma_poleRemoved._simp_1_5"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_eq_gamma_poleRemoved._simp_1_6"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_eq_gamma_poleRemoved._simp_1_7"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_eq_gamma_poleRemoved._simp_1_8"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_zero_iff._simp_1_1"
-#audit_private_axioms "_private.Legendre.ZetaXi.0.Legendre.Zeta.zetaXi_zero_iff._simp_1_2"
 
 -- Entire xi-square contour and independent consumer declarations.
 #print axioms Legendre.Zeta.riemannZeta_fourth_le_smoothed
@@ -4019,7 +2405,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.xiSquareContour_vertical_integrable
 #print axioms Legendre.Zeta.xiSquareGaussian_conj
 #print axioms Legendre.Zeta.xiSquareGaussian_rectangle
-#print axioms Legendre.Zeta.xiSquareIntegral._proof_1
 #print axioms Legendre.Zeta.xiSquareIntegral_conj
 #print axioms Legendre.Zeta.zetaXi_conj
 #print axioms Legendre.Zeta.zetaXi_square_equation
@@ -4027,44 +2412,12 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_real_center_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_rectangle_pole_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_fourth_reduction_consumer"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.riemannZeta_fourth_le_smoothed._simp_1_1"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.xiSquareGaussian_conj._simp_1_1"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.xiSquareGaussian_rectangle._simp_1_1"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.xiSquareGaussian_rectangle._simp_1_2"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.xiSquareGaussian_rectangle._simp_1_3"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.xiSquareGaussian_rectangle._simp_1_4"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.xiSquareGaussian_rectangle._simp_1_5"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.xiSquareGaussian_rectangle._simp_1_6"
-#audit_private_axioms "_private.Legendre.XiSquareContour.0.Legendre.Zeta.xiSquareGaussian_rectangle._simp_1_7"
 
 -- Independent literature comparisons, coverage and semantic regression guards.
 #print axioms Legendre.HasPrimeIn.eq_1
 #print axioms Legendre.HasPrimeInShortInterval.eq_1
 #print axioms Legendre.LegendreAt.eq_1
-#print axioms Legendre.Literature.BakerHarman1996Progress._proof_1
-#print axioms Legendre.Literature.BakerHarman1996Progress._proof_2
-#print axioms Legendre.Literature.BakerHarmanPintz2001._proof_1
 #print axioms Legendre.Literature.ForwardProgress.eq_1
-#print axioms Legendre.Literature.GuthMaynard2024Density._proof_1
-#print axioms Legendre.Literature.HeathBrownIwaniec1979Progress._proof_1
-#print axioms Legendre.Literature.HeathBrownIwaniec1979Progress._proof_2
-#print axioms Legendre.Literature.Hoheisel1930Progress._proof_1
-#print axioms Legendre.Literature.Hoheisel1930Progress._proof_2
-#print axioms Legendre.Literature.Huxley1972Progress._proof_1
-#print axioms Legendre.Literature.Huxley1972Progress._proof_2
-#print axioms Legendre.Literature.Ingham1937DensityProgress._proof_1
-#print axioms Legendre.Literature.Ingham1937DensityProgress._proof_2
-#print axioms Legendre.Literature.Ingham1937LindelofProgress._proof_1
-#print axioms Legendre.Literature.Ingham1940Density._proof_1
-#print axioms Legendre.Literature.IwaniecPintz1984Progress._proof_1
-#print axioms Legendre.Literature.IwaniecPintz1984Progress._proof_2
-#print axioms Legendre.Literature.Mozzochi1986Progress._proof_1
-#print axioms Legendre.Literature.Nagura1952._proof_1
-#print axioms Legendre.Literature.Nagura1952._proof_2
-#print axioms Legendre.Literature.Nagura1952._proof_3
-#print axioms Legendre.Literature.RHGapProgress._proof_1
-#print axioms Legendre.Literature.ZetaFoundationBenchmark._proof_1
-#print axioms Legendre.Literature.ZetaFoundationBenchmark._proof_2
 #print axioms Legendre.Literature.bakerHarmanPintz_comparator
 #print axioms Legendre.Literature.bakerHarman_comparator_iff
 #print axioms Legendre.Literature.bertrand_comparator
@@ -4103,16 +2456,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.rhGap_exponent_comparator
 #print axioms Legendre.Literature.sorensonWebster_comparator
 #print axioms Legendre.ShortIntervalStatement.eq_1
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.bertrand_comparator._proof_1_1"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.bertrand_comparator._proof_1_2"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.cramer_comparator_iff._simp_1_1"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.dudekJohnston_comparator_iff._proof_1_1"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.dudekJohnston_comparator_iff._proof_1_2"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.exists_prime_of_count_lt._proof_1_1"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.finiteOppermann_implies_legendre._proof_1_1"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.gapProgress_iff._simp_1_1"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.legendre_comparator_iff._proof_1_2"
-#audit_private_axioms "_private.Legendre.Literature.Comparators.0.Legendre.Literature.legendre_comparator_iff._proof_1_3"
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_bakerharman1996"
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_bakerharmanpintz2001"
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_bertrand1852"
@@ -4147,7 +2490,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.LiteratureRegression.0.Legendre.Tests.Literature.density_30_13_consumer"
 #audit_private_axioms "_private.Legendre.Tests.LiteratureRegression.0.Legendre.Tests.Literature.layer3_power_guard"
 #audit_private_axioms "_private.Legendre.Tests.LiteratureRegression.0.Legendre.Tests.Literature.oppermann_origin_guard"
-#audit_private_axioms "_private.Legendre.Tests.LiteratureRegression.0.Legendre.Tests.Literature.oppermann_origin_guard._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.LiteratureRegression.0.Legendre.Tests.Literature.rh_exponent_consumer"
 #audit_private_axioms "_private.Legendre.Tests.LiteratureRegression.0.Legendre.Tests.Literature.strict_nagura_consumer"
 
@@ -4163,10 +2505,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.gaussian_subset_mean
 #print axioms Legendre.Density.Moment.harmonic_multiples
 #print axioms Legendre.Density.Moment.harmonic_multiples_le
-#print axioms Legendre.Density.Moment.momentBlockEnergyConstant._proof_1
-#print axioms Legendre.Density.Moment.momentBlockEnergyConstant._proof_2
 #print axioms Legendre.Density.Moment.momentBlockEnergyConstant_pos
-#print axioms Legendre.Density.Moment.momentGaussian._proof_1
 #print axioms Legendre.Density.Moment.momentGaussian_continuous
 #print axioms Legendre.Density.Moment.momentGaussian_integrable
 #print axioms Legendre.Density.Moment.momentGaussian_integral_pos
@@ -4213,9 +2552,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.xiFiniteSquare_partial_mean
 #print axioms Legendre.Zeta.xiFiniteSquare_tail_assembly
 #print axioms Legendre.Zeta.xiFiniteSquare_tail_mean
-#print axioms Legendre.Zeta.xiMellinConstant._proof_1
 #print axioms Legendre.Zeta.xiMellinConstant_pos
-#print axioms Legendre.Zeta.xiMellinCost._proof_1
 #print axioms Legendre.Zeta.xiMellinCost.eq_1
 #print axioms Legendre.Zeta.xiMellinCost_log
 #print axioms Legendre.Zeta.xiMellinCost_pos
@@ -4229,7 +2566,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.xiSmoothedZetaSquare_integral
 #print axioms Legendre.Zeta.xiSmoothedZetaSquare_mean
 #print axioms Legendre.Zeta.xiSmoothedZetaSquare_series
-#print axioms Legendre.Zeta.xiSquareIntegralTerm._proof_1
 #print axioms Legendre.Zeta.xiSquareIntegralTerm.eq_1
 #print axioms Legendre.Zeta.xiSquareIntegralTerm_sum
 #print axioms Legendre.Zeta.xiSquareIntegralTerm_sum_shift
@@ -4251,37 +2587,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_fourth_moment_log_six
 #print axioms Legendre.Zeta.zeta_fourth_moment_positive_log_six
 #print axioms Legendre.Zeta.zeta_square_LSeries
-#audit_private_axioms "_private.Legendre.Layer4.DivisorEnergy.0.Legendre.Density.Moment.divisor_shifted_tail._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DivisorEnergy.0.Legendre.Density.Moment.divisor_shifted_tail._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DivisorEnergy.0.Legendre.Density.Moment.divisor_square_as_sum._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicArithmetic.0.Legendre.Density.Moment.moment_dyadic_fraction_bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicArithmetic.0.Legendre.Density.Moment.moment_dyadic_fraction_bound._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicArithmetic.0.Legendre.Density.Moment.moment_dyadic_fraction_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicArithmetic.0.Legendre.Density.Moment.moment_dyadic_fraction_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicArithmetic.0.Legendre.Density.Moment.moment_dyadic_fraction_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicArithmetic.0.Legendre.Density.Moment.moment_dyadic_fraction_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicArithmetic.0.Legendre.Density.Moment.moment_dyadic_fraction_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicArithmetic.0.Legendre.Density.Moment.moment_dyadic_log_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicPartition.0.Legendre.Density.Moment.moment_dyadic_partition._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicPartition.0.Legendre.Density.Moment.moment_dyadic_partition._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicPartition.0.Legendre.Density.Moment.moment_dyadic_partition._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicPartition.0.Legendre.Density.Moment.moment_dyadic_partition._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicPartition.0.Legendre.Density.Moment.moment_dyadic_partition._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.XiDyadicMean.0.Legendre.Zeta.xiFiniteSquare_dyadic_mean._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.XiFiniteMellin.0.Legendre.Zeta.finiteMellin_analytic._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.XiHeadMean.0.Legendre.Zeta.xiMellinCost_log._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.XiHeadMean.0.Legendre.Zeta.xiMellinCost_log._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.XiHeadMean.0.Legendre.Zeta.xiMellinCost_log._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.XiHeadMean.0.Legendre.Zeta.xiMellinCost_log._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.XiHeadMean.0.Legendre.Zeta.xiMellinCost_log._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.XiHeadMean.0.Legendre.Zeta.xiMellinCost_log._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.XiHeadMean.0.Legendre.Zeta.xiMellinCost_log._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.XiSquareLimit.0.Legendre.Zeta.xiSquare_partial_limit._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.XiSquareLimit.0.Legendre.Zeta.xiSquare_partial_limit._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.XiSquareLimit.0.Legendre.Zeta.xiSquare_partial_limit._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.XiSquareLimit.0.Legendre.Zeta.xiSquare_partial_limit._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.XiSquareLimit.0.Legendre.Zeta.xiSquare_partial_limit._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.XiTailAssembly.0.Legendre.Zeta.xiFiniteSquare_tail_assembly._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.verticalCoefficients.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_energy_one_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_energy_zero_consumer"
@@ -4306,14 +2611,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.detectorMean_eq_integral
 #print axioms Legendre.Density.Detector.Smooth.detectorMean_split
 #print axioms Legendre.Density.Detector.Smooth.detectorMean_tsum
-#print axioms Legendre.Density.Detector.Smooth.detectorVerticalTerm._proof_1
 #print axioms Legendre.Density.Detector.Smooth.detectorVerticalTerm.eq_1
 #print axioms Legendre.Density.Detector.Smooth.detectorVerticalTerm_continuous
 #print axioms Legendre.Density.Detector.Smooth.detectorVerticalTerm_integrable
 #print axioms Legendre.Density.Detector.Smooth.detectorVerticalTerm_inversion
 #print axioms Legendre.Density.Detector.Smooth.detectorVerticalTerm_norm
 #print axioms Legendre.Density.Detector.Smooth.detectorVerticalTerm_summable_norm
-#print axioms Legendre.Density.Detector.Smooth.detectorWeight._proof_1
 #print axioms Legendre.Density.Detector.Smooth.detectorWeight.eq_1
 #print axioms Legendre.Density.Detector.Smooth.detectorWeight_at_one_div
 #print axioms Legendre.Density.Detector.Smooth.detectorWeight_continuous
@@ -4327,29 +2630,16 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.mobiusCutoff_norm
 #print axioms Legendre.Density.Detector.Smooth.mollifier_eq_LSeries
 #print axioms Legendre.Density.Detector.Smooth.mollifier_zeta_product
-#audit_private_axioms "_private.Legendre.Layer4.DetectorCoefficients.0.Legendre.Density.Detector.Smooth.detectorCoefficient_small._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorIntegral.0.Legendre.Density.Detector.Smooth.detectorVerticalTerm_continuous._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorSeries.0.Legendre.Density.Detector.Smooth.detectorMean_split._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorSeries.0.Legendre.Density.Detector.Smooth.detectorMean_split._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorSeries.0.Legendre.Density.Detector.Smooth.detectorMean_split._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorSeries.0.Legendre.Density.Detector.Smooth.detectorMean_split._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorSeries.0.Legendre.Density.Detector.Smooth.detectorMean_tsum._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorSeries.0.Legendre.Density.Detector.Smooth.detectorMean_tsum._proof_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Detector.Smooth.detectorMean.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Detector.Smooth.detectorWeight.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_cutoff_one_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_head_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_head_consumer._proof_1_4"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_head_consumer._simp_1_1"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_head_consumer._simp_1_2"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_head_consumer._simp_1_3"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_initial_contour_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_left_endpoint_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_weight_endpoint_consumer"
 
 -- Compensated compact detector: complete new declaration inventory.
 #print axioms Legendre.Density.Detector.Smooth.criticalMass_nonneg
-#print axioms Legendre.Density.Detector.Smooth.criticalProduct._proof_1
 #print axioms Legendre.Density.Detector.Smooth.criticalProduct.eq_1
 #print axioms Legendre.Density.Detector.Smooth.criticalProduct_bound
 #print axioms Legendre.Density.Detector.Smooth.criticalProduct_continuous
@@ -4358,11 +2648,9 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.criticalWeight_continuous
 #print axioms Legendre.Density.Detector.Smooth.criticalWeight_eq_rpow
 #print axioms Legendre.Density.Detector.Smooth.criticalWeight_nonneg
-#print axioms Legendre.Density.Detector.Smooth.detectorCriticalIntegral._proof_1
 #print axioms Legendre.Density.Detector.Smooth.detectorCriticalIntegral.eq_1
 #print axioms Legendre.Density.Detector.Smooth.detectorCriticalIntegral_bound
 #print axioms Legendre.Density.Detector.Smooth.detectorCriticalIntegral_uniform_bound
-#print axioms Legendre.Density.Detector.Smooth.detectorGrowthCost._proof_1
 #print axioms Legendre.Density.Detector.Smooth.detectorGrowthCost.eq_1
 #print axioms Legendre.Density.Detector.Smooth.detectorIntegrand.eq_1
 #print axioms Legendre.Density.Detector.Smooth.detectorIntegrand_line_continuous
@@ -4374,7 +2662,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.detectorPrincipalPole.eq_1
 #print axioms Legendre.Density.Detector.Smooth.detectorPrincipalPole_high_bound
 #print axioms Legendre.Density.Detector.Smooth.detectorPrincipalPole_small
-#print axioms Legendre.Density.Detector.Smooth.detectorRegularFactor._proof_1
 #print axioms Legendre.Density.Detector.Smooth.detectorRegularFactor.eq_1
 #print axioms Legendre.Density.Detector.Smooth.detectorRegularFactor_analytic
 #print axioms Legendre.Density.Detector.Smooth.detectorRegularFactor_at_principal_pole
@@ -4396,26 +2683,15 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.norm_detectorPrincipalPole_le
 #print axioms Legendre.Density.Detector.Smooth.rectangle_analytic_quotient
 #print axioms Legendre.Density.Detector.Smooth.zeta_strip_away_bound
-#print axioms Legendre.Literature.CompensatedDetectorBenchmark._proof_1
 #print axioms Legendre.Literature.layer4_compensated_detector_comparator
-#audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorAnalytic.0.Legendre.Density.Detector.Smooth.detectorIntegrand_regularized._simp_1_9"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Detector.Smooth.detectorKernel.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Detector.Smooth.detectorPrincipalPole.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_high_zero_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compact_high_zero_consumer._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compensated_mean_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_compensated_mean_consumer._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_critical_mass_integrable_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_principal_pole_empty_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_principal_pole_height64_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_principal_pole_nonzero_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_principal_pole_nonzero_consumer._simp_1_4"
 
 -- Weighted whole-line moments and integral-branch count: complete inventory.
 #print axioms Legendre.Density.Moment.count_cube
@@ -4430,11 +2706,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.dyadic_height_log
 #print axioms Legendre.Density.Moment.integral_alternative_count
 #print axioms Legendre.Density.Moment.mollifier_critical_continuous
-#print axioms Legendre.Density.Moment.momentHeightBall._proof_1
 #print axioms Legendre.Density.Moment.momentHeightBall_mem
 #print axioms Legendre.Density.Moment.momentHeightBall_mono
-#print axioms Legendre.Density.Moment.momentHeightEnergyConstant._proof_1
-#print axioms Legendre.Density.Moment.momentHeightEnergyConstant._proof_2
 #print axioms Legendre.Density.Moment.momentHeightEnergyConstant_pos
 #print axioms Legendre.Density.Moment.momentHeightShell.eq_1
 #print axioms Legendre.Density.Moment.momentHeightShell.eq_2
@@ -4446,13 +2719,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.momentHeightWeight_eq
 #print axioms Legendre.Density.Moment.momentHeightWeight_nonneg
 #print axioms Legendre.Density.Moment.momentHeightWeight_shell
-#print axioms Legendre.Density.Moment.momentKernelPackingConstant._proof_1
-#print axioms Legendre.Density.Moment.momentKernelPackingConstant._proof_2
-#print axioms Legendre.Density.Moment.momentKernelPackingConstant._proof_3
-#print axioms Legendre.Density.Moment.momentKernelPackingConstant._proof_4
 #print axioms Legendre.Density.Moment.momentKernelPackingConstant_pos
-#print axioms Legendre.Density.Moment.momentShellBudget._proof_1
-#print axioms Legendre.Density.Moment.momentShellBudget._proof_2
 #print axioms Legendre.Density.Moment.momentShellBudget.eq_1
 #print axioms Legendre.Density.Moment.momentShellBudget.eq_2
 #print axioms Legendre.Density.Moment.momentShellBudget_nonneg
@@ -4479,11 +2746,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.weighted_zeta_fourth_moment
 #print axioms Legendre.Density.Moment.zeta_critical_continuous
 #print axioms Legendre.Literature.layer4_weighted_moment_comparator
-#audit_private_axioms "_private.Legendre.Layer4.CubicIntegrability.0.Legendre.Density.Moment.criticalWeight_integrable._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicHeightShells.0.Legendre.Density.Moment.momentHeightShell_cover._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicHeightShells.0.Legendre.Density.Moment.momentHeightShell_disjoint._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicHeightShells.0.Legendre.Density.Moment.momentHeightShell_disjoint._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ProductCauchy.0.Legendre.Density.Moment.moment_finite_product_fourth._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.WeightedHeightMoment.0.Legendre.Density.Moment.momentHeightShell.match_1.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.WeightedHeightMoment.0.Legendre.Density.Moment.momentHeightShell.match_1.eq_2"
 #audit_private_axioms "_private.Legendre.Layer4.WeightedHeightMoment.0.Legendre.Density.Moment.momentShellBudget.match_1.eq_1"
@@ -4496,12 +2758,9 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.momentHeightShell.match_1.eq_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.momentHeightWeight.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_cubic_kernel_adjacent_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_cubic_kernel_adjacent_consumer._simp_1_1"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_cubic_kernel_adjacent_consumer._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_height_shell_zero_scale_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_height_weight_origin_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_packed_mass_singleton_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_packed_mass_singleton_consumer._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_weighted_fourth_height_two_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_weighted_mollifier_one_consumer"
 
@@ -4516,8 +2775,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.polynomialCoefficient_norm
 #print axioms Legendre.Density.Moment.balance_exponent_ge_one
 #print axioms Legendre.Density.Moment.balance_exponent_le_three_halves
-#print axioms Legendre.Density.Moment.balancedDensityExponent._proof_1
-#print axioms Legendre.Density.Moment.balancedDensityExponent._proof_2
 #print axioms Legendre.Density.Moment.balancedDensityExponent_ge_two_defect
 #print axioms Legendre.Density.Moment.balancedDensityExponent_le_one
 #print axioms Legendre.Density.Moment.balancedDensityExponent_nonneg
@@ -4544,12 +2801,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.near_critical_separated_count
 #print axioms Legendre.Density.Moment.one_le_two_log
 #print axioms Legendre.Density.Moment.polynomialBlockCoefficient.eq_1
-#print axioms Legendre.Density.Moment.polynomialBlockConstant._proof_1
-#print axioms Legendre.Density.Moment.polynomialBlockConstant._proof_2
-#print axioms Legendre.Density.Moment.polynomialBlockConstant._proof_3
 #print axioms Legendre.Density.Moment.polynomialBlockConstant_pos
-#print axioms Legendre.Density.Moment.polynomialBlockSamplingCost._proof_1
-#print axioms Legendre.Density.Moment.polynomialBlockSamplingCost._proof_2
 #print axioms Legendre.Density.Moment.polynomialBlockSamplingCost_nonneg
 #print axioms Legendre.Density.Moment.polynomialBlock_cost_log
 #print axioms Legendre.Density.Moment.polynomialBlock_divisor_energy
@@ -4569,12 +2821,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.ingham_density_epsilon
 #print axioms Legendre.Zeta.ingham_density_log_bound
 #print axioms Legendre.Zeta.zeroDensityCount_le_of_cutoff_sample_bound
-#audit_private_axioms "_private.Legendre.Layer4.DetectorPolynomial.0.Legendre.Density.Detector.Smooth.detectorTail_extended._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.InghamMultiplicity.0.Legendre.Zeta.zeroDensityCount_le_of_cutoff_sample_bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.PolynomialBlockCost.0.Legendre.Density.Moment.block_endpoint_powers._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.PolynomialBlockSampling.0.Legendre.Density.Moment.block_subset_initial._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.PolynomialBlockSampling.0.Legendre.Density.Moment.polynomialBlockSamplingCost_nonneg._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.PolynomialBlockSampling.0.Legendre.Density.Moment.polynomialBlock_samples._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.balancedDensityExponent.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.detectorBalanceExponent.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_density_three_consumer"
@@ -4598,7 +2844,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_strip
 #print axioms Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_strip_succ
 #print axioms Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_succ
-#print axioms Legendre.Density.Oscillation.Tools.ExponentialSum.phase._proof_1
 #print axioms Legendre.Density.Oscillation.Tools.ExponentialSum.phaseWeight_difference_norm
 #print axioms Legendre.Density.Oscillation.Tools.ExponentialSum.phaseWeight_identity
 #print axioms Legendre.Density.Oscillation.Tools.ExponentialSum.phaseWeight_norm_le
@@ -4655,7 +2900,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.blockDirichletPolynomial_unit
 #print axioms Legendre.Density.Oscillation.block_complex_vertical
 #print axioms Legendre.Density.Oscillation.finite_positive_inverses
-#print axioms Legendre.Density.Oscillation.halaszBlockCoefficient._proof_1
 #print axioms Legendre.Density.Oscillation.halaszBlockCoefficient.eq_1
 #print axioms Legendre.Density.Oscillation.halaszBlockCoefficient_nonneg
 #print axioms Legendre.Density.Oscillation.halasz_block_card_le
@@ -4665,18 +2909,13 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.halasz_masked_fixed
 #print axioms Legendre.Density.Oscillation.indexed_reciprocal_row
 #print axioms Legendre.Density.Oscillation.logDerivative_mask
-#print axioms Legendre.Density.Oscillation.logarithmicKernelConstant._proof_1
-#print axioms Legendre.Density.Oscillation.logarithmicKernelConstant._proof_2
 #print axioms Legendre.Density.Oscillation.logarithmicKernelConstant_pos
-#print axioms Legendre.Density.Oscillation.logarithmicPhase._proof_1
 #print axioms Legendre.Density.Oscillation.logarithmicPhase.eq_1
 #print axioms Legendre.Density.Oscillation.logarithmicPhase_deriv
 #print axioms Legendre.Density.Oscillation.logarithmicPhase_eq_cpow
 #print axioms Legendre.Density.Oscillation.logarithmicPhase_increment
 #print axioms Legendre.Density.Oscillation.logarithmicPhase_second_bounds
 #print axioms Legendre.Density.Oscillation.logarithmicPhase_second_deriv
-#print axioms Legendre.Density.Oscillation.logarithmicSecondConstant._proof_1
-#print axioms Legendre.Density.Oscillation.logarithmicSecondConstant._proof_2
 #print axioms Legendre.Density.Oscillation.logarithmicSecondConstant_pos
 #print axioms Legendre.Density.Oscillation.logarithmic_block_first
 #print axioms Legendre.Density.Oscillation.logarithmic_block_first_abs
@@ -4691,87 +2930,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.positive_separated_reciprocals
 #print axioms Legendre.Density.Oscillation.separated_reciprocals
 #print axioms Legendre.Literature.layer4_actual_halasz_comparator
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_12"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_Icc._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_either._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_either_succ._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_succ._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_sum_bound_succ._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.sin_pi_lower._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.sin_pi_lower._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.sin_pi_lower._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.sin_pi_lower._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.sin_pi_lower._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.sin_pi_lower._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteFirstDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.sin_pi_lower._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteSecondDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_Ico_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteSecondDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_Ico_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteSecondDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_Ico_bound._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteSecondDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_Ico_bound._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.DiscreteSecondDerivative.0.Legendre.Density.Oscillation.Tools.ExponentialSum.first_derivative_Ico_bound._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszComplex.0.Legendre.Density.Oscillation.halasz_masked_fixed._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszKernel.0.Legendre.Density.Oscillation.logarithmic_kernel_row._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogFirstDerivative.0.Legendre.Density.Oscillation.logarithmic_block_first._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogFirstDerivative.0.Legendre.Density.Oscillation.logarithmic_block_first._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_eq_cpow._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_eq_cpow._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_eq_cpow._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_eq_cpow._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_eq_cpow._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_eq_cpow._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_eq_cpow._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_eq_cpow._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_second_bounds._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_second_bounds._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_second_bounds._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_second_bounds._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_second_bounds._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_second_bounds._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_second_bounds._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmicPhase_second_bounds._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmic_block_second._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogPhase.0.Legendre.Density.Oscillation.logarithmic_block_second._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.floor_interval_card_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.monotone_filter_range_eq_Ico._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.monotone_filter_range_eq_Ico._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.norm_sum_le_near_integer_bound_local._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.norm_sum_le_near_integer_bound_local._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.norm_sum_le_near_integer_bound_local._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.norm_sum_le_near_integer_bound_local._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.norm_sum_le_near_integer_bound_local._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.phaseGoodBlock_pairwise_disjoint._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneBlocks.0.Legendre.Density.Oscillation.Tools.phaseGoodBlock_pairwise_disjoint._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_eq._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_eq._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_increment_antitone._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_increment_antitone._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_increment_antitone._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_increment_eq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_increment_monotone._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_increment_monotone._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.PhaseExtension.0.Legendre.Density.Oscillation.Tools.affineTailPhase_increment_monotone._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SecondDerivativeTest.0.Legendre.Density.Oscillation.Tools.ExponentialSum.second_derivative_sqrt_bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SecondDifference.0.Legendre.Density.Oscillation.Tools.discrete_increment_bounds._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SeparatedIntervalCount.0.Legendre.Density.Oscillation.Tools.separated_interval_card._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SeparatedIntervalCount.0.Legendre.Density.Oscillation.Tools.separated_interval_card._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SeparatedIntervalCount.0.Legendre.Density.Oscillation.Tools.slope_bounds_of_adjacent._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SeparatedIntervalCount.0.Legendre.Density.Oscillation.Tools.slope_bounds_of_adjacent._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SeparatedIntervalCount.0.Legendre.Density.Oscillation.Tools.slope_bounds_of_adjacent._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SeparatedIntervalCount.0.Legendre.Density.Oscillation.Tools.slope_bounds_of_adjacent._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SeparatedReciprocals.0.Legendre.Density.Oscillation.positive_separated_reciprocals._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.SeparatedReciprocals.0.Legendre.Density.Oscillation.positive_separated_reciprocals._proof_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Oscillation.blockDirichletPolynomial.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_first_derivative_phase_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_halasz_mixed_real_parts_consumer"
@@ -4779,8 +2937,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_log_empty_block_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_log_negative_height_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_reciprocal_height_one_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_reciprocal_height_one_consumer._simp_1_1"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_reciprocal_height_one_consumer._simp_1_2"
 
 -- All declarations added by the analytic large-value and actual moment step.
 #print axioms Legendre.Density.Moment.amplitude_dyadic_cover
@@ -4788,10 +2944,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.exists_balanced_moment_cutoff
 #print axioms Legendre.Density.Moment.finite_dyadic_second_moment
 #print axioms Legendre.Density.Moment.finite_square_layercake
-#print axioms Legendre.Density.Moment.halaszMollifierMomentBound._proof_1
-#print axioms Legendre.Density.Moment.halaszMollifierMomentBound._proof_2
-#print axioms Legendre.Density.Moment.halaszMollifierMomentBound._proof_3
-#print axioms Legendre.Density.Moment.halaszMollifierMomentBound._proof_4
 #print axioms Legendre.Density.Moment.halaszMollifierMomentBound_nonneg
 #print axioms Legendre.Density.Moment.mollifier_sampled_halasz
 #print axioms Legendre.Density.Moment.packed_critical_mass_halasz
@@ -4803,13 +2955,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.complex_polynomial_time_shift
 #print axioms Legendre.Density.Oscillation.criticalCutoff.eq_1
 #print axioms Legendre.Density.Oscillation.criticalCutoff_norm
-#print axioms Legendre.Density.Oscillation.criticalPolynomialCountConstant._proof_1
-#print axioms Legendre.Density.Oscillation.criticalPolynomialCountConstant._proof_2
-#print axioms Legendre.Density.Oscillation.criticalPolynomialCountConstant._proof_3
 #print axioms Legendre.Density.Oscillation.criticalPolynomialCountConstant_pos
-#print axioms Legendre.Density.Oscillation.criticalPolynomialCountCost._proof_1
 #print axioms Legendre.Density.Oscillation.criticalPolynomialCountCost_nonneg
-#print axioms Legendre.Density.Oscillation.criticalPolynomialMomentCost._proof_1
 #print axioms Legendre.Density.Oscillation.criticalPolynomialMomentCost_ge_four
 #print axioms Legendre.Density.Oscillation.critical_block_count
 #print axioms Legendre.Density.Oscillation.critical_block_energy_le_one
@@ -4822,20 +2969,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.critical_polynomial_shifted_count
 #print axioms Legendre.Density.Oscillation.critical_threshold_compare
 #print axioms Legendre.Density.Oscillation.exists_large_block
-#print axioms Legendre.Density.Oscillation.halaszAbsorptionScale._proof_1
 #print axioms Legendre.Density.Oscillation.halaszAbsorptionScale_pos
 #print axioms Legendre.Density.Oscillation.halaszAbsorptionScale_sqrt
-#print axioms Legendre.Density.Oscillation.halaszCountConstant._proof_1
-#print axioms Legendre.Density.Oscillation.halaszCountConstant._proof_2
-#print axioms Legendre.Density.Oscillation.halaszCountConstant._proof_3
 #print axioms Legendre.Density.Oscillation.halaszCountConstant_pos
-#print axioms Legendre.Density.Oscillation.halaszLargeValueBound._proof_1
-#print axioms Legendre.Density.Oscillation.halaszLargeValueBound._proof_2
-#print axioms Legendre.Density.Oscillation.halaszLargeValueBound._proof_3
 #print axioms Legendre.Density.Oscillation.halaszLargeValueBound.eq_1
 #print axioms Legendre.Density.Oscillation.halaszLargeValueBound_nonneg
 #print axioms Legendre.Density.Oscillation.halaszLargeValueBound_two_term
-#print axioms Legendre.Density.Oscillation.halaszRealPartCost._proof_1
 #print axioms Legendre.Density.Oscillation.halaszRealPartCost.eq_1
 #print axioms Legendre.Density.Oscillation.halaszRealPartCost_pos
 #print axioms Legendre.Density.Oscillation.halasz_block_complex_centered
@@ -4856,32 +2995,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.ordinateTwist_energy
 #print axioms Legendre.Density.Oscillation.ordinateTwist_norm
 #print axioms Legendre.Literature.layer4_actual_halasz_large_values_comparator
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.BoundedCriticalBlocks.0.Legendre.Density.Oscillation.critical_block_energy_le_one._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.BoundedCriticalBlocks.0.Legendre.Density.Oscillation.critical_block_energy_le_one._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.BoundedCriticalBlocks.0.Legendre.Density.Oscillation.critical_polynomial_blocks._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.BoundedCriticalBlocks.0.Legendre.Density.Oscillation.exists_large_block._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalBlockCount.0.Legendre.Density.Oscillation.critical_threshold_compare._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalPolynomialCount.0.Legendre.Density.Oscillation.critical_polynomial_count._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszPointwise.0.Legendre.Density.Oscillation.complex_block_pointwise_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszPointwise.0.Legendre.Density.Oscillation.complex_block_pointwise_sq._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTranslation.0.Legendre.Density.Oscillation.halasz_block_complex_centered._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTwoTermCount.0.Legendre.Density.Oscillation.halaszLargeValueBound_two_term._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTwoTermCount.0.Legendre.Density.Oscillation.halaszLargeValueBound_two_term._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTwoTermCount.0.Legendre.Density.Oscillation.halaszLargeValueBound_two_term._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTwoTermCount.0.Legendre.Density.Oscillation.halaszLargeValueBound_two_term._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTwoTermCount.0.Legendre.Density.Oscillation.halaszLargeValueBound_two_term._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTwoTermCount.0.Legendre.Density.Oscillation.halaszLargeValueBound_two_term._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTwoTermCount.0.Legendre.Density.Oscillation.halaszLargeValueBound_two_term._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HalaszTwoTermCount.0.Legendre.Density.Oscillation.halaszLargeValueBound_two_term._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.HeightSubdivision.0.Legendre.Density.Oscillation.heightBin_cover._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FiniteDyadicMoment.0.Legendre.Density.Moment.finite_dyadic_second_moment._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FiniteDyadicMoment.0.Legendre.Density.Moment.finite_dyadic_second_moment._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FiniteDyadicMoment.0.Legendre.Density.Moment.finite_dyadic_second_moment._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FiniteDyadicMoment.0.Legendre.Density.Moment.finite_dyadic_second_moment._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FiniteDyadicMoment.0.Legendre.Density.Moment.finite_dyadic_second_moment._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FiniteDyadicMoment.0.Legendre.Density.Moment.finite_dyadic_second_moment._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FiniteDyadicMoment.0.Legendre.Density.Moment.finite_dyadic_second_moment._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FiniteDyadicMoment.0.Legendre.Density.Moment.finite_dyadic_second_moment._simp_1_8"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Oscillation.halaszLargeValueBound.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_balanced_moment_cutoff_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_dyadic_amplitude_endpoint_consumer"
@@ -4890,17 +3003,14 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_halasz_shifted_mollifier_head_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_halasz_zero_energy_count_consumer"
 
--- Global 12/5 density: every new public, private and generated theorem.
+-- Global 12/5 density: every new public and private theorem.
 #print axioms Legendre.Density.Moment.count_le_of_rpow_log_bound
 #print axioms Legendre.Density.Moment.critical_integral_count_lower
 #print axioms Legendre.Density.Moment.detectorBalanceExponent.eq_1
 #print axioms Legendre.Density.Moment.divisor_block_energy_cubic
 #print axioms Legendre.Density.Moment.divisor_block_energy_linear
 #print axioms Legendre.Density.Moment.exists_large_dyadic_piece
-#print axioms Legendre.Density.Moment.halaszUniformCoverConstant._proof_1
-#print axioms Legendre.Density.Moment.halaszUniformCoverConstant._proof_2
 #print axioms Legendre.Density.Moment.halaszUniformCoverConstant_pos
-#print axioms Legendre.Density.Moment.halaszUniformMomentConstant._proof_1
 #print axioms Legendre.Density.Moment.halaszUniformMomentConstant_ge_four
 #print axioms Legendre.Density.Moment.halasz_divisor_block_count
 #print axioms Legendre.Density.Moment.halasz_moment_square
@@ -4910,9 +3020,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.halasz_uniform_kernel_cost
 #print axioms Legendre.Density.Moment.halasz_uniform_moment_cost
 #print axioms Legendre.Density.Moment.height_log_costs
-#print axioms Legendre.Density.Moment.huxleyBalanceDenominator._proof_1
-#print axioms Legendre.Density.Moment.huxleyDetectorExponent._proof_1
-#print axioms Legendre.Density.Moment.huxleyDetectorExponent._proof_2
 #print axioms Legendre.Density.Moment.huxley_book_exponent_bounds
 #print axioms Legendre.Density.Moment.huxley_book_exponent_le_one
 #print axioms Legendre.Density.Moment.huxley_denominator_pos
@@ -4930,9 +3037,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.integral_alternative_halasz_dichotomy
 #print axioms Legendre.Density.Moment.integral_alternative_huxley_balanced
 #print axioms Legendre.Density.Moment.mixed_power_count_dichotomy
-#print axioms Legendre.Density.Moment.polynomialHalaszConstant._proof_1
-#print axioms Legendre.Density.Moment.polynomialHalaszConstant._proof_2
-#print axioms Legendre.Density.Moment.polynomialHalaszConstant._proof_3
 #print axioms Legendre.Density.Moment.polynomialHalaszConstant_pos
 #print axioms Legendre.Density.Moment.polynomial_alternative_halasz_count
 #print axioms Legendre.Density.Moment.polynomial_alternative_huxley_balanced
@@ -4943,30 +3047,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.huxley_book_density_log_bound
 #print axioms Legendre.Zeta.huxley_global_density_log_bound
 #print axioms Legendre.Zeta.ingham_exponent_le_twelve_fifths
-#audit_private_axioms "_private.Legendre.Layer4.HalaszDivisorBlock.0.Legendre.Density.Moment.halasz_divisor_block_count._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszIntegralAlternative.0.Legendre.Density.Moment.critical_integral_count_lower._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPolynomialAlternative.0.Legendre.Density.Moment.exists_large_dyadic_piece._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPolynomialAlternative.0.Legendre.Density.Moment.exists_large_dyadic_piece._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPolynomialAlternative.0.Legendre.Density.Moment.exists_large_dyadic_piece._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPolynomialAlternative.0.Legendre.Density.Moment.exists_large_dyadic_piece._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPolynomialAlternative.0.Legendre.Density.Moment.exists_large_dyadic_piece._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPolynomialAlternative.0.Legendre.Density.Moment.exists_large_dyadic_piece._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPolynomialAlternative.0.Legendre.Density.Moment.exists_large_dyadic_piece._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPolynomialAlternative.0.Legendre.Density.Moment.exists_large_dyadic_piece._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_integral_exponents._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_integral_exponents._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_integral_exponents._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_integral_exponents._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_integral_exponents._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_integral_exponents._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_integral_exponents._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_polynomial_exponents._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_polynomial_exponents._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_polynomial_exponents._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_polynomial_exponents._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_polynomial_exponents._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_polynomial_exponents._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyBalance.0.Legendre.Density.Moment.huxley_polynomial_exponents._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.huxleyBalanceDenominator.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.huxleyBookExponent.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.huxleyDetectorExponent.eq_1"
@@ -4991,7 +3071,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.DivisorGrowth.small_prime_cost_le
 #print axioms Legendre.Density.Moment.DivisorGrowth.two_pow_primeFactors_card_le_divisors_card
 #print axioms Legendre.Density.Moment.Powers.LSeries_power
-#print axioms Legendre.Density.Moment.Powers.blockArithmeticCoefficient._proof_1
 #print axioms Legendre.Density.Moment.Powers.blockArithmeticCoefficient.eq_1
 #print axioms Legendre.Density.Moment.Powers.blockArithmeticCoefficient_apply
 #print axioms Legendre.Density.Moment.Powers.blockArithmeticCoefficient_below
@@ -5016,8 +3095,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.actual_typeII_small_mollifier_count
 #print axioms Legendre.Density.Moment.criticalWeightMassMajorant_pos
 #print axioms Legendre.Density.Moment.critical_mass_individual_fourth
-#print axioms Legendre.Density.Moment.huxleyCurvedExponent._proof_1
-#print axioms Legendre.Density.Moment.huxleyPowerUpper._proof_1
 #print axioms Legendre.Density.Moment.huxley_power_window_bounds
 #print axioms Legendre.Density.Moment.huxley_power_window_exponents
 #print axioms Legendre.Density.Moment.huxley_short_block_power
@@ -5027,32 +3104,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.small_integer_mollifier
 #print axioms Legendre.Density.Moment.sqrt_detector_scale
 #print axioms Legendre.Density.Moment.sum_critical_mass_fourth
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.BlockPolynomialPowers.0.Legendre.Density.Moment.Powers.blockArithmeticCoefficient_below._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.BlockPolynomialPowers.0.Legendre.Density.Moment.Powers.blockArithmeticCoefficient_below._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.BlockPolynomialPowers.0.Legendre.Density.Moment.Powers.blockArithmeticCoefficient_support._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.BlockPolynomialPowers.0.Legendre.Density.Moment.Powers.blockArithmeticCoefficient_support._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.BlockPolynomialPowers.0.Legendre.Density.Moment.Powers.block_finiteSeries._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.BlockPolynomialPowers.0.Legendre.Density.Moment.Powers.convolution_vanish_below._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.BlockPolynomialPowers.0.Legendre.Density.Moment.Powers.convolution_vanish_below._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.BlockPolynomialPowers.0.Legendre.Density.Moment.Powers.convolution_vanish_below._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.DivisorGrowth.0.Legendre.Density.Moment.DivisorGrowth.two_pow_primeFactors_card_le_divisors_card._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.DivisorGrowthLocal.0.Legendre.Density.Moment.DivisorGrowth.prime_local_divisor_bounds._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.PolynomialPowers.0.Legendre.Density.Moment.Powers.LSeries_power._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.PolynomialPowers.0.Legendre.Density.Moment.Powers.convolution_support._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.PolynomialPowers.0.Legendre.Density.Moment.Powers.finite_support_summable._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.PolynomialPowers.0.Legendre.Density.Moment.Powers.finite_support_summable._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.PolynomialPowers.0.Legendre.Density.Moment.Powers.finite_support_summable._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.PolynomialPowers.0.Legendre.Density.Moment.Powers.power_support._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Arithmetic.PoweredBlockDecomposition.0.Legendre.Density.Moment.Powers.powered_block_dyadic_decomposition._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPowerSelection.0.Legendre.Density.Moment.huxley_power_window_exponents._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPowerSelection.0.Legendre.Density.Moment.huxley_power_window_exponents._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPowerSelection.0.Legendre.Density.Moment.huxley_power_window_exponents._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPowerSelection.0.Legendre.Density.Moment.huxley_power_window_exponents._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPowerSelection.0.Legendre.Density.Moment.huxley_power_window_exponents._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPowerSelection.0.Legendre.Density.Moment.huxley_power_window_exponents._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPowerSelection.0.Legendre.Density.Moment.huxley_power_window_exponents._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPowerSelection.0.Legendre.Density.Moment.huxley_short_block_power._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.TypeIIIntegralCount.0.Legendre.Density.Moment.integral_alternative_individual_fourth_count._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.huxleyCurvedExponent.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.huxleyPowerLower.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.huxleyPowerUpper.eq_1"
@@ -5086,26 +3137,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.layer4_huxley_restricted_comparator
 #print axioms Legendre.Zeta.huxley_curved_middle_density_epsilon
 #print axioms Legendre.Zeta.huxley_curved_restricted_density_epsilon
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPoweredBlock.0.Legendre.Density.Moment.halasz_powered_block_count._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPoweredBlock.0.Legendre.Density.Moment.halasz_powered_block_count._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.HalaszPoweredBlock.0.Legendre.Density.Moment.halasz_powered_block_count._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPoweredCount.0.Legendre.Density.Moment.halasz_powered_window_count._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPoweredLengths.0.Legendre.Density.Moment.huxley_short_length_power._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPoweredLengths.0.Legendre.Density.Moment.huxley_short_length_power._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPoweredLengths.0.Legendre.Density.Moment.huxley_short_length_power._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPoweredLengths.0.Legendre.Density.Moment.huxley_short_length_power._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPoweredLengths.0.Legendre.Density.Moment.huxley_short_length_power._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPoweredLengths.0.Legendre.Density.Moment.huxley_short_length_power._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyPoweredLengths.0.Legendre.Density.Moment.huxley_short_length_power._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.HuxleyShortBlock.0.Legendre.Density.Moment.huxley_short_block_epsilon_count._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_curved_empty_short_block_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_curved_empty_short_block_consumer._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_curved_first_shell_empty_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_curved_five_sixths_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_curved_four_fifths_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_curved_height_two_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_curved_real_length_selection_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_curved_real_length_selection_consumer._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_one_add_log_zero_power_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_powered_amplitude_zero_budget_consumer"
 
@@ -5127,17 +3164,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.Tools.van_der_corput_interval_normalized
 #print axioms Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval
 #print axioms Legendre.Density.Oscillation.logarithmicPhase_third_deriv
-#print axioms Legendre.Density.Oscillation.logarithmicShiftConstant._proof_1
-#print axioms Legendre.Density.Oscillation.logarithmicShiftConstant._proof_2
 #print axioms Legendre.Density.Oscillation.logarithmicShiftConstant_pos
-#print axioms Legendre.Density.Oscillation.logarithmicShiftFirst._proof_1
 #print axioms Legendre.Density.Oscillation.logarithmicShiftFirst_deriv
 #print axioms Legendre.Density.Oscillation.logarithmicShiftPhase.eq_1
 #print axioms Legendre.Density.Oscillation.logarithmicShiftPhase_correlation
 #print axioms Legendre.Density.Oscillation.logarithmicShiftPhase_deriv
 #print axioms Legendre.Density.Oscillation.logarithmicShiftSecond_bounds
-#print axioms Legendre.Density.Oscillation.logarithmicWeylConstant._proof_1
-#print axioms Legendre.Density.Oscillation.logarithmicWeylConstant._proof_2
 #print axioms Legendre.Density.Oscillation.logarithmicWeylConstant_pos
 #print axioms Legendre.Density.Oscillation.logarithmic_block_weyl
 #print axioms Legendre.Density.Oscillation.logarithmic_prefix_eq_block
@@ -5149,65 +3181,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.logarithmic_shift_sum_second
 #print axioms Legendre.Density.Oscillation.logarithmic_shift_uniform_budget
 #print axioms Legendre.Density.Oscillation.logarithmic_weyl_square_budget
-#print axioms Legendre.Literature.WeylShortSumBenchmark._proof_1
 #print axioms Legendre.Literature.layer4_weyl_short_sum_comparator
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogDifferencing.0.Legendre.Density.Oscillation.logarithmic_prefix_eq_block._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogDifferencing.0.Legendre.Density.Oscillation.logarithmic_prefix_eq_block._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogDifferencing.0.Legendre.Density.Oscillation.logarithmic_prefix_eq_block._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogDifferencing.0.Legendre.Density.Oscillation.logarithmic_prefix_eq_block._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogDifferencing.0.Legendre.Density.Oscillation.logarithmic_prefix_eq_block._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogDifferencing.0.Legendre.Density.Oscillation.logarithmic_prefix_eq_block._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogDifferencing.0.Legendre.Density.Oscillation.logarithmic_prefix_eq_block._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftCorrelation.0.Legendre.Density.Oscillation.logarithmic_shift_sum_second._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftCorrelation.0.Legendre.Density.Oscillation.logarithmic_shift_sum_second._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftDerivatives.0.Legendre.Density.Oscillation.logarithmicPhase_third_deriv._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftDerivatives.0.Legendre.Density.Oscillation.logarithmicPhase_third_deriv._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftDerivatives.0.Legendre.Density.Oscillation.logarithmicPhase_third_deriv._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftDerivatives.0.Legendre.Density.Oscillation.logarithmicPhase_third_deriv._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftDerivatives.0.Legendre.Density.Oscillation.logarithmicPhase_third_deriv._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftDerivatives.0.Legendre.Density.Oscillation.logarithmicPhase_third_deriv._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogShiftDerivatives.0.Legendre.Density.Oscillation.logarithmicPhase_third_deriv._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.LogWeyl.0.Legendre.Density.Oscillation.logarithmic_block_weyl._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.intervalZeroExtension_correlation._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.intervalZeroExtension_correlation._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.intervalZeroExtension_correlation._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.intervalZeroExtension_correlation._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.intervalZeroExtension_correlation._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.intervalZeroExtension_correlation._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.sum_int_Icc_nat._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.sum_int_Icc_nat._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.sum_int_Icc_nat._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.NaturalDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.interval_correlation_neg._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.interval_correlation_neg._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.sum_shift_supported._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.sum_shift_supported._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.sum_shift_supported._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.sum_shift_supported._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._simp_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._simp_1_12"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._simp_1_13"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._simp_1_14"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_exact._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_normalized._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.VanDerCorput.0.Legendre.Density.Oscillation.Tools.van_der_corput_interval_normalized._proof_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_differencing_empty_support_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_differencing_full_shift_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_log_shift_zero_derivative_consumer"
@@ -5233,17 +3207,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.sum_range_weight_drop
 #print axioms Legendre.Literature.layer4_general_weyl_comparator
 #print axioms Legendre.Literature.layer4_weighted_weyl_comparator
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.GeneralLogWeyl.0.Legendre.Density.Oscillation.logarithmic_block_general_weyl._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneWeights.0.Legendre.Density.Oscillation.norm_sum_range_smul_antitone._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneWeights.0.Legendre.Density.Oscillation.sum_range_offset_eq_Ioc._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneWeights.0.Legendre.Density.Oscillation.sum_range_offset_eq_Ioc._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneWeights.0.Legendre.Density.Oscillation.sum_range_offset_eq_Ioc._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneWeights.0.Legendre.Density.Oscillation.sum_range_offset_eq_Ioc._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.MonotoneWeights.0.Legendre.Density.Oscillation.sum_range_offset_eq_Ioc._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogWeyl.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogWeyl.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogWeyl.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogWeyl.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl._proof_1_4"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_general_weyl_long_block_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_linear_detector_scale_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_linear_typeII_negative_exponent_consumer"
@@ -5269,21 +3232,16 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.polynomial_block_general_weyl
 #print axioms Legendre.Density.Detector.Smooth.polynomial_block_of_prefix_bound
 #print axioms Legendre.Density.Detector.Smooth.polynomial_block_second_derivative
-#print axioms Legendre.Density.Detector.Smooth.realDetectorWeight._proof_1
 #print axioms Legendre.Density.Detector.Smooth.realDetectorWeight.eq_1
 #print axioms Legendre.Density.Detector.Smooth.realDetectorWeight_antitone
 #print axioms Legendre.Density.Detector.Smooth.realDetectorWeight_le_one
 #print axioms Legendre.Density.Detector.Smooth.realDetectorWeight_nonneg
 #print axioms Legendre.Density.Detector.Smooth.sum_Ioc_divisible
-#print axioms Legendre.Density.Moment.huxleyShortCutoff._proof_1
 #print axioms Legendre.Density.Moment.huxley_general_short_power
 #print axioms Legendre.Density.Moment.huxley_general_window_bounds
 #print axioms Legendre.Density.Moment.huxley_short_cutoff_bounds
 #print axioms Legendre.Density.Moment.huxley_short_cutoff_eq
 #print axioms Legendre.Density.Moment.huxley_upper_exponent_margins
-#print axioms Legendre.Density.Oscillation.generalWeylCost._proof_1
-#print axioms Legendre.Density.Oscillation.generalWeylCost._proof_2
-#print axioms Legendre.Density.Oscillation.generalWeylCost._proof_3
 #print axioms Legendre.Density.Oscillation.generalWeylCost_mono
 #print axioms Legendre.Density.Oscillation.generalWeylCost_nonneg
 #print axioms Legendre.Density.Oscillation.logarithmic_block_general_weighted
@@ -5293,46 +3251,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Oscillation.secondDerivativeCost_mono
 #print axioms Legendre.Density.Oscillation.secondDerivativeCost_nonneg
 #print axioms Legendre.Literature.layer4_actual_mobius_pointwise_comparator
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.complex_prefix_extra_endpoint._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.complex_prefix_extra_endpoint._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.complex_prefix_extra_endpoint._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.complex_prefix_extra_endpoint._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.divided_block_endpoints._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.divided_real_part_weight._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.norm_dilated_smoothed_block._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.norm_dilated_smoothed_block._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.norm_dilated_smoothed_block._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.norm_dilated_smoothed_block._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.norm_dilated_smoothed_block._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.norm_dilated_smoothed_block._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDividedPrefixes.0.Legendre.Density.Detector.Smooth.norm_dilated_smoothed_block._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDivisorBlocks.0.Legendre.Density.Detector.Smooth.detectorCoefficient_divisibility_sum._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDivisorBlocks.0.Legendre.Density.Detector.Smooth.detectorCoefficient_divisibility_sum._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDivisorBlocks.0.Legendre.Density.Detector.Smooth.detectorCoefficient_divisibility_sum._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorMobiusPointwise.0.Legendre.Density.Detector.Smooth.polynomial_block_of_prefix_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorMobiusPointwise.0.Legendre.Density.Detector.Smooth.polynomial_block_of_prefix_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogBlocks.0.Legendre.Density.Oscillation.norm_complex_block_of_prefix._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogBlocks.0.Legendre.Density.Oscillation.norm_complex_block_of_prefix._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogBlocks.0.Legendre.Density.Oscillation.norm_sum_Ioc_smul_antitone._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogBlocks.0.Legendre.Density.Oscillation.norm_sum_Ioc_smul_antitone._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogBlocks.0.Legendre.Density.Oscillation.norm_sum_Ioc_smul_antitone._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogBlocks.0.Legendre.Density.Oscillation.norm_sum_Ioc_smul_antitone._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogBlocks.0.Legendre.Density.Oscillation.norm_sum_Ioc_smul_antitone._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_general_short_power._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_short_cutoff_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_short_cutoff_eq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_short_cutoff_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_short_cutoff_eq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_short_cutoff_eq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_short_cutoff_eq._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_short_cutoff_eq._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_upper_exponent_margins._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_upper_exponent_margins._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_upper_exponent_margins._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_upper_exponent_margins._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_upper_exponent_margins._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_upper_exponent_margins._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyParameters.0.Legendre.Density.Moment.huxley_upper_exponent_margins._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.huxleyShortCutoff.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_actual_mobius_second_negative_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_actual_mobius_weyl_consumer"
@@ -5359,18 +3277,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.shell_negative_power
 #print axioms Legendre.Density.Moment.shell_ratio_power
 #print axioms Legendre.Density.Moment.shell_reciprocal_power
-#print axioms Legendre.Literature.UpperHuxleyTypeIBenchmark._proof_1
-#print axioms Legendre.Literature.UpperHuxleyTypeIBenchmark._proof_2
 #print axioms Legendre.Literature.layer4_upper_typeI_comparator
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyShortBlocks.0.Legendre.Density.Moment.huxley_varying_cutoff_length_power._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyShortBlocks.0.Legendre.Density.Moment.huxley_varying_cutoff_length_power._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyShortBlocks.0.Legendre.Density.Moment.huxley_varying_cutoff_length_power._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyShortBlocks.0.Legendre.Density.Moment.huxley_varying_cutoff_length_power._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyShortBlocks.0.Legendre.Density.Moment.huxley_varying_cutoff_length_power._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyShortBlocks.0.Legendre.Density.Moment.huxley_varying_cutoff_length_power._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyShortBlocks.0.Legendre.Density.Moment.huxley_varying_cutoff_length_power._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyShortBlocks.0.Legendre.Density.Moment.huxley_varying_short_block_epsilon_count._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.UpperHuxleyTail.0.Legendre.Density.Moment.huxley_upper_actual_tail_epsilon_count._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_shell_reciprocal_endpoint_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_upper_negative_shell_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_upper_typeI_one_consumer"
@@ -5392,14 +3299,13 @@ elab "#audit_private_axioms " target:str : command => do
 -- Guth--Maynard outer ranges and the explicitly open central reduction.
 #print axioms Legendre.Density.Moment.huxley_le_guth_maynard_upper
 #print axioms Legendre.Density.Moment.ingham_le_guth_maynard_lower
-#print axioms Legendre.Literature.GuthMaynard2024OuterDensity._proof_1
 #print axioms Legendre.Literature.guthMaynard_density_iff_central
 #print axioms Legendre.Literature.layer4_guth_maynard_outer_comparator
 #print axioms Legendre.Zeta.guth_maynard_outer_density_epsilon
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_guth_middle_strict_gap_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_guth_outer_common_endpoints_consumer"
 
--- Finite Guth--Maynard sampling and trace dispersion, including all ported private/generated theorems.
+-- Finite Guth--Maynard sampling and trace dispersion, including all ported private theorems.
 #print axioms Legendre.Density.GuthMaynard.ApproxAddEnergy.eq_1
 #print axioms Legendre.Density.GuthMaynard.GMSmoothCutoff.bounded
 #print axioms Legendre.Density.GuthMaynard.GMSmoothCutoff.equals_one
@@ -5483,35 +3389,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.sixthRoot_dispersion_bound
 #print axioms Legendre.Density.GuthMaynard.sourceDirichletPoly.eq_1
 #print axioms Legendre.Literature.layer4_guth_sampling_trace_comparator
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Definitions.0.Legendre.Density.GuthMaynard.approximateAdditiveQuadruples_mono._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Definitions.0.Legendre.Density.GuthMaynard.approximateAdditiveQuadruples_mono._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Definitions.0.Legendre.Density.GuthMaynard.card_sq_le_approxAddEnergy._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Definitions.0.Legendre.Density.GuthMaynard.card_sq_le_approxAddEnergy._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Polynomial.0.Legendre.Density.GuthMaynard.dirichletPoly_translate._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Polynomial.0.Legendre.Density.GuthMaynard.norm_normalizedCoeffs_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Polynomial.0.Legendre.Density.GuthMaynard.norm_sourceDirichletPoly_conjugateCoeffs._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Polynomial.0.Legendre.Density.GuthMaynard.publishedSourceDirichletPoly_eq_left_add._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Polynomial.0.Legendre.Density.GuthMaynard.publishedSourceDirichletPoly_eq_left_add._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Polynomial.0.Legendre.Density.GuthMaynard.publishedSourceDirichletPoly_eq_left_add._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Polynomial.0.Legendre.Density.GuthMaynard.publishedSourceDirichletPoly_eq_left_add._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gmCubicSpectralDispersion_eq_trace._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gmDyadicInterval_card._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gm_largeValues_raw_dispersion._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gm_largeValues_raw_dispersion._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gm_largeValues_raw_dispersion._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gm_largeValues_raw_dispersion._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gm_largeValues_raw_dispersion._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gm_largeValues_raw_dispersion._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingDispersion.0.Legendre.Density.GuthMaynard.gm_largeValues_raw_dispersion._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMatrix.0.Legendre.Density.GuthMaynard.gmCoefficient_energy_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMatrix.0.Legendre.Density.GuthMaynard.gmMatrix_gram_apply_eq_phase_sum._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceDispersion.0.Legendre.Density.GuthMaynard.coordinate_sixth_le_trace_dispersion_max._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceDispersion.0.Legendre.Density.GuthMaynard.coordinate_sixth_le_trace_dispersion_max._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceDispersion.0.Legendre.Density.GuthMaynard.coordinate_sixth_le_trace_dispersion_max._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceDispersion.0.Legendre.Density.GuthMaynard.coordinate_sixth_le_trace_dispersion_max._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceDispersion.0.Legendre.Density.GuthMaynard.coordinate_sixth_le_trace_dispersion_max._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceDispersion.0.Legendre.Density.GuthMaynard.coordinate_sixth_le_trace_dispersion_max._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceDispersion.0.Legendre.Density.GuthMaynard.coordinate_sixth_le_trace_dispersion_max._simp_1_9"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.dyadicInterval.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.publishedDyadicInterval.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.publishedSourceDirichletPoly.eq_1"
@@ -5523,7 +3400,6 @@ elab "#audit_private_axioms " target:str : command => do
 
 -- Poisson, complete reflection and cubic tail reductions: every new declaration.
 #print axioms Complex.VerticalIntegrable.eq_1
-#print axioms Legendre.Density.GuthMaynard.GMQuantitativeSmoothReflection._proof_1
 #print axioms Legendre.Density.GuthMaynard.abs_sub_le_height_of_mem_baseInterval
 #print axioms Legendre.Density.GuthMaynard.contDiff_gmMellinKernel
 #print axioms Legendre.Density.GuthMaynard.contDiff_gmScaledTraceKernel
@@ -5578,18 +3454,15 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmPositiveMellinTail_bound_order
 #print axioms Legendre.Density.GuthMaynard.gmQuantitativeSmoothReflection_hundred
 #print axioms Legendre.Density.GuthMaynard.gmQuantitativeSmoothReflection_native
-#print axioms Legendre.Density.GuthMaynard.gmReflectionDecayOrder._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmReflectionDecayOrder_budget
 #print axioms Legendre.Density.GuthMaynard.gmReflectionDecayOrder_two_le
 #print axioms Legendre.Density.GuthMaynard.gmReflectionDirichletPoly.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmReflectionEta._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmReflectionEta.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmReflectionEta_le_one
 #print axioms Legendre.Density.GuthMaynard.gmReflectionEta_lt_eps
 #print axioms Legendre.Density.GuthMaynard.gmReflectionEta_pos
 #print axioms Legendre.Density.GuthMaynard.gmReflectionFrequencyError_le
 #print axioms Legendre.Density.GuthMaynard.gmReflectionHeight.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmReflectionIntegral._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmReflectionIntegral.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmReflectionIntegral_eq_parts
 #print axioms Legendre.Density.GuthMaynard.gmReflectionLength.eq_1
@@ -5719,182 +3592,21 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.layer4_guth_first_trace_comparator
 #print axioms Legendre.Literature.layer4_guth_uniform_fourier_comparator
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmCubicPhase_cancel"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmCubicZeroRemainder_quantitative._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmCubicZeroRemainder_quantitative._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmCubicZeroRemainder_quantitative._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmCubicZeroRemainder_quantitative._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmCubicZeroRemainder_quantitative._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmCubicZeroRemainder_quantitative._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmCubicZeroRemainder_quantitative._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmMatrix_cubic_trace_split._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmMatrix_gram_apply_eq_phase_mul_fourier_tsum._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmRow_difference_abs_le"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmRow_difference_separated"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmSeparated_card_le_two_height._proof_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceKernel_eq_scaled_phase"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceKernel_tsum_eq_column_sum._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceKernel_tsum_eq_column_sum._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceKernel_tsum_eq_column_sum._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceKernel_tsum_eq_column_sum._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceKernel_tsum_eq_column_sum._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._simp_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTrace.0.Legendre.Density.GuthMaynard.gmTraceNonzeroTailAt_bound._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integrableOn_abs_rpow_compl_Icc._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integrableOn_abs_rpow_compl_Icc._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integrableOn_abs_rpow_compl_Icc._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integrableOn_abs_rpow_compl_Icc._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integrableOn_abs_rpow_compl_Icc._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integral_abs_rpow_compl_Icc._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integral_abs_rpow_compl_Icc._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integral_abs_rpow_compl_Icc._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integral_abs_rpow_compl_Icc._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PowerTail.0.Legendre.Density.GuthMaynard.integral_abs_rpow_compl_Icc._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmPositiveMellinTail_bound_order._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmPositiveMellinTail_bound_order._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmPositiveMellinTail_bound_order._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmPositiveMellinTail_bound_order._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmPositiveMellinTail_bound_order._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmPositiveMellinTail_bound_order._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmPositiveMellinTail_bound_order._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmReflectionDecayOrder_two_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmReflectionFrequencyError_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmReflectionFrequencyError_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmReflectionFrequencyError_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmReflectionFrequencyError_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmReflectionFrequencyError_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmReflectionFrequencyError_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmReflectionFrequencyError_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._proof_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceFourierCentral_eq_signed._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceNonzeroFourierSum_eq_signed_add_far._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceNonzeroFourierSum_eq_signed_add_far._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceNonzeroFourierSum_eq_signed_add_far._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceNonzeroFourierSum_eq_signed_add_far._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.QuantitativeReflection.0.Legendre.Density.GuthMaynard.gmTraceNonzeroFourierSum_eq_signed_add_far._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmMatrix_hilbertSchmidt_trace_estimate._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmMatrix_hilbertSchmidt_trace_estimate._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmScaledTraceKernel_fourier._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmScaledTraceKernel_fourier._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmScaledTraceKernel_fourier._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmScaledTraceKernel_fourier._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmScaledTraceKernel_fourier._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmScaledTraceKernel_fourier._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmScaledTraceKernel_fourier._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_nonzero_pointwise_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_nonzero_tail_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_nonzero_tail_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_uniform_decay_source._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_uniform_decay_source._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_uniform_decay_source._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_uniform_decay_source._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_uniform_decay_source._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_uniform_decay_source._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceFourier_zero_uniform_decay_source._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceKernel_zero_tsum_eq_column_sum._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceKernel_zero_tsum_eq_column_sum._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceKernel_zero_tsum_eq_column_sum._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceKernel_zero_tsum_eq_column_sum._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TracePoisson.0.Legendre.Density.GuthMaynard.gmTraceKernel_zero_tsum_eq_column_sum._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.contDiffAt_ofReal_cpow_mul_I"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.contDiff_gmCutoffSqComplex"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffMellin_polynomial_decay._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffMellin_polynomial_decay._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffMellin_polynomial_decay._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffMellin_polynomial_decay._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffMellin_polynomial_decay._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffMellin_polynomial_decay._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffMellin_polynomial_decay._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffPhase_eq_mellinIntegral"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffPhase_eq_mellinIntegral._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffPhase_eq_mellinIntegral._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffPhase_eq_mellinIntegral._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffPhase_eq_mellinIntegral._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffPhase_eq_mellinIntegral._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffPhase_eq_mellinIntegral._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffPhase_eq_mellinIntegral._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffSqComplex.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmCutoffSqSchwartz_apply"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmMellinReflectionIntegrand._proof_1"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmMellinReflectionIntegrand.eq_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmReflectionRatio_mul_primitiveDeriv._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmReflectionRatio_mul_primitiveDeriv._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmReflectionRatio_mul_primitiveDeriv._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmReflectionRatio_mul_primitiveDeriv._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmReflectionRatio_mul_primitiveDeriv._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmReflectionRatio_mul_primitiveDeriv._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmReflectionRatio_mul_primitiveDeriv._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmRescaledCutoffIntegral_eq_mellinReflection._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmRescaledCutoffIntegral_eq_mellinReflection._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmRescaledCutoffIntegral_eq_mellinReflection._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmRescaledCutoffIntegral_eq_mellinReflection._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmRescaledCutoffIntegral_eq_mellinReflection._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmRescaledCutoffIntegral_eq_mellinReflection._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmRescaledCutoffIntegral_eq_mellinReflection._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_far_frequency_decay._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_far_frequency_decay._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_far_frequency_decay._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_far_frequency_decay._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_far_frequency_decay._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_far_frequency_decay._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_far_frequency_decay._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_pos_rescale._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_pos_rescale._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_pos_rescale._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_pos_rescale._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_pos_rescale._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_pos_rescale._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceFourier_pos_rescale._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.gmTraceKernel_eq_cutoffSq_mul_cpow"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmCutoffSqComplex"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionPrimitive._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionPrimitive._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionPrimitive._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionPrimitive._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionPrimitive._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionPrimitive._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionPrimitive._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionPrimitive._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionRatio._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionRatio._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionRatio._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionRatio._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionRatio._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionRatio._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.hasDerivAt_gmReflectionRatio._simp_1_8"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.integrable_gmMellinReflectionIntegrand"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.integral_norm_iteratedFDeriv_gmTraceKernel_le"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.intervalIntegral_gmMellinReflectionIntegrand_eq"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.intervalIntegral_gmMellinReflectionIntegrand_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.intervalIntegral_gmMellinReflectionIntegrand_eq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.intervalIntegral_gmMellinReflectionIntegrand_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.intervalIntegral_gmMellinReflectionIntegrand_eq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.intervalIntegral_gmMellinReflectionIntegrand_eq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.intervalIntegral_gmMellinReflectionIntegrand_eq._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.intervalIntegral_gmMellinReflectionIntegrand_eq._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.mellinDerivativePower_le"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.norm_gmReflectionIntegral_le_ten_div_sqrt._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.norm_gmTraceFourier_pos_le_mellinReflection._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.norm_gmTraceFourier_pos_le_mellinReflection._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.norm_gmTraceFourier_pos_le_mellinReflection._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.norm_gmTraceFourier_pos_le_mellinReflection._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.norm_gmTraceFourier_pos_le_mellinReflection._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.norm_gmTraceFourier_pos_le_mellinReflection._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.TraceReflection.0.Legendre.Density.GuthMaynard.norm_gmTraceFourier_pos_le_mellinReflection._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.gmCutoffL2Sq.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.gmReflectionEta.eq_1"
@@ -5906,8 +3618,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_full_tail_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_one_tail_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_packing_endpoints_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_packing_endpoints_consumer._simp_1_1"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_packing_endpoints_consumer._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_poisson_first_trace_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_reflection_ceil_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_reflection_reserve_consumer"
@@ -5916,12 +3626,9 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_zero_main_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_zero_mode_decay_consumer"
 
--- Heath--Brown actual difference-set mean square: all private/generated declarations.
+-- Heath--Brown actual difference-set mean square: all private declarations.
 #print axioms Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_lipschitzWith
 #print axioms Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound
-#print axioms Legendre.Density.GuthMaynard.HeathBrownDifferenceSetMeanSquare._proof_1
-#print axioms Legendre.Density.GuthMaynard.HeathBrownDifferenceSetMeanSquare._proof_2
-#print axioms Legendre.Density.GuthMaynard.HeathBrownDifferenceSetMeanSquare._proof_3
 #print axioms Legendre.Density.GuthMaynard.abs_cot_half_le_norm_phaseResolvent
 #print axioms Legendre.Density.GuthMaynard.abs_inv_log_sub_sub_div_le_one
 #print axioms Legendre.Density.GuthMaynard.abs_log_ratio_le_one
@@ -6057,11 +3764,9 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.heathBrownCommonReflectionLength_le_target
 #print axioms Legendre.Density.GuthMaynard.heathBrownCommonReflectionLength_lower
 #print axioms Legendre.Density.GuthMaynard.heathBrownCommonReflectionLength_upper
-#print axioms Legendre.Density.GuthMaynard.heathBrownCommonReflectionMomentBound._proof_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownCorrectedCommonScale_eq_two_mul_target
 #print axioms Legendre.Density.GuthMaynard.heathBrownCorrectedCommonScale_le_physical
 #print axioms Legendre.Density.GuthMaynard.heathBrownCorrectedCommonScale_le_twelve_mul_sq
-#print axioms Legendre.Density.GuthMaynard.heathBrownCorrectedTraceRecurrenceBound._proof_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownDifferenceBin.eq_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownDifferenceBin_bounds
 #print axioms Legendre.Density.GuthMaynard.heathBrownDifferenceBin_card_le
@@ -6115,7 +3820,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_uniform
 #print axioms Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget
 #print axioms Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_two_le
-#print axioms Legendre.Density.GuthMaynard.heathBrownReflectionDyadicMoment._proof_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownReflectionDyadicMoment.eq_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownReflectionDyadicMoment_eq
 #print axioms Legendre.Density.GuthMaynard.heathBrownReflectionDyadicMoment_le_terminal_weighted
@@ -6123,7 +3827,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.heathBrownReflectionTargetScale_le_two_mul_common
 #print axioms Legendre.Density.GuthMaynard.heathBrownScaledInterval.eq_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownScaledInterval_subset_dyadic
-#print axioms Legendre.Density.GuthMaynard.heathBrownSharpUniformReflectionError._proof_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownSharpUniformReflectionError_smoothing_le
 #print axioms Legendre.Density.GuthMaynard.heathBrownSmoothingHeight_le_two_rpow
 #print axioms Legendre.Density.GuthMaynard.heathBrownSmoothingHeight_pos
@@ -6132,7 +3835,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceReflectedErrorSum_le_hybridErrorSum
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceReflectedErrorSum_le_sharp_uniform
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceReflectedErrorSum_le_uniform
-#print axioms Legendre.Density.GuthMaynard.heathBrownSourceSharpTraceRecurrenceBound._proof_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceSharpTraceRecurrenceBound.eq_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceSharpTraceRecurrenceBound_le_profile
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceTerminalScale.eq_1
@@ -6140,8 +3842,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceTerminalScale_le_twenty_four_mul_sq
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceTerminal_sixteen_sq_le_of_physical
 #print axioms Legendre.Density.GuthMaynard.heathBrownSourceTransitionSum_le
-#print axioms Legendre.Density.GuthMaynard.heathBrownTerminalRecurrenceLoss._proof_1
-#print axioms Legendre.Density.GuthMaynard.heathBrownTerminalRecurrenceLoss._proof_2
 #print axioms Legendre.Density.GuthMaynard.heathBrownTerminalRecurrenceLoss_le_rpow
 #print axioms Legendre.Density.GuthMaynard.heathBrownTraceBinMoment_le_card_mul
 #print axioms Legendre.Density.GuthMaynard.heathBrownTraceBinMoment_le_reflection
@@ -6157,7 +3857,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.heathBrownTracePolynomial_eq_weighted_range
 #print axioms Legendre.Density.GuthMaynard.heathBrownTracePolynomial_quantitative_reflection
 #print axioms Legendre.Density.GuthMaynard.heathBrownTracePolynomial_reflection_with_length
-#print axioms Legendre.Density.GuthMaynard.heathBrownTraceSourceBound._proof_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownTraceSourceBound_eq_components
 #print axioms Legendre.Density.GuthMaynard.heathBrownTransferAuxiliary.eq_1
 #print axioms Legendre.Density.GuthMaynard.heathBrownTransferAuxiliary_pos
@@ -6340,392 +4039,16 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.wideDirichletPoly_eq_sum_blocks
 #print axioms Legendre.Density.GuthMaynard.wideDirichletPoly_finitePoweredLineCoeffs
 #print axioms Legendre.Literature.layer4_heath_brown_difference_comparator
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.factorizationCountBound_native._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.factorizationCountBound_native._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.factorizationCountBound_native._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.factorizationCountBound_native._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.factorizationCountBound_native._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.factorizationCountBound_native._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.factorizationCountBound_native._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.finitePowCoeff_lower_endpoint_eq_zero._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.finitePowCoeff_lower_endpoint_eq_zero._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.finite_polynomial_power_identity_Ioc._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.wideDirichletPoly_eq_sum_blocks._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.FinitePowers.0.Legendre.Density.GuthMaynard.wideDirichletPoly_eq_sum_blocks._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.dyadicInterval_disjoint_double._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.exists_heathBrownPoweredCoeffs_l2_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.exists_heathBrownTransferredDifferenceMoment_two_dyadic_bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_pow_terminal_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.exists_norm_heathBrownPoweredCoeffs_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownDifferencePolynomial_dyadic_eq_dirichletPoly._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownPoweredBlock_le_target._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferAuxiliary_pos._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferCoeff_two_dyadic_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferCoeff_two_dyadic_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferCoeff_two_dyadic_bound._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownTransferredKernel_diagonal_eq._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownWeightedMoment_eq_scaledKernel._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrownWeightedMoment_eq_scaledKernel._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrown_poweredBlock_subset._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrown_poweredBlock_subset._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.heathBrown_poweredBlock_subset._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.norm_heathBrownPoweredWide_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.ofReal_heathBrownDifferenceMoment_eq_kernel_sum._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.one_half_le_heathBrownTransferAuxiliary_harmonic._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.sourceCoefficientOne_differenceMoment_eq_gmR_ratioMoment._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_halfWeight_eq_finitePowPoly._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.sum_heathBrownHalfWeight_sq_le_one._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.sum_heathBrownHalfWeight_sq_le_one._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.sum_heathBrown_powered_scales_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrown.0.Legendre.Density.GuthMaynard.sum_norm_heathBrownPoweredWide_sq_le_meanValue._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.GMSmoothCutoff.exists_traceWeight_variation_bound._simp_1_8"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.add_four_le_add_four"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.cast_four_mul_sq_pow_three"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.dyadicInterval_eq_Ico_succ._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.dyadicInterval_eq_Ico_succ._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.dyadicInterval_eq_Ico_succ._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownCoefficientOneMoment_dyadic_le_target_transfer._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownCoefficientOneMoment_dyadic_le_target_transfer._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownCoefficientOneMoment_dyadic_le_terminal_transfer._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownCoefficientOneMoment_dyadic_le_terminal_transfer._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicChildPackage_medium_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicChildPackage_medium_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicChildPackage_medium_bound._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicChildPackage_medium_bound._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicChildPackage_medium_bound._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicChildPackage_medium_bound._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_all_scales_bound._proof_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_all_scales_bound._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_all_scales_bound._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_all_scales_bound._proof_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_high_bound_cube_total._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_high_bound_physical._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_high_bound_physical._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_high_bound_physical._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_large_scale_bound._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_large_scale_bound._simp_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_large_scale_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_large_scale_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_large_scale_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_large_scale_bound._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_large_scale_bound._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_large_scale_bound_total._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_medium_bound._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_nonmedium_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_nonmedium_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_recurrence._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_self_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_self_recurrence._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_self_recurrence._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_self_recurrence._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_small_scale_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownDyadicPairMoment_small_scale_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownReflectionDyadicMoment_le_common_preserving_length._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownReflectionDyadicMoment_le_common_preserving_length._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_common_preserving_length._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._proof_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownStationaryBinMain_le_source_sharp._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceBinMoment_near_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceBinMoment_near_card_bound._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceBinMoment_near_card_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceBinMoment_near_card_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceBinMoment_near_card_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceBinMoment_near_card_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceBinMoment_near_card_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceBinMoment_near_card_bound._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceHybridBound_le_common._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceHybridBound_le_common._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceHybridBound_le_common._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceHybridBound_le_common._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceSourceBound_le_corrected_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownTraceSourceBound_le_source_sharp_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_le_corrected_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_le_corrected_recurrence._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_le_corrected_recurrence._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_le_source_sharp_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_le_source_sharp_recurrence._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_le_source_sharp_recurrence._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_medium_child_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_medium_child_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_medium_child_bound._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_pair_le_common_target._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_pair_le_common_target._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_source_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_source_recurrence._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_dyadic_parent_uniform._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_dyadic_parent_uniform._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_dyadic_parent_uniform._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_dyadic_parent_uniform._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_dyadic_parent_uniform._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_four_mul_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_four_mul_sq._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_four_mul_sq_sharp._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_four_mul_sq_sharp._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_four_mul_sq_sharp_uniform._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_sq_le_four_mul_sq_sharp_uniform._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_heathBrownWeightedMoment_terminal_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_norm_heathBrownTracePolynomial_le_div._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.exists_norm_heathBrownTracePolynomial_le_div._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.gmReflectionDirichletPoly_eq_one_add_wide._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.gmReflectionDirichletPoly_eq_one_add_wide._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.gmReflectionDirichletPoly_eq_one_add_wide._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.gmReflectionDirichletPoly_eq_one_add_wide._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.gmReflectionDirichletPoly_eq_one_add_wide._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.gmReflectionDirichletPoly_eq_one_add_wide._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.gmReflectionDirichletPoly_eq_one_add_wide._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.gmSmoothRestrictedOne_differenceMoment_le_trace._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_dyadic_le_terminal_weighted._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_hybrid._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_hybrid._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_hybrid._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_reflection_schedule._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_reflection_schedule._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_reflection_schedule._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_source_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_source_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCoefficientOneMoment_le_source_bound._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCommonReflectionLength_le_target._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownCommonReflectionLength_upper._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDifferenceBin_card_le_transition._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDifferenceBin_card_le_transition._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDifferenceBin_card_le_transition._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDifferenceBin_card_le_transition._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDifferenceScale_mem_range._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicReflectionHeight_bounds._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicReflectionHeight_bounds._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicReflectionHeight_bounds._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicReflectionLength_pos._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicReflectionLength_upper._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownDyadicTerminals_enter_medium_window._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_cast_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_cast_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_cast_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_cast_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_cast_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_cast_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_cast_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_pos._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownFixedReflectionLength_upper._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownLocalRecurrenceProfile_le_explicit._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownLocalRecurrenceProfile_le_explicit._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_sharp_uniform._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_uniform._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_uniform._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_uniform._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_uniform._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionBinError_fixed_le_uniform._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionDerivativeOrder_budget._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownReflectionTargetScale_le_two_mul_common._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSmoothingHeight_pos._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSmoothingHeight_rpow_one_sub_order_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceSharpTraceRecurrenceBound_le_profile._proof_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceSharpTraceRecurrenceBound_le_profile._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceSharpTraceRecurrenceBound_le_profile._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceSharpTraceRecurrenceBound_le_profile._proof_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceTerminalScale_le_physical._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceTerminalScale_le_physical._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceTerminalScale_le_physical._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceTerminalScale_le_twenty_four_mul_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceTerminalScale_le_twenty_four_mul_sq._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownSourceTerminalScale_le_twenty_four_mul_sq._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownTraceBinMoment_le_reflection._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownTracePolynomial_eq_phase_mul_zero_add_tail._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownTracePolynomial_eq_weighted_range._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownTracePolynomial_eq_weighted_range._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownWeightedMeanSquare_of_cutoff._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownWeightedMoment_le_card_sq_mul_length._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownWeightedMoment_le_card_sq_mul_length._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownWeightedMoment_le_two_adjacent_of_comparable._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownWeightedMoment_le_two_adjacent_of_comparable._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownWeightedMoment_le_two_adjacent_of_comparable._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrownWeightedSetMoment_union_le_two._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_corrected_common_exponent_le_log._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_corrected_common_exponent_le_log._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_corrected_common_exponent_le_log._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_corrected_common_exponent_le_log._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_large_scale_target_package._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_large_scale_target_package._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_large_scale_target_package._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_natCast_clog_two_le_one_add_log._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_natCast_clog_two_le_one_add_log._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_norm_weighted_range_le_of_partial_sum._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_norm_weighted_range_le_of_partial_sum._proof_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reciprocal_absorption"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_mul_terminalScale_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_mul_terminalScale_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_mul_terminalScale_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_mul_terminalScale_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_mul_terminalScale_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_mul_terminalScale_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_mul_terminalScale_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_reflection_main_coefficient_mul_terminalScale_le._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_source_exponent_succ_le_terminal._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_source_scales_comparable._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_source_scales_comparable._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.heathBrown_source_scales_comparable._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.natCast_log_two_le_log._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.natCast_log_two_le_log._proof_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.nonneg_le_add_one_sq"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.norm_heathBrownTracePolynomial_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.norm_heathBrownTracePolynomial_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.pow_clog_two_le_two_mul._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.pow_clog_two_le_two_mul._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.pow_clog_two_le_two_mul._proof_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.pow_two_succ_eq_two_mul"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.pow_two_succ_eq_two_mul._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.rpow_five_four_mul_rpow_one_four"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.rpow_half_mul_rpow_half"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.rpow_one_mul_rpow_one_four"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.sqrt_mul_heathBrownHalfWeight_le_one._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.sum_norm_heathBrownRawPoweredWide_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_mul_add_four_le_of_sixteen_mul_sq_le_pow._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_mul_add_four_le_of_sixteen_mul_sq_le_pow._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_mul_add_four_le_of_sixteen_mul_sq_le_pow._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_mul_floor_mul_height_div_le_heathBrownSourceTerminalScale._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_mul_floor_mul_height_div_le_heathBrownSourceTerminalScale._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_mul_floor_mul_height_div_le_heathBrownSourceTerminalScale._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_pow_le_floor_of_mem_difference_range._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_pow_le_floor_of_mem_difference_range._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.two_pow_le_floor_of_mem_difference_range._proof_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.HeathBrownReflection.0.Legendre.Density.GuthMaynard.zero_le_sixty_four"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceLeftPiece_mem_core._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceLeftPiece_mem_core._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceLeftPiece_mem_core._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceLeftPiece_mem_core._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceLeftPiece_mem_core._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceLeftPiece_mem_dyadic._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceLeftPiece_mem_dyadic._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceLeftPiece_mem_dyadic._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceMiddlePiece_mem_core._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceMiddlePiece_mem_core._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourcePieces_partition._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceRightPiece_mem_core._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceRightPiece_mem_core._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceRightPiece_mem_core._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceRightPiece_mem_core._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceRightPiece_mem_core._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceRightPiece_mem_dyadic._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceRightPiece_mem_dyadic._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.gmSourceRightPiece_mem_dyadic._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.source_large_values_localize_to_matrix._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Localization.0.Legendre.Density.GuthMaynard.source_large_values_localize_to_matrix._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.kusminLandau_interval._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.kusminLandau_one_period._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.norm_logarithmicPhase_prefix_le_div._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.norm_logarithmicPhase_prefix_le_div._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.norm_logarithmicPhase_prefix_le_div._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.norm_logarithmicPhase_prefix_le_div._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.norm_sum_le_resolvent_variation._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.norm_sum_le_resolvent_variation._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.norm_sum_le_resolvent_variation._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.phaseResolvent_variation._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.phaseResolvent_variation._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.separated_annulus_card_le_two._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.separated_subset_card_le_one_of_diameter"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.unitaryPhase_resolvent_step._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.unitaryPhase_resolvent_step._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.unitaryPhase_resolvent_step._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.unitaryPhase_resolvent_step._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.unitaryPhase_resolvent_step._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.unitaryPhase_resolvent_step._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LogarithmicPrefix.0.Legendre.Density.GuthMaynard.unitaryPhase_resolvent_step._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_conj_dirichlet_term_mul_dirichlet_term._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_conj_dirichlet_term_mul_dirichlet_term._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_conj_dirichlet_term_mul_dirichlet_term._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_conj_dirichlet_term_mul_dirichlet_term._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_conj_dirichlet_term_mul_dirichlet_term._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_conj_dirichlet_term_mul_dirichlet_term._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_conj_dirichlet_term_mul_dirichlet_term._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_conj_dirichlet_term_mul_dirichlet_term._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_sawtooth_cexp._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_sawtooth_cexp._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_sawtooth_cexp._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_sawtooth_cexp._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_sawtooth_cexp._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_sawtooth_cexp._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_sawtooth_cexp._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.integral_sawtooth_cexp_all._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.logHilbertQuad_eq_main_add_error._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.logKernelErrorQuad_norm_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.logKernelErrorQuad_norm_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.natMainQuad_eq_scaled_hilbert._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.natMainQuad_eq_scaled_hilbert._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.natMainQuad_eq_scaled_hilbert._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.natMainQuad_eq_scaled_hilbert._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.natMainQuad_eq_scaled_hilbert._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.natMainQuad_eq_scaled_hilbert._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SamplingMeanSquare.0.Legendre.Density.GuthMaynard.natMainQuad_eq_scaled_hilbert._simp_1_9"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.finitePowCoeff.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.gmSourceLeftScale.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.gmSourceRightScale.eq_1"
@@ -6733,8 +4056,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_hb_localization_rounding_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_hb_sampling_single_column_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_hb_two_point_moment_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_hb_two_point_moment_consumer._simp_1_1"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_hb_two_point_moment_consumer._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_hb_zeroth_power_consumer"
 
 -- Complete S2, S3 energy input and strict-tolerance bridge: every new declaration.
@@ -6767,9 +4088,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.continuous_gmRPhase
 #print axioms Legendre.Density.GuthMaynard.continuous_gmTraceOscillation
 #print axioms Legendre.Density.GuthMaynard.continuous_norm_gmRPhase_pow
-#print axioms Legendre.Density.GuthMaynard.dfiUnitRedundantBump._proof_1
-#print axioms Legendre.Density.GuthMaynard.dfiUnitRedundantBump._proof_2
-#print axioms Legendre.Density.GuthMaynard.dfiUnitRedundantBump._proof_3
 #print axioms Legendre.Density.GuthMaynard.exists_dominant_gmCubicDyadicFrequencyBlock
 #print axioms Legendre.Density.GuthMaynard.exists_gmCubicDyadicFrequencyBlock
 #print axioms Legendre.Density.GuthMaynard.exists_gmCubicOrderedDyadicFrequencyBlock
@@ -6782,7 +4100,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.exists_norm_gmTraceNonzeroTailAt_le_div
 #print axioms Legendre.Density.GuthMaynard.exists_norm_gmTraceNonzeroTailAt_le_sqrt_near
 #print axioms Legendre.Density.GuthMaynard.exists_ordered_gmCubicS3Mode
-#print axioms Legendre.Density.GuthMaynard.gmCubicBalancedOrderedFrequencyBox._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicBalancedOrderedFrequencyBox.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicBaseWeightSchwartz_apply
 #print axioms Legendre.Density.GuthMaynard.gmCubicCancellationMass.eq_1
@@ -6811,8 +4128,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicDyadicLogFactor_sq_le_realLog_sq
 #print axioms Legendre.Density.GuthMaynard.gmCubicFourierIntegrand.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicFourierIntegrand_eq_zero_of_not_mem_ratioSquare
-#print axioms Legendre.Density.GuthMaynard.gmCubicFourthConstant._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicFourthConstant._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmCubicFourthConstant.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicFourthConstant_pos
 #print axioms Legendre.Density.GuthMaynard.gmCubicFrequencyBox.eq_1
@@ -6820,7 +4135,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicFrequencyOscillation_ratioMap
 #print axioms Legendre.Density.GuthMaynard.gmCubicFrequencyRadius_cast_lt_rpow_add_one
 #print axioms Legendre.Density.GuthMaynard.gmCubicL2Constant_pos
-#print axioms Legendre.Density.GuthMaynard.gmCubicLocalBump._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicLocalBump_eq_zero_of_two_le_abs
 #print axioms Legendre.Density.GuthMaynard.gmCubicLocalBump_le_one
 #print axioms Legendre.Density.GuthMaynard.gmCubicLocalBump_nonneg
@@ -6832,11 +4146,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicRAmplitude.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicRAmplitude_le_card_cubed
 #print axioms Legendre.Density.GuthMaynard.gmCubicRAmplitude_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmCubicRatioBump._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicRatioBump._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmCubicRatioBump._proof_3
-#print axioms Legendre.Density.GuthMaynard.gmCubicRatioBump._proof_4
-#print axioms Legendre.Density.GuthMaynard.gmCubicRatioBump._proof_5
 #print axioms Legendre.Density.GuthMaynard.gmCubicRatioBump_eq_zero_of_not_mem_Icc
 #print axioms Legendre.Density.GuthMaynard.gmCubicRatioBump_le_one
 #print axioms Legendre.Density.GuthMaynard.gmCubicRatioBump_nonneg
@@ -6900,10 +4209,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicSmoothedRSq_sq_le_localFourth
 #print axioms Legendre.Density.GuthMaynard.gmCubicSmoothedR_sq
 #print axioms Legendre.Density.GuthMaynard.gmCubicSmoothingIncidence.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicSmoothingNeighborhood._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicSmoothingNeighborhood_integral_le_smoothedRSq
 #print axioms Legendre.Density.GuthMaynard.gmCubicSmoothingScale_pos
-#print axioms Legendre.Density.GuthMaynard.gmCubicSmoothingSupport._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicSmoothingSupport.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicSourceCube.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicTail_scale_identity
@@ -6911,7 +4218,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicTraceKernelSum_eq
 #print axioms Legendre.Density.GuthMaynard.gmCubicUnbalancedOrderedFrequencyBox.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicUnbalanced_card_error_absorbed
-#print axioms Legendre.Density.GuthMaynard.gmCubicZDerivativeBound._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicZDerivativeBound.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicZDerivativeBound_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmCubicZFourier.eq_1
@@ -6953,7 +4259,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmPairSumFloorDefectCount_le_energy
 #print axioms Legendre.Density.GuthMaynard.gmPairSumFloorDefectSupport_subset_Icc
 #print axioms Legendre.Density.GuthMaynard.gmPairSumFloor_mem_Icc_of_inBaseInterval
-#print axioms Legendre.Density.GuthMaynard.gmPhaseFloorDefectWeight._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmPhaseFloorDefectWeight.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmPhaseFloorDefectWeight_natCast_of_two_le
 #print axioms Legendre.Density.GuthMaynard.gmPhaseFloorDefectWeight_natCast_one
@@ -6963,9 +4268,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmPhaseIntervalKernel.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmPhaseIntervalKernel_eq
 #print axioms Legendre.Density.GuthMaynard.gmPhaseIntervalKernel_zero
-#print axioms Legendre.Density.GuthMaynard.gmPoweredDifferenceSourceBound._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmPoweredDifferenceSourceBound._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmPoweredDifferenceSourceBound._proof_3
 #print axioms Legendre.Density.GuthMaynard.gmPoweredDifferenceSourceBound_eq_physical
 #print axioms Legendre.Density.GuthMaynard.gmPoweredDifferenceSourceBound_mono_scale
 #print axioms Legendre.Density.GuthMaynard.gmPoweredDifferenceSourceBound_nonneg
@@ -6982,8 +4284,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmS2PaperShape_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmS2PhysicalBinBound_eq_main_add_error
 #print axioms Legendre.Density.GuthMaynard.gmS2PhysicalBinMain_le_paperShape
-#print axioms Legendre.Density.GuthMaynard.gmS2PhysicalBinSourceBound._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmS2PhysicalBinSourceBound._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmS2PhysicalBinSourceBound_le_paperShape
 #print axioms Legendre.Density.GuthMaynard.gmS2PoweredBinBound.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmS2PoweredBinBound_le_physical
@@ -7096,19 +4396,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.measurable_gmR
 #print axioms Legendre.Density.GuthMaynard.measureReal_gmCubicSmoothingSupport_le
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicBalancedOrderedFrequencyBox
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicBalancedOrderedFrequencyBox._simp_1
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicDyadicFrequencyBlock
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicDyadicFrequencyBlock._simp_1
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicDyadicIndexPairs
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicDyadicIndexPairs._simp_1
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicFrequencyBox
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicFrequencyBox._simp_1
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicNonzeroFrequencyBox
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicNonzeroFrequencyBox._simp_1
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicOrderedFrequencyBox
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicOrderedFrequencyBox._simp_1
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicUnbalancedOrderedFrequencyBox
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicUnbalancedOrderedFrequencyBox._simp_1
 #print axioms Legendre.Density.GuthMaynard.natAbs_frequencies_le_of_mem_gmCubicFrequencyBox
 #print axioms Legendre.Density.GuthMaynard.natCast_sq_mul_twoPow_second_dyadicIndex_sq_le
 #print axioms Legendre.Density.GuthMaynard.norm_gmCubicFourierIntegrand_eq
@@ -7198,225 +4491,16 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.layer4_guth_s2_comparator
 #print axioms Legendre.Literature.layer4_guth_s3_energy_comparator
 #print axioms Legendre.Literature.layer4_guth_s3_strict_energy_comparator
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.card_gmCubicDyadicFrequencyBlock_le_scales._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.card_gmCubicDyadicFrequencyBlock_le_scales._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.card_gmCubicDyadicFrequencyBlock_le_scales._proof_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.continuous_fintype_sum"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.cubic_mode_far_error_le"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.cubic_mode_far_error_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.cubic_mode_far_error_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.cubic_mode_far_error_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.cubic_mode_far_error_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.cubic_mode_far_error_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.cubic_mode_far_error_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.cubic_mode_far_error_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmCubicDyadicFrequencyBlock._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmCubicOrderedDyadicFrequencyBlock._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmCubicOrderedDyadicFrequencyBlock._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmCubicOrderedDyadicFrequencyBlock._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmNonzeroScaledTraceMode_decay._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmNonzeroScaledTraceMode_decay._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmNonzeroScaledTraceMode_decay._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmNonzeroScaledTraceMode_decay._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmNonzeroScaledTraceMode_decay._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmNonzeroScaledTraceMode_decay._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmNonzeroScaledTraceMode_decay._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_gmNonzeroScaledTraceMode_decay._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_norm_gmCubicS3FrequencyTail_le_mixed._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_norm_gmCubicS3FrequencyTail_le_mixed._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_norm_gmCubicS3FrequencyTail_le_mixed._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_norm_gmCubicS3FrequencyTail_le_mixed._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_norm_gmCubicS3Mode_le_decay._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_norm_gmCubicS3Mode_le_decay._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_ordered_gmCubicS3Mode._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_ordered_gmCubicS3Mode._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_ordered_gmCubicS3Mode._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_ordered_gmCubicS3Mode._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.exists_ordered_gmCubicS3Mode._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicCancellationSlab_eq_empty_of_unbalanced._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicCancellationSlab_ordered_comparable._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicCancellationSlab_ordered_comparable._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicDyadicFrequencyBlock_subset_boundingBox._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicDyadicLogFactor_sq_le_realLog_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicRatioRawIntegrand_eq_zero_of_not_mem_box._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicRatioRawIntegrand_eq_zero_of_not_mem_box._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicRatioRawIntegrand_eq_zero_of_not_mem_box._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3ModeSummedIntegrand_eq_zero_of_not_mem_sourceCube._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3ModeSummedIntegrand_eq_zero_of_not_mem_sourceCube._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3ModeSummedIntegrand_eq_zero_of_not_mem_sourceCube._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3Mode_prop7_2._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3Truncated_eq_sum_nonzero._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3Truncated_eq_sum_nonzero._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_explicit._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_explicit._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_explicit._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_explicit._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_explicit._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_explicit._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_explicit._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_native._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicS3_prop8_1_native._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicSmoothedModeIntegral_holder._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicSmoothedRSq_sq_le_localFourth._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicSmoothedRSq_sq_le_localFourth._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicSmoothedRSq_sq_le_localFourth._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicSmoothedRSq_sq_le_localFourth._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicSmoothedRSq_sq_le_localFourth._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicSmoothedRSq_sq_le_localFourth._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicSmoothedRSq_sq_le_localFourth._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicTail_scale_identity._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicTail_scale_identity._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicTail_scale_identity._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicTail_scale_identity._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicTail_scale_identity._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicTail_scale_identity._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicTail_scale_identity._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmCubicUnbalanced_card_error_absorbed._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmIntDecayProfile_add_two_le_of_outside._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmIntDecayProfile_add_two_le_of_outside._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmIntDecayProfile_add_two_le_of_outside._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmIntDecayProfile_add_two_le_of_outside._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmIntDecayProfile_add_two_le_of_outside._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmIntDecayProfile_add_two_le_of_outside._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmPairSumFloorDefectCount_eq_correlation._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmPairSumFloorDefectCount_eq_correlation._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmPairSumFloorDefectSupport_subset_Icc._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmPairSumFloorDefectSupport_subset_Icc._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmPhaseFloorDefectWeight_natCast_of_two_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmTripleDecayProfile_add_two_le_of_outside._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.gmTripleDecayProfile_add_two_le_of_outside._simp_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integrable_fintype_sum"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_fintype_sum"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicFourierIntegrand_split_slab._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicFourierIntegrand_split_slab._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicFourierIntegrand_split_slab._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicLocalFourthKernel_left._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicLocalFourthKernel_left._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicSmoothedR_fourth_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicSmoothedR_fourth_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicSmoothedR_fourth_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicSmoothedR_fourth_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicSmoothedR_fourth_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicSmoothedR_fourth_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_gmCubicSmoothedR_fourth_le._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.integral_norm_iteratedFDeriv_gmCubicZWeight_le"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.intervalIntegral_norm_gmRPhase_sq_le_harmonic._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.intervalIntegral_norm_gmRPhase_sq_le_harmonic._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.mem_gmCubicDyadicIndexPairs._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.mem_gmCubicFrequencyBox._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.norm_gmCubicS3Mode_eq_of_mem_signedPermutations._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.norm_gmCubicS3Mode_eq_of_mem_signedPermutations._simp_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.norm_iteratedDeriv_mul_le_sum"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.pairSumFloor_energy_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.pairSumFloor_energy_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_affine_le_global._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_affine_le_global._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_affine_le_global._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_affine_le_global._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_affine_le_global._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_affine_le_global._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_affine_le_global._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_inv_le_four_mul._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_inv_le_four_mul._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_inv_le_four_mul._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_inv_le_four_mul._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_inv_le_four_mul._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_inv_le_four_mul._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.setIntegral_comp_inv_le_four_mul._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sqrt_two_mul_div_mul_sqrt_div_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sqrt_two_mul_div_mul_sqrt_div_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sqrt_two_mul_div_mul_sqrt_div_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sqrt_two_mul_div_mul_sqrt_div_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sqrt_two_mul_div_mul_sqrt_div_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sqrt_two_mul_div_mul_sqrt_div_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sqrt_two_mul_div_mul_sqrt_div_le._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_biUnion_le_sum_sum"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_gmCubicSmoothedModeIntegral_dyadic_scale_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_gmCubicSmoothedModeIntegral_dyadic_scale_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_gmCubicSmoothedModeIntegral_dyadic_scale_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_gmCubicSmoothedModeIntegral_dyadic_scale_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_gmCubicSmoothedModeIntegral_dyadic_scale_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_gmCubicSmoothedModeIntegral_dyadic_scale_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_gmCubicSmoothedModeIntegral_dyadic_scale_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_gmCubicSmoothedModeIntegral_dyadic_scale_le._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_pairSumFloorCount_sq._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_pairSumFloorCount_sq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_pairSumFloorCount_sq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_pairSumFloorCount_sq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_pairSumFloorCount_sq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_range_gmPhaseFloorDefectWeight_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_range_gmPhaseFloorDefectWeight_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_shifted_pairSumFloorCount_sq_correlationSupport._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_shifted_pairSumFloorCount_sq_correlationSupport._proof_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.sum_union_le_sum_add"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.summable_fintype_sum"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.tsum_fintype_sum"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.twoPow_second_dyadicIndex_le_two_ratio._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTail.0.Legendre.Density.GuthMaynard.twoPow_second_dyadicIndex_le_two_ratio._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_gmNonzeroTailBinMoment_near_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_gmNonzeroTailBinMoment_near_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_gmNonzeroTailBinMoment_near_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_gmNonzeroTailBinMoment_near_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_gmNonzeroTailBinMoment_near_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_gmNonzeroTailBinMoment_near_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_gmNonzeroTailBinMoment_near_bound._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_gmNonzeroTailBinMoment_near_bound._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.exists_norm_gmTraceNonzeroTailAt_le_sqrt_near._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmDifferenceMoment_pow_le_heathBrown._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmDifferenceMoment_pow_le_heathBrown._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmNonzeroTailBinMoment_le_reflection._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmRetainedSignedReflection_near_bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmRetainedSignedReflection_near_bound._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmRetainedSignedReflection_near_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmRetainedSignedReflection_near_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmRetainedSignedReflection_near_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmRetainedSignedReflection_near_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmRetainedSignedReflection_near_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2FixedClog_add_one_le_commonExponent._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2FixedLengthEpsilonLoss_le_profile_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2PhysicalBinMain_le_paperShape._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2PhysicalBinMain_le_paperShape._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_eq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_eq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_eq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_eq._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_eq._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_sq_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_sq_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_sq_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_sq_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_sq_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_sq_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2ReflectionCoefficient_mul_length_sq_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2_not_near_inverse_scale._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmS2_occupied_far_stationary._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmTraceNonzeroDifferenceMoment_le_powered_schedule._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmTraceNonzeroDifferenceMoment_le_profile_paperShape._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmTraceNonzeroDifferenceMoment_le_profile_paperShape._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmTraceNonzeroDifferenceMoment_le_scheduled_physical._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.gmTraceNonzeroDifferenceMoment_le_source_schedule._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.norm_gmNormalizedPoweredCoeffs_le_one._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_gmNormalizedPoweredCoeffs._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_gmNormalizedPoweredCoeffs._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_gmNormalizedPoweredCoeffs._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_gmNormalizedPoweredCoeffs._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_gmNormalizedPoweredCoeffs._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_gmNormalizedPoweredCoeffs._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_gmNormalizedPoweredCoeffs._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicTwoTailEstimate.0.Legendre.Density.GuthMaynard.sum_norm_gmPoweredWide_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyTolerance.0.Legendre.Density.GuthMaynard.abs_pairSumFloorDefect_le_one_of_closed._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyTolerance.0.Legendre.Density.GuthMaynard.abs_pairSumFloorDefect_le_one_of_closed._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyTolerance.0.Legendre.Density.GuthMaynard.pairSumFloor_square_le_strict_energy._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyTolerance.0.Legendre.Density.GuthMaynard.pairSumFloor_square_le_strict_energy._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.IsSeparated.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.gmCubicS2.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.gmS2TracePaperShape.eq_1"
@@ -7425,32 +4509,23 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_s2_empty_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_s2_k_two_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_s3_singleton_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_s3_singleton_consumer._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_tail_moment_k_two_consumer"
 
 -- Affine smoothing, height-family uniformity and physical S3/energy refinement.
 #print axioms Legendre.Density.GuthMaynard.GMAffineDepthSupported.eq_1
 #print axioms Legendre.Density.GuthMaynard.GMAffineDepthSupported.iterationSupported
-#print axioms Legendre.Density.GuthMaynard.GMAffineFourierMassBound._proof_1
-#print axioms Legendre.Density.GuthMaynard.GMAffineHeightFourierMassBound._proof_1
 #print axioms Legendre.Density.GuthMaynard.GMAffineHeightFourierMassBound.eq_1
 #print axioms Legendre.Density.GuthMaynard.GMAffineHeightFourierMassBound.nonneg_coefficient
 #print axioms Legendre.Density.GuthMaynard.GMAffineHeightFourierMassBound.pointwise
 #print axioms Legendre.Density.GuthMaynard.GMAffineHeightFourierMassProfile.atDepth_zero
-#print axioms Legendre.Density.GuthMaynard.GMAffineHeightFourierMassProfileAtDepth._proof_1
 #print axioms Legendre.Density.GuthMaynard.GMAffineHeightFourierMassProfileAtDepth.eq_1
-#print axioms Legendre.Density.GuthMaynard.GMAffineIterationSupported._proof_1
-#print axioms Legendre.Density.GuthMaynard.GMAffineLemma92RecurrenceAt._proof_1
 #print axioms Legendre.Density.GuthMaynard.GMAffineLemma92RecurrenceAt.toMassRecurrence
-#print axioms Legendre.Density.GuthMaynard.GMAffineSourceSupported._proof_1
 #print axioms Legendre.Density.GuthMaynard.GMAffineSourceSupported.depthSupported_zero
 #print axioms Legendre.Density.GuthMaynard.GMAffineSourceSupported.iterationSupported
 #print axioms Legendre.Density.GuthMaynard.GMAffineSourceSupported.supportedOn
 #print axioms Legendre.Density.GuthMaynard.GMAffineSupportedOn.iterationSupported
 #print axioms Legendre.Density.GuthMaynard.GMAffineSupportedOn.mono
 #print axioms Legendre.Density.GuthMaynard.GMAffineSupportedOn.wideDepthSupported_zero
-#print axioms Legendre.Density.GuthMaynard.GMAffineWideDepthSupported._proof_1
-#print axioms Legendre.Density.GuthMaynard.GMAffineWideDepthSupported._proof_2
 #print axioms Legendre.Density.GuthMaynard.GMAffineWideDepthSupported.eq_1
 #print axioms Legendre.Density.GuthMaynard.GMAffineWideDepthSupported.iterationSupported
 #print axioms Legendre.Density.GuthMaynard.abs_add_product_lt_gmAffineFirstPoissonRadius
@@ -7538,7 +4613,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.exists_gmAffineJ_le_raw_lemma92_of_constants
 #print axioms Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92
 #print axioms Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92_components
-#print axioms Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92_components._proof_1
 #print axioms Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92_components_of_constants
 #print axioms Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92_recurrence
 #print axioms Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_regionI_add_middle_add_high
@@ -7546,15 +4620,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.exists_gmAffineTransformIntegral_eq_J
 #print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleFrequencyRegion_fourier_sq_le_J_aligned
 #print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleFrequencyRegion_fourier_sq_le_J_at_cutoff
-#print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleFrequencyRegion_fourier_sq_le_J_at_cutoff._proof_1
 #print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleFrequencyRegion_fourier_sq_le_J_physical
-#print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleFrequencyRegion_fourier_sq_le_J_physical._proof_1
 #print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleFrequencyRegion_fourier_sq_le_sigmaIIReal_add_source_tails
 #print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleFrequencyRegion_fourier_sq_le_sigmaIIReal_add_tails
 #print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleFrequencyRegion_main_sq_le_sigmaIIReal_add_tail
 #print axioms Legendre.Density.GuthMaynard.exists_integral_gmAffineMiddleTauWeightedBlockRealSq_le_source_decay
 #print axioms Legendre.Density.GuthMaynard.exists_n_C_forall_gmAffineJ_le_source_lemma92_of_ratio
-#print axioms Legendre.Density.GuthMaynard.exists_n_C_forall_gmAffineJ_le_source_lemma92_of_ratio._proof_1
 #print axioms Legendre.Density.GuthMaynard.exists_n_Cdiv_forall_gmAffineLemma92HeightMassRecurrence
 #print axioms Legendre.Density.GuthMaynard.exists_n_Cdiv_forall_gmAffineLemma92MassRecurrence
 #print axioms Legendre.Density.GuthMaynard.exists_n_Cdiv_forall_gmAffineLemma92Recurrence
@@ -7567,6 +4638,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.exists_uniform_constants_gmAffineLemma92Components
 #print axioms Legendre.Density.GuthMaynard.exists_uniform_constants_gmAffineLemma92Components_with_tail_product
 #print axioms Legendre.Density.GuthMaynard.exists_uniform_constants_gmAffineLemma92Recurrence
+#print axioms Legendre.Density.GuthMaynard.gmAffineJ_descent_of_mass_recurrence
 #print axioms Legendre.Density.GuthMaynard.exists_uniform_gmAffineJ_le_finite_descent
 #print axioms Legendre.Density.GuthMaynard.exists_uniform_gmAffineJ_le_height_finite_descent
 #print axioms Legendre.Density.GuthMaynard.exists_uniform_gmAffineJ_le_source_lemma92
@@ -7588,7 +4660,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralPoissonKernel_polynomial_decay
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralShell.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralShell_subset_smooth
-#print axioms Legendre.Density.GuthMaynard.gmAffineCentralWeight._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralWeightFunction.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralWeightSchwartz.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralWeightSchwartz_apply
@@ -7598,14 +4669,10 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralWeight_le_one
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralWeight_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffineCentralWeight_poisson
-#print axioms Legendre.Density.GuthMaynard.gmAffineComplexify._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineComplexify._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmAffineComplexify.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineComplexify_apply
 #print axioms Legendre.Density.GuthMaynard.gmAffineComplexify_cubicRWeight_eq_pair_sum
 #print axioms Legendre.Density.GuthMaynard.gmAffineComplexify_normalizedRWeight_eq_affineTerm
-#print axioms Legendre.Density.GuthMaynard.gmAffineComplexify_normalizedRWeight_eq_affineTerm._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineComplexify_normalizedRWeight_eq_affineTerm._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmAffineComplexify_tilde_eq_convolution
 #print axioms Legendre.Density.GuthMaynard.gmAffineComplexify_truncatedRWeight_eq_mul
 #print axioms Legendre.Density.GuthMaynard.gmAffineFirstPoissonEllRange.eq_1
@@ -7615,7 +4682,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineFirstPoissonPairs.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineFirstPoissonProductRange.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineFirstPoissonProducts_subset_range
-#print axioms Legendre.Density.GuthMaynard.gmAffineFirstPoissonRadius._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineFirstPoissonRadius_card_factor_mul_scale_le
 #print axioms Legendre.Density.GuthMaynard.gmAffineFirstPoissonRadius_le_of_scale
 #print axioms Legendre.Density.GuthMaynard.gmAffineFirstPoissonRegionI_le_source_scale
@@ -7635,7 +4701,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineIntegralValues_nonempty
 #print axioms Legendre.Density.GuthMaynard.gmAffineIterationCorePower_le
 #print axioms Legendre.Density.GuthMaynard.gmAffineIterationDoubleSix_rpow_le
-#print axioms Legendre.Density.GuthMaynard.gmAffineIterationEta._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineIterationEta_le_delta_div_twenty
 #print axioms Legendre.Density.GuthMaynard.gmAffineIterationEta_le_one
 #print axioms Legendre.Density.GuthMaynard.gmAffineIterationEta_pos
@@ -7659,13 +4724,10 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineJ_le_proposition9_base
 #print axioms Legendre.Density.GuthMaynard.gmAffineJ_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffineLemma92ComponentsAt_to_heightMassRecurrence
-#print axioms Legendre.Density.GuthMaynard.gmAffineLemma92ComponentsAt_to_heightMassRecurrence._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineLemma92ComponentsAt_to_recurrence
-#print axioms Legendre.Density.GuthMaynard.gmAffineLemma92ComponentsAt_to_recurrence._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineLocalBumpDual.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineLocalBumpDual_apply
 #print axioms Legendre.Density.GuthMaynard.gmAffineLocalBumpDual_polynomial_decay
-#print axioms Legendre.Density.GuthMaynard.gmAffineLocalBumpFourierSup._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineLocalBumpFourierSup_pos
 #print axioms Legendre.Density.GuthMaynard.gmAffineLocalBumpFourierTailConstant.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmAffineLocalBumpFourierTailConstant_bound
@@ -7688,7 +4750,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddleFourierBlockReal_scale_tau
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddleFrequencyRegion.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddleFrequencySupport.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineMiddleNearKernelNormSum._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddleNearKernelNormSum.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddleNearKernelNormSum_le_physical
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddlePairPhase_exp_eq_Z₁_mul_Z₂
@@ -7702,7 +4763,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddleZ₂Finite_support_eq_Z₂
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_eq_near_add_far
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson
-#print axioms Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineMiddle_cutoff_eq_scaled
 #print axioms Legendre.Density.GuthMaynard.gmAffineM₂FourierBlock_eq_middleBlock
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonEnvelopes_le_mass
@@ -7710,8 +4770,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarFourier.congr_simp
-#print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarMajorant._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarMajorant._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarMode.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_decayProfile
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_exception
@@ -7719,7 +4777,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarSeries.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonFarTerm.congr_simp
-#print axioms Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass
 #print axioms Legendre.Density.GuthMaynard.gmAffinePoissonMainFourier.congr_simp
@@ -7735,29 +4792,21 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffinePositiveShell_scale_le_abs
 #print axioms Legendre.Density.GuthMaynard.gmAffinePositiveTransformSum_le_transformSum
 #print axioms Legendre.Density.GuthMaynard.gmAffinePositiveTransformSum_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIConstant_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIFarConstant._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIFarConstant._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIFarConstant_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIICoreConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIICoreConstant_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIFirstPoissonTail_le
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIHighTail_le
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIIEnvelopeConstant_le_mass
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIIEnvelopeConstant_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIIEnvelopeMassConstant_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIIKernelConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIIKernelConstant_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIIKernelEnvelope_le
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIIRawBound_le_source
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIISourceBound_le_constant
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIISourceBound_le_heightMass
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIPrefactor_le
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIRawBound._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIRawBound._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIIRawBound_eq_core_add_tail
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIISecondPoissonTail_le
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailAbsorptionConstant_le_invariant
@@ -7766,9 +4815,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailInvariantBound_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailMassConstant_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailRawBound_le_source
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailSourceBound._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailSourceBound._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailSourceBound._proof_3
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailSourceBound_le_constant
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailSourceBound_le_heightMass
 #print axioms Legendre.Density.GuthMaynard.gmAffineRegionIITailSourceBound_le_scale_ratios
@@ -7817,23 +4863,16 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineSignedShell_ne_zero
 #print axioms Legendre.Density.GuthMaynard.gmAffineSignedShell_scale_le_abs
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothCentralShell.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineSmoothTransformSchwartz._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothTransformSchwartz_apply
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothTransformSchwartz_fourier
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothTransformSchwartz_fourier_eq_main_add_far
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothTransformSchwartz_fourier_poisson
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothTransformSchwartz_fourier_regroup
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothTransformSum_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmAffineSmoothingKernel._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothingKernel.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothingKernel.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineSmoothingKernel_apply
 #print axioms Legendre.Density.GuthMaynard.gmAffineTerm.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineTermSchwartz._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineTermSchwartz._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmAffineTermSchwartz._proof_3
-#print axioms Legendre.Density.GuthMaynard.gmAffineTermSchwartz._proof_4
-#print axioms Legendre.Density.GuthMaynard.gmAffineTermSchwartz._proof_5
 #print axioms Legendre.Density.GuthMaynard.gmAffineTermSchwartz.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmAffineTermSchwartzTotal.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineTermSchwartzTotal_apply_of_ne
@@ -7847,19 +4886,12 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeIterate_succ
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeIterate_supportedOn
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeIterate_zero
-#print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz._proof_3
-#print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz._proof_4
-#print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz._proof_5
-#print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz._proof_6
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz_apply
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz_apply_sub
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz_depthSupported_succ
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz_eq_zero_of_not_mem_support
-#print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz_eq_zero_of_not_mem_support._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz_fourierMassBound
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz_fourierMassProfile
 #print axioms Legendre.Density.GuthMaynard.gmAffineTildeSchwartz_fourierMassProfileAtDepth_succ
@@ -7882,7 +4914,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmAffineTransformSum_le_smooth
 #print axioms Legendre.Density.GuthMaynard.gmAffineTransformSum_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmAffineTransformSum_sq_le
-#print axioms Legendre.Density.GuthMaynard.gmAffineTranslationPhaseSum._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmAffineTranslationPhaseSum_eq_tsum
 #print axioms Legendre.Density.GuthMaynard.gmAffineTranslationPhaseSum_poisson
 #print axioms Legendre.Density.GuthMaynard.gmAffineUnitInterval.eq_1
@@ -7899,15 +4930,9 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicAffineSourceSchwartz_supportedOn
 #print axioms Legendre.Density.GuthMaynard.gmCubicAffineTerminalScale_le_height_four
 #print axioms Legendre.Density.GuthMaynard.gmCubicAffineTerminalScale_le_ratio
-#print axioms Legendre.Density.GuthMaynard.gmCubicAffineWindow._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicAffineWindow._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmCubicAffineWindow._proof_3
-#print axioms Legendre.Density.GuthMaynard.gmCubicAffineWindow._proof_4
-#print axioms Legendre.Density.GuthMaynard.gmCubicAffineWindow._proof_5
 #print axioms Legendre.Density.GuthMaynard.gmCubicAffineWindow_eq_zero_of_not_mem_Icc
 #print axioms Legendre.Density.GuthMaynard.gmCubicAffineWindow_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmCubicAffineWindow_one
-#print axioms Legendre.Density.GuthMaynard.gmCubicCoherenceRadius._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicCoherenceRadius_pos
 #print axioms Legendre.Density.GuthMaynard.gmCubicDirectAffineScales_mem_terminal
 #print axioms Legendre.Density.GuthMaynard.gmCubicDyadicFrequencyBlock_denominator_split
@@ -7924,8 +4949,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicNativeAffineSource_supportedOn
 #print axioms Legendre.Density.GuthMaynard.gmCubicNativeHeightProfileConstant_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmCubicNegativeDenominatorBlock.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedAffineSourceSchwartz._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedAffineSourceSchwartz._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedAffineSourceSchwartz.congr_simp
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedAffineSourceSchwartz.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedAffineSourceSchwartz_nonneg
@@ -7940,15 +4963,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_neg
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_pos
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_mem_indexSet
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedHeightProfileConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedHeightProfileConstant_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedNativeHeightProfileConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedNativeHeightProfileConstant_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedRWeightSchwartz._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedRWeightSchwartz._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedRWeightSchwartz._proof_3
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedRWeightSchwartz._proof_4
-#print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedRWeightSchwartz._proof_5
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedRWeightSchwartz_apply
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedRWeightSchwartz_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedRWeight_heightFourierMassFamilyAtDepth_zero
@@ -7960,24 +4976,14 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_mem_indexSet
 #print axioms Legendre.Density.GuthMaynard.gmCubicPairMellinAtom.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicPairMellinAtom_eq_exp
-#print axioms Legendre.Density.GuthMaynard.gmCubicPairMellinDerivativeConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicPairMellinDerivativeConstant_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmCubicPositiveDenominatorBlock.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindow._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindow._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindow._proof_3
-#print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindow._proof_4
-#print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindow._proof_5
 #print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindowComplexFunction.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindowComplexSchwartz_apply
 #print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindow_eq_zero_of_not_mem_Icc
 #print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindow_one
 #print axioms Legendre.Density.GuthMaynard.gmCubicPreSmoothingWindow_one_wide
-#print axioms Legendre.Density.GuthMaynard.gmCubicRWeightFourierConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicRWeightFourierConstant_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmCubicRWeightFunction._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmCubicRWeightFunction._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmCubicRWeightFunction._proof_3
 #print axioms Legendre.Density.GuthMaynard.gmCubicRWeightFunction.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicRWeightFunction_eq
 #print axioms Legendre.Density.GuthMaynard.gmCubicRWeightSchwartz_apply
@@ -8015,7 +5021,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmCubicTruncatedRWeight_supportedOn
 #print axioms Legendre.Density.GuthMaynard.gmCubicWideFourthConstant.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicWideFourthConstant_pos
-#print axioms Legendre.Density.GuthMaynard.gmCubicWideL2Constant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmCubicWideL2Constant_pos
 #print axioms Legendre.Density.GuthMaynard.gmCutoff_reciprocal_term_le
 #print axioms Legendre.Density.GuthMaynard.gmDiagonalGcdThirdMoment_le
@@ -8046,7 +5051,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmEnergy_prop11_1_native
 #print axioms Legendre.Density.GuthMaynard.gmFiniteExpSum.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmFourthLocalPackingPrefactor_le
-#print axioms Legendre.Density.GuthMaynard.gmFourthMomentShape._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmFourthMomentShape.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmFourthMomentShape_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmGcdCutoff_bounds
@@ -8126,29 +5130,18 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmReducedRatioPairs_to_gcdSlice_mem
 #print axioms Legendre.Density.GuthMaynard.gmReducedThirdMoment_le_sqrt
 #print axioms Legendre.Density.GuthMaynard.gmSecondLocalPackingPrefactor_le
-#print axioms Legendre.Density.GuthMaynard.gmSecondMomentShape._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmSecondMomentShape._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmSecondMomentShape._proof_3
 #print axioms Legendre.Density.GuthMaynard.gmSecondMomentShape.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmSecondMomentShape_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmSection11CommonRadius._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmSection11CommonRadius_le_epsilonPower
 #print axioms Legendre.Density.GuthMaynard.gmSection11PairMajorant_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmSection11RawCore_le_sqrtSix
-#print axioms Legendre.Density.GuthMaynard.gmSmallGcdL2Constant._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmSmallGcdL2Constant._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdL2Constant_pos
-#print axioms Legendre.Density.GuthMaynard.gmSmallGcdL2SliceConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdL2SliceConstant_pos
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdL3SliceConstant.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdL3SliceConstant_pos
-#print axioms Legendre.Density.GuthMaynard.gmSmallGcdL4Constant._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmSmallGcdL4Constant._proof_2
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdL4Constant_pos
-#print axioms Legendre.Density.GuthMaynard.gmSmallGcdL4SliceConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdL4SliceConstant_pos
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdSumConstant_pos
-#print axioms Legendre.Density.GuthMaynard.gmSmallGcdTailConstant._proof_1
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdTailConstant.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdThirdMoment_eq_reduced
 #print axioms Legendre.Density.GuthMaynard.gmSmallGcdThirdMoment_le_raw
@@ -8214,7 +5207,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.integral_gmAffineSigmaIIFarEnvelope_le
 #print axioms Legendre.Density.GuthMaynard.integral_gmAffineSigmaIIPhysicalEnvelope_eq
 #print axioms Legendre.Density.GuthMaynard.integral_gmAffineSigmaIIPhysicalEnvelope_le
-#print axioms Legendre.Density.GuthMaynard.integral_gmAffineSigmaIIPhysicalEnvelope_le._proof_1
 #print axioms Legendre.Density.GuthMaynard.integral_gmAffineSmoothTransformSum_sq_eq_fourier
 #print axioms Legendre.Density.GuthMaynard.integral_gmAffineSmoothTransform_fourier_sq_eq_regions
 #print axioms Legendre.Density.GuthMaynard.integral_gmAffineSmoothingKernelReal_eq
@@ -8268,9 +5260,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.mem_gmAffineSmoothCentralShell
 #print axioms Legendre.Density.GuthMaynard.mem_gmAffineUnitInterval_div_of_mem_scaledNear
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicNegativeDenominatorBlock
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicNegativeDenominatorBlock._simp_1
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicPositiveDenominatorBlock
-#print axioms Legendre.Density.GuthMaynard.mem_gmCubicPositiveDenominatorBlock._simp_1
 #print axioms Legendre.Density.GuthMaynard.mem_gmCubicReflectedAffineIndexSet
 #print axioms Legendre.Density.GuthMaynard.mem_gmHalfDifferenceDyadicClass
 #print axioms Legendre.Density.GuthMaynard.mem_gmHalfDifferenceDyadicClass_log
@@ -8306,7 +5296,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.norm_gmAffineSigmaIIReal_eq_sum_mass
 #print axioms Legendre.Density.GuthMaynard.norm_gmAffineSigmaIIReal_le_J_add_far
 #print axioms Legendre.Density.GuthMaynard.norm_gmAffineSigmaIIReal_mul_width_le_J_add_far
-#print axioms Legendre.Density.GuthMaynard.norm_gmAffineSigmaIIReal_mul_width_le_J_add_far._proof_1
 #print axioms Legendre.Density.GuthMaynard.norm_gmAffineSigmaII_le_J_add_far
 #print axioms Legendre.Density.GuthMaynard.norm_gmAffineSigmaII_le_physical_add_far
 #print axioms Legendre.Density.GuthMaynard.norm_gmAffineSmoothTransformSchwartz_fourier_decay
@@ -8454,550 +5443,11 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.two_mul_T_div_gmAffineSecondPoissonCutoff_le
 #print axioms Legendre.Density.GuthMaynard.two_mul_integral_le_integral_gmAffineTildeSchwartz
 #print axioms Legendre.Density.GuthMaynard.volume_real_gmAffineLowFrequencyRegion
-#print axioms Legendre.Literature.GuthMaynardAffineHeightFamilyBenchmark._proof_1
-#print axioms Legendre.Literature.GuthMaynardAffineHeightFamilyBenchmark._proof_2
-#print axioms Legendre.Literature.GuthMaynardEnergyS3Benchmark._proof_1
-#print axioms Legendre.Literature.GuthMaynardLargeValuesEnergyBenchmark._proof_1
-#print axioms Legendre.Literature.GuthMaynardRefinedS3Benchmark._proof_1
 #print axioms Legendre.Literature.layer4_guth_affine_comparator
 #print axioms Legendre.Literature.layer4_guth_affine_height_comparator
 #print axioms Legendre.Literature.layer4_guth_energy_s3_comparator
 #print axioms Legendre.Literature.layer4_guth_large_values_energy_comparator
 #print axioms Legendre.Literature.layer4_guth_refined_s3_comparator
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineHeight.0.Legendre.Density.GuthMaynard.exists_gmAffineHeightDecayConstant._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineHeight.0.Legendre.Density.GuthMaynard.exists_gmAffineHeightDecayConstant._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineHeight.0.Legendre.Density.GuthMaynard.exists_gmAffineHeightDecayConstant._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineHeight.0.Legendre.Density.GuthMaynard.exists_gmAffineHeightDecayConstant._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineHeight.0.Legendre.Density.GuthMaynard.exists_gmAffineHeightDecayConstant._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineHeight.0.Legendre.Density.GuthMaynard.exists_gmAffineHeightDecayConstant._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineHeight.0.Legendre.Density.GuthMaynard.exists_gmAffineHeightDecayConstant._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.abs_add_product_lt_gmAffineFirstPoissonRadius._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.abs_add_product_lt_gmAffineFirstPoissonRadius._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.abs_add_product_lt_gmAffineFirstPoissonRadius._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.abs_add_product_lt_gmAffineFirstPoissonRadius._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.abs_add_product_lt_gmAffineFirstPoissonRadius._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.abs_add_product_lt_gmAffineFirstPoissonRadius._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.abs_add_product_lt_gmAffineFirstPoissonRadius._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.card_gmAffineFirstPoissonEllRange_real_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.card_gmAffineFirstPoissonProductRange_real_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.card_gmAffinePositiveShell_real_le_two_mul._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.card_int_divisorsAntidiag_eq_two_mul_natAbs_divisors._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.card_int_divisorsAntidiag_eq_two_mul_natAbs_divisors._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineFourierDecayUniform_with_product_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineFourierDecayUniform_with_product_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineFourierDecayUniform_with_product_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineFourierDecayUniform_with_product_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineFourierDecayUniform_with_product_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineFourierDecayUniform_with_product_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineFourierDecayUniform_with_product_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92_recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_gmAffineJ_le_source_lemma92_recurrence._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_n_Cdiv_forall_gmAffineLemma92Recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.exists_uniform_constants_gmAffineLemma92Recurrence._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFirstPoissonRegionI_le_source_scale._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFirstPoissonRegionI_le_source_scale._simp_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFirstPoissonRegionI_le_source_scale._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFirstPoissonRegionI_le_source_scale._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFirstPoissonRegionI_le_source_scale._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFirstPoissonRegionI_le_source_scale._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFirstPoissonRegionI_le_source_scale._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFourierDecayEnvelope_le_source._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFourierDecayUniform._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFourierDecayUniform._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFourierDecayUniform._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFourierDecayUniform._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFourierDecayUniform._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFourierDecayUniform._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineFourierDecayUniform._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineIteration_Y_add_Q_add_one_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineLemma92ComponentsAt_to_recurrence._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFarBound_at_source_cutoff_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFarBound_at_source_cutoff_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFarBound_at_source_cutoff_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFarBound_at_source_cutoff_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFarBound_at_source_cutoff_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFarBound_at_source_cutoff_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFarBound_at_source_cutoff_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFarBound_at_source_cutoff_le._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierArgument_abs_lower._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierArgument_abs_lower._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierArgument_abs_lower._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierArgument_abs_lower._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierArgument_abs_lower._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierArgument_abs_lower._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierArgument_abs_lower._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierBlockReal_scale_tau._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierBlockReal_scale_tau._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierBlockReal_scale_tau._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierBlockReal_scale_tau._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierBlockReal_scale_tau._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierBlockReal_scale_tau._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleFourierBlockReal_scale_tau._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleNearKernelNormSum_le_physical._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleTauWeight_eq_zero_of_not_mem._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleTauWeight_eq_zero_of_not_mem._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineMiddleTauWeight_eq_zero_of_not_mem._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarEnvelope_le_mass_div_pow._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffinePoissonMainEnvelope_le_mass._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIICoreRawBound_le_source._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineRegionIIPrefactor_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineSigmaIIFarEnvelope_eq_coefficient_mul._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineSigmaIINearEnvelope_le_physical._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineSigmaIINearEnvelope_le_physical._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmAffineTildeIterate_supportedOn._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmCubicLocalBump_middleFrequency_eq_zero_of_not_mem._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmCubicLocalBump_middleFrequency_eq_zero_of_not_mem._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.gmCubicLocalBump_middleFrequency_eq_zero_of_not_mem._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineMiddleTauWeight._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineMiddleTauWeight._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineMiddleTauWeight._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integrable_gmAffineRetainedFirstPoissonPairSquare._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integrable_gmAffineRetainedFirstPoissonPairSquare._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integrable_gmAffineRetainedFirstPoissonPairSquare._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integrable_gmAffineRetainedFirstPoissonPairSquare._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integrable_gmAffineRetainedFirstPoissonPairSquare._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integrable_gmAffineRetainedFirstPoissonPairSquare._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integrable_gmAffineRetainedFirstPoissonPairSquare._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineLowFrequencyRegion_fourier_sq_le_source_scale._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineLowFrequencyRegion_fourier_sq_le_source_scale._simp_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineLowFrequencyRegion_fourier_sq_le_source_scale._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineLowFrequencyRegion_fourier_sq_le_source_scale._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineLowFrequencyRegion_fourier_sq_le_source_scale._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineLowFrequencyRegion_fourier_sq_le_source_scale._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineLowFrequencyRegion_fourier_sq_le_source_scale._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineMiddleTauWeight_blockReal_scale._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineMiddleTauWeight_blockReal_scale._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineMiddleTauWeight_blockReal_scale._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineMiddleTauWeight_blockReal_scale._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineMiddleTauWeight_blockReal_scale._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineMiddleTauWeight_blockReal_scale._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineMiddleTauWeight_blockReal_scale._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffinePositiveTransformSum_sq_le_J._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineRetainedFirstPoissonPairSquare_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineRetainedFirstPoissonPairSquare_eq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineRetainedFirstPoissonPairSquare_eq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineRetainedFirstPoissonPairSquare_eq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineRetainedFirstPoissonPairSquare_eq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineRetainedFirstPoissonPairSquare_eq._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineRetainedFirstPoissonPairSquare_eq._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_gmAffineSigmaIIPhysicalEnvelope_eq._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_gmAffineMiddlePhysicalWindowWeight._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_gmAffineMiddlePhysicalWindowWeight._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_gmAffineMiddlePhysicalWindowWeight._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_gmAffineMiddlePhysicalWindowWeight._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_gmAffineMiddlePhysicalWindowWeight._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_gmAffineMiddlePhysicalWindowWeight._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_gmAffineMiddlePhysicalWindowWeight._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_middleWindowIndicator._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_middleWindowIndicator._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_middleWindowIndicator._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_middleWindowIndicator._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_middleWindowIndicator._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_middleWindowIndicator._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.integral_mul_middleWindowIndicator._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.mem_gmAffineFirstPoissonPairs._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.mem_gmAffineFirstPoissonPairs._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.mem_gmAffineMiddleTail._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.mem_gmAffineMiddleTail._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.norm_gmAffineSigmaIIReal_eq_sum_mass._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineIteration.0.Legendre.Density.GuthMaynard.sum_integral_gmAffineRetainedFirstPoissonPairSquare_le._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.approxAddEnergy_one_eq_sum_floorEnergy._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.approxFloorEnergy_zero_le_addEnergy._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.approxFloorEnergy_zero_le_addEnergy._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.approxFloorEnergy_zero_le_addEnergy._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.floorAdditiveDefect_mem_Icc._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.floorAdditiveDefect_mem_Icc._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.mapAdditiveQuadruple_scale_mem._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.mapAdditiveQuadruple_scale_mem._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.mapAdditiveQuadruple_translate_mem._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.mapAdditiveQuadruple_translate_mem._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.mapAdditiveQuadruple_unscale_mem._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.mapAdditiveQuadruple_unscale_mem._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.mapAdditiveQuadruple_untranslate_mem._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineLanguage.0.Legendre.Density.GuthMaynard.mapAdditiveQuadruple_untranslate_mem._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.abs_gmAffineSignedShell_le_scale._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffineCentralShell._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffineCentralShell._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffineIndexSet_le_scaleProduct._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffineIndexSet_le_scaleProduct._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffineIndexSet_le_scaleProduct._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffinePoissonNearSet_real_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffinePositiveShell._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffinePositiveShell._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.card_gmAffineSignedShell_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralPoissonKernel_eq_scaled._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralPoissonKernel_eq_scaled._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralPoissonKernel_eq_scaled._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralPoissonKernel_eq_scaled._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralPoissonKernel_eq_scaled._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralPoissonKernel_eq_scaled._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralPoissonKernel_eq_scaled._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralShell_subset_smooth._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralShell_subset_smooth._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralWeight_eq_zero_of_not_mem._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralWeight_eq_zero_of_not_mem._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineCentralWeight_eq_zero_of_not_mem._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineHighFrequencyRegion_eq_union._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineHighFrequencyRegion_eq_union._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineHighFrequencyRegion_eq_union._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineLowFrequencyRegion_eq_Icc._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineLowFrequencyRegion_eq_Icc._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddleZ₂_poisson._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddle_cutoff_eq_scaled._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddle_cutoff_eq_scaled._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddle_cutoff_eq_scaled._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddle_cutoff_eq_scaled._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddle_cutoff_eq_scaled._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddle_cutoff_eq_scaled._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineMiddle_cutoff_eq_scaled._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_decayProfile._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_decayProfile._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_decayProfile._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_decayProfile._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_decayProfile._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_decayProfile._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffinePoissonFarMode_le_decayProfile._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineScaledBumpDual_eq_scaled._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineScaledBumpDual_eq_scaled._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineScaledBumpDual_eq_scaled._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineScaledBumpDual_eq_scaled._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineScaledBumpDual_eq_scaled._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineScaledBumpDual_eq_scaled._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineScaledBumpDual_eq_scaled._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineSignedShell_scale_le_abs._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineSmoothingKernel_apply._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineSmoothingKernel_apply._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineSmoothingKernel_apply._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineSmoothingKernel_apply._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineSmoothingKernel_apply._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineSmoothingKernel_apply._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineSmoothingKernel_apply._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_apply._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_apply._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_apply._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_apply._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_apply._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_apply._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_apply._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_fourier._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_fourier._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_fourier._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_fourier._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_fourier._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_fourier._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTermSchwartz_fourier._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTransformIntegral_le_crude._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTransformIntegral_le_crude._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTransformIntegral_le_crude._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTransformIntegral_le_crude._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTransformIntegral_le_crude._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTransformIntegral_le_crude._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffineTransformIntegral_le_crude._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffine_frequency_regions_union._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.gmAffine_frequency_regions_union._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.half_abs_intCast_le_abs_fract_add._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.half_abs_intCast_le_abs_fract_add._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineCentralWeightFunction._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineCentralWeightFunction._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineCentralWeightFunction._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineLocalBumpFunction._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineLocalBumpFunction._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineLocalBumpFunction._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineScaledBumpFunction._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineScaledBumpFunction._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasCompactSupport_gmAffineScaledBumpFunction._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasFiniteSupport_gmAffinePoissonNearTerm._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.hasFiniteSupport_gmAffineScaledNearTerm._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integrable_gmAffineTerm_sq._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integrable_gmAffineTerm_sq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integrable_gmAffineTerm_sq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integrable_gmAffineTerm_sq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integrable_gmAffineTerm_sq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integrable_gmAffineTerm_sq._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integrable_gmAffineTerm_sq._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integral_gmAffineTerm_sq._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integral_gmAffineTerm_sq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integral_gmAffineTerm_sq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integral_gmAffineTerm_sq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integral_gmAffineTerm_sq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integral_gmAffineTerm_sq._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.integral_gmAffineTerm_sq._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.mem_gmAffinePoissonNearSet_of_lt._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.mem_gmAffinePoissonNearSet_of_lt._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.mem_gmAffineScaledNearSet_of_lt._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.mem_gmAffineScaledNearSet_of_lt._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineScaledFarTerm_le_profile._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineScaledFarTerm_le_profile._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineScaledFarTerm_le_profile._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineScaledFarTerm_le_profile._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineScaledFarTerm_le_profile._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineScaledFarTerm_le_profile._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineScaledFarTerm_le_profile._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineSmoothTransformSchwartz_fourier_le_decayEnvelope._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineSmoothTransformSchwartz_fourier_le_decayEnvelope._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineSmoothTransformSchwartz_fourier_le_decayEnvelope._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineSmoothTransformSchwartz_fourier_le_decayEnvelope._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineSmoothTransformSchwartz_fourier_le_decayEnvelope._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineSmoothTransformSchwartz_fourier_le_decayEnvelope._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.norm_gmAffineSmoothTransformSchwartz_fourier_le_decayEnvelope._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.summable_gmAffinePoissonFarMajorant._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.summable_gmAffinePoissonFarMajorant._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.summable_gmAffineScaledFarMajorant._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.summable_gmAffineScaledFarMajorant._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.tsum_gmAffinePoissonFarMajorant._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.tsum_gmAffinePoissonFarMajorant._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.tsum_gmAffinePoissonFarMajorant._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.tsum_gmAffinePoissonFarMajorant._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.tsum_gmAffineScaledFarMajorant._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.tsum_gmAffineScaledFarMajorant._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.tsum_gmAffineScaledFarMajorant._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.AffineTransform.0.Legendre.Density.GuthMaynard.tsum_gmAffineScaledFarMajorant._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.abs_log_le_two_mul_abs_sub_one._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.abs_log_le_two_mul_abs_sub_one._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.abs_log_le_two_mul_abs_sub_one._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.abs_log_le_two_mul_abs_sub_one._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.abs_log_le_two_mul_abs_sub_one._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.abs_log_le_two_mul_abs_sub_one._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.abs_log_le_two_mul_abs_sub_one._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicRWeightSchwartz._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicRWeightSchwartz._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicRWeightSchwartz._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicRWeightSchwartz._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicRWeightSchwartz._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicRWeightSchwartz._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicRWeightSchwartz._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicTruncatedRWeightSchwartz._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicTruncatedRWeightSchwartz._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicTruncatedRWeightSchwartz._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicTruncatedRWeightSchwartz._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicTruncatedRWeightSchwartz._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicTruncatedRWeightSchwartz._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.card_sq_div_sixteen_mul_le_integral_gmCubicTruncatedRWeightSchwartz._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicDirectAffineScales_mem_terminal._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicDirectAffineScales_mem_terminal._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicDirectAffineScales_mem_terminal._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicDirectAffineScales_mem_terminal._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicDyadicFrequencyBlock_denominator_split._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicDyadicFrequencyBlock_denominator_split._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_neg._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_neg._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_neg._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_neg._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_pos._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_pos._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_pos._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedDirectTriple_injective_of_denominator_pos._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_injective_of_denominator_neg._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_injective_of_denominator_neg._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_injective_of_denominator_neg._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_injective_of_denominator_neg._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_injective_of_denominator_pos._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_injective_of_denominator_pos._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_injective_of_denominator_pos._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_injective_of_denominator_pos._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicNormalizedReflectedTriple_mem_indexSet._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.gmCubicReflectedAffineScales_mem_terminal._proof_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.integral_sq_gmCubicReflectedAffineAggregate_le_sixteen_J._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.integral_sq_gmCubicReflectedAffineAggregate_le_sixteen_J._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.integral_sq_gmCubicReflectedAffineAggregate_le_sixteen_J._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.integral_sq_gmCubicReflectedAffineAggregate_le_sixteen_J._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.log_natAbs_third_mem_Icc_of_mem_dyadicBlock._proof_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.CubicThreeTailRefined.0.Legendre.Density.GuthMaynard.setIntegral_gmCubicSelectedSmoothedBlock_holder._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_cubed_le_gmDiscreteRatioMoment_three._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_filter_abs_sub_le_two_mul_ceil_add_one._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_filter_abs_sub_le_two_mul_ceil_add_one._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_filter_abs_sub_le_two_mul_ceil_add_one._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_filter_abs_sub_le_two_mul_ceil_add_one._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_filter_abs_sub_le_two_mul_ceil_add_one._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_filter_abs_sub_le_two_mul_ceil_add_one._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_filter_abs_sub_le_two_mul_ceil_add_one._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_filter_abs_sub_le_two_mul_ceil_add_one._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_gmHalfDifferenceDyadicPairFiber_lt._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.card_gmReducedRatioPairs_le_four_mul_sq._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.exists_bounded_gmHalfDifferenceDyadicClass._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.exists_gmAffineLocalBumpFourier_tail_bound._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.exists_gmAffineLocalBumpFourier_tail_bound._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.exists_gmAffineLocalBumpFourier_tail_bound._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.exists_gmAffineLocalBumpFourier_tail_bound._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.exists_gmAffineLocalBumpFourier_tail_bound._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.exists_gmAffineLocalBumpFourier_tail_bound._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.exists_gmAffineLocalBumpFourier_tail_bound._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.finiteExpSum_fourier_reproduction._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.finiteExpSum_fourier_reproduction._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.finiteExpSum_fourier_reproduction._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.finiteExpSum_fourier_reproduction._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.finiteExpSum_fourier_reproduction._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.finiteExpSum_fourier_reproduction._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.finiteExpSum_fourier_reproduction._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_le_dyadicPairBlockMoments._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_le_dyadicPairBlockMoments._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_native._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_native._simp_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_native._simp_1_12"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_native._simp_1_13"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_native._simp_1_14"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_native._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmDiscreteFourthMoment_native._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmFourthLocalPackingPrefactor_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmFourthLocalPackingPrefactor_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmFourthLocalPackingPrefactor_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmFourthLocalPackingPrefactor_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmFourthLocalPackingPrefactor_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmFourthLocalPackingPrefactor_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmFourthLocalPackingPrefactor_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSliceMoment_eq_reduced._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSliceMoment_eq_reduced._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSliceMoment_eq_reduced._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSliceMoment_eq_reduced._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSliceMoment_eq_reduced._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSliceMoment_eq_reduced._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSliceMoment_eq_reduced._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSlice_to_reduced_mem._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmGcdSlice_to_reduced_mem._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmHalfDifferenceDyadicPairBlock_eq_sum_fibers._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmHalfDifferenceDyadicPairBlock_eq_sum_fibers._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmHalfDifferenceMultiplicity_le_card._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmHalfDifferenceMultiplicity_le_card._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmHalfDifferenceMultiplicity_pos_of_mem._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmHalfDifferenceTranslatedClass_separated._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmHalfMatchedToEnergy_mem._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmHalfMatchedToEnergy_mem._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmReducedRatioPairs_ratio_separated._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmReducedRatioPairs_ratio_separated._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmSecondLocalPackingPrefactor_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmSecondLocalPackingPrefactor_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmSecondLocalPackingPrefactor_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmSecondLocalPackingPrefactor_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmSecondLocalPackingPrefactor_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmSecondLocalPackingPrefactor_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.gmSecondLocalPackingPrefactor_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.half_abs_sub_le_abs_log_sub._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.half_abs_sub_le_abs_log_sub._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.half_abs_sub_le_abs_log_sub._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.half_abs_sub_le_abs_log_sub._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.half_abs_sub_le_abs_log_sub._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.half_abs_sub_le_abs_log_sub._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.half_abs_sub_le_abs_log_sub._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.norm_gmFiniteExpSum_le_localIntegral_add_tail._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.norm_gmFiniteExpSum_le_localIntegral_add_tail._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.norm_gmFiniteExpSum_le_localIntegral_add_tail._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.norm_gmFiniteExpSum_le_localIntegral_add_tail._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.norm_gmFiniteExpSum_le_localIntegral_add_tail._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.norm_gmFiniteExpSum_le_localIntegral_add_tail._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.norm_gmFiniteExpSum_le_localIntegral_add_tail._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.norm_sourceDirichletPoly_le_scale._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_localFourier_le_commonInterval._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_localFourier_le_commonInterval._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_localFourier_le_commonInterval._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_localFourier_le_commonInterval._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_localFourier_le_commonInterval._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_localFourier_le_commonInterval._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_localFourier_le_commonInterval._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_localFourier_le_commonInterval._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sum_gmHalfDifferenceMultiplicity_sq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sum_gmHalfDifferenceMultiplicity_sq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sum_gmHalfDifferenceMultiplicity_sq._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyDecomposition.0.Legendre.Density.GuthMaynard.sum_gmHalfDifferenceMultiplicity_sq._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.energy_sqrt_term_rearrangement._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.energy_sqrt_term_rearrangement._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.energy_sqrt_term_rearrangement._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.energy_sqrt_term_rearrangement._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.energy_sqrt_term_rearrangement._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.energy_sqrt_term_rearrangement._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.energy_sqrt_term_rearrangement._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmCubicS3_prop10_1_native._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmCubicS3_prop10_1_native._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDiagonalGcdThirdMoment_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDiscreteRatioThirdMoment_le_small_add_large._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDiscreteRatioThirdMoment_le_small_add_large._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDiscreteRatioThirdMoment_le_small_add_large._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDiscreteRatioThirdMoment_le_small_add_large._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDiscreteRatioThirdMoment_le_small_add_large._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDiscreteRatioThirdMoment_physical_native._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDyadicIntervalPlus_eq_insert._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDyadicIntervalPlus_eq_insert._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmDyadicIntervalPlus_eq_insert._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmEnergy_prop11_1_native._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmEnergy_prop11_1_native._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmEnergy_prop11_1_native._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmEnergy_prop11_1_native._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmEnergy_prop11_1_native._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmEnergy_prop11_1_native._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmEnergy_prop11_1_native._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmLargeGcdThirdMoment_eq_middle_add_diagonal._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmLargeGcdThirdMoment_eq_middle_add_diagonal._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmLargeGcdThirdMoment_eq_middle_add_diagonal._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.gmLargeGcdThirdMoment_eq_middle_add_diagonal._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.EnergyFinal.0.Legendre.Density.GuthMaynard.sum_Icc_inv_sub_inv_succ._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.GuthMaynard.gmDyadicIntervalPlus.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_affine_mass_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_affine_negative_scale_consumer"
@@ -9006,23 +5456,11 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_energy_s3_sigma_three_quarters_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_energy_sigma_three_quarters_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_gcd_rounding_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_gcd_rounding_consumer._proof_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_refined_s3_singleton_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_refined_s3_singleton_consumer._simp_1_2"
 
 -- Guth–Maynard large values: classical inputs, Section 12, and the closed-sum theorem.
-#print axioms Legendre.Density.GuthMaynard.GuthMaynardLargeValues._proof_1
-#print axioms Legendre.Density.GuthMaynard.GuthMaynardLargeValues._proof_2
-#print axioms Legendre.Density.GuthMaynard.GuthMaynardLargeValues._proof_3
-#print axioms Legendre.Density.GuthMaynard.GuthMaynardLargeValues._proof_4
-#print axioms Legendre.Density.GuthMaynard.GuthMaynardLargeValues._proof_5
 #print axioms Legendre.Density.GuthMaynard.InBaseInterval.eq_1
 #print axioms Legendre.Density.GuthMaynard.IsSeparated.eq_1
-#print axioms Legendre.Density.GuthMaynard.PublishedGuthMaynardLargeValues._proof_1
-#print axioms Legendre.Density.GuthMaynard.PublishedGuthMaynardLargeValues._proof_2
-#print axioms Legendre.Density.GuthMaynard.PublishedGuthMaynardLargeValues._proof_3
-#print axioms Legendre.Density.GuthMaynard.PublishedGuthMaynardLargeValues._proof_4
-#print axioms Legendre.Density.GuthMaynard.PublishedGuthMaynardLargeValues._proof_5
 #print axioms Legendre.Density.GuthMaynard.PublishedGuthMaynardLargeValues.eq_1
 #print axioms Legendre.Density.GuthMaynard.adapter_dyadic_energy_le_length
 #print axioms Legendre.Density.GuthMaynard.adapter_log_factor
@@ -9042,12 +5480,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmProposition3_1_smooth_oneSeparated
 #print axioms Legendre.Density.GuthMaynard.gmProposition3_1_smooth_physical
 #print axioms Legendre.Density.GuthMaynard.gmS2PaperShape.eq_1
-#print axioms Legendre.Density.GuthMaynard.gmS3PhysicalShape._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmS3PhysicalShape._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmS3PhysicalShape._proof_3
-#print axioms Legendre.Density.GuthMaynard.gmS3PhysicalShape._proof_4
-#print axioms Legendre.Density.GuthMaynard.gmS3PhysicalShape._proof_5
-#print axioms Legendre.Density.GuthMaynard.gmS3PhysicalShape._proof_6
 #print axioms Legendre.Density.GuthMaynard.gmS3PhysicalShape.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmS3PhysicalShape_nonneg
 #print axioms Legendre.Density.GuthMaynard.gmScaleSet.eq_1
@@ -9055,9 +5487,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.gmSection12RawShape.eq_1
 #print axioms Legendre.Density.GuthMaynard.gmSection12RawShape_eq_eight
 #print axioms Legendre.Density.GuthMaynard.gmSection12RawShape_nonneg
-#print axioms Legendre.Density.GuthMaynard.gmSection12RootShape._proof_1
-#print axioms Legendre.Density.GuthMaynard.gmSection12RootShape._proof_2
-#print axioms Legendre.Density.GuthMaynard.gmSection12RootShape._proof_3
 #print axioms Legendre.Density.GuthMaynard.gmSection12RootShape_le_physical
 #print axioms Legendre.Density.GuthMaynard.gmSection12_eq12_1_roots
 #print axioms Legendre.Density.GuthMaynard.gmSection12_equation12_1_smooth
@@ -9094,60 +5523,14 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.GuthMaynard.rpow_three_halves_sub_log_ratio
 #print axioms Legendre.Density.GuthMaynard.rpow_three_sub_two_log_ratio
 #print axioms Legendre.Density.GuthMaynard.sourceDirichletPoly_gmCutoffCoeffs
-#print axioms Legendre.Literature.GuthMaynardPublishedLargeValuesBenchmark._proof_1
 #print axioms Legendre.Literature.GuthMaynardPublishedLargeValuesBenchmark.eq_1
 #print axioms Legendre.Literature.layer4_guth_published_large_values_comparator
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.ClassicalAdapter.0.Legendre.Density.GuthMaynard.adapter_dyadic_energy_le_length._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LargeValueAssembly.0.Legendre.Density.GuthMaynard.gm_source_large_values_critical._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LargeValueAssembly.0.Legendre.Density.GuthMaynard.gm_source_scale_bounds._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LargeValueAssembly.0.Legendre.Density.GuthMaynard.gm_source_scale_bounds._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LargeValueAssembly.0.Legendre.Density.GuthMaynard.gm_source_scale_bounds._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.LargeValueAssembly.0.Legendre.Density.GuthMaynard.gm_source_scale_gt_one._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PublishedLargeValues.0.Legendre.Density.GuthMaynard.guthMaynardLargeValues_published_native._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PublishedLargeValues.0.Legendre.Density.GuthMaynard.norm_restrictDyadicCoeffs_le_one"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PublishedLargeValues.0.Legendre.Density.GuthMaynard.restrictDyadicCoeffs.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.PublishedLargeValues.0.Legendre.Density.GuthMaynard.sourceDirichletPoly_restrictDyadicCoeffs"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.exists_dilated_separated_subset._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.exists_dilated_separated_subset._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.exists_dilated_separated_subset._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.exists_dilated_separated_subset._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.exists_dilated_separated_subset._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.exists_dilated_separated_subset._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.exists_dilated_separated_subset._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmCubicDiagonalMain_sub_spectralAverage_bounded._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gmProposition3_1_smooth_fullHeight._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gm_solve_monomial._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gm_solve_monomial._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gm_solve_monomial._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gm_solve_monomial._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gm_solve_monomial._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gm_solve_monomial._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.gm_solve_monomial._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.rpow_log_div_log._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.rpow_log_div_log._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.rpow_log_div_log._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.rpow_log_div_log._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.rpow_log_div_log._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.rpow_log_div_log._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.SmoothAssembly.0.Legendre.Density.GuthMaynard.rpow_log_div_log._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_closed_left_endpoint_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_closed_left_endpoint_consumer._proof_1_1"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_closed_left_endpoint_consumer._simp_1_4"
 
 -- Guth–Maynard central transfer and the uniform zero-density estimates.
-#print axioms Legendre.Density.GuthMaynard.alpha._proof_1
-#print axioms Legendre.Density.GuthMaynard.alpha._proof_2
-#print axioms Legendre.Density.GuthMaynard.alpha._proof_3
-#print axioms Legendre.Density.GuthMaynard.alpha._proof_4
-#print axioms Legendre.Density.GuthMaynard.alpha._proof_5
 #print axioms Legendre.Density.GuthMaynard.alpha_pos
 #print axioms Legendre.Density.GuthMaynard.central_denominators_pos
 #print axioms Legendre.Density.GuthMaynard.denom_pos
@@ -9195,43 +5578,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.layer4_guth_global_30_13_comparator
 #print axioms Legendre.Zeta.guth_maynard_central_density_epsilon
 #print axioms Legendre.Zeta.guth_maynard_density_epsilon
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.first_term_exponent_identity._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.first_term_exponent_identity._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.first_term_exponent_identity._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.first_term_exponent_identity._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.first_term_exponent_identity._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.first_term_exponent_identity._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.first_term_exponent_identity._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.mean_value_exponent_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.mean_value_exponent_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.mean_value_exponent_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.mean_value_exponent_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.mean_value_exponent_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.mean_value_exponent_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.mean_value_exponent_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.second_term_exponent_identity._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.second_term_exponent_identity._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.second_term_exponent_identity._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.second_term_exponent_identity._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.second_term_exponent_identity._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.second_term_exponent_identity._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Exponent.0.Legendre.Density.GuthMaynard.second_term_exponent_identity._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.dyadic_block_subset_powered_support._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.dyadic_block_subset_powered_support._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.dyadic_block_subset_powered_support._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.exists_dyadic_block_and_subset._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.exists_dyadic_block_and_subset._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.exists_dyadic_block_and_subset._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.exists_dyadic_block_and_subset._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.exists_dyadic_block_and_subset._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.exists_dyadic_block_and_subset._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.exists_dyadic_block_and_subset._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.gm_section13_fixed_line_count._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.gm_section13_fixed_line_count._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.gm_section13_fixed_line_count._proof_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.GuthMaynard.Section13Powering.0.Legendre.Density.GuthMaynard.pigeonhole_real_sum"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_central_three_quarters_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gm_central_three_quarters_consumer._simp_1_1"
 
 -- Sharp critical-line fourth moment and its independent consumers.
 #print axioms Legendre.Density.GammaBounds.gammaReal_small_shift_signed
@@ -9261,12 +5609,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_fourth_moment_log_four
 #print axioms Legendre.Zeta.zeta_fourth_moment_shell_log_four
 #print axioms Legendre.Zeta.zeta_fourth_moment_symmetric_log_four
-#audit_private_axioms "_private.Legendre.Layer4.XiMellinRemainder.0.Legendre.Zeta.xiPoleRemainder_small._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.XiMellinRemainder.0.Legendre.Zeta.xiPoleRemainder_small._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.XiPartialMean.0.Legendre.Zeta.xiFiniteSquare_partial_le_head_tail._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.XiSharpHeadMean.0.Legendre.Zeta.xiGaussianPole_div_cpow._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.XiSharpHeadMean.0.Legendre.Zeta.xiGaussianPole_div_cpow._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.XiSharpHeadMean.0.Legendre.Zeta.xiGaussianPole_polynomial_integral._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_gaussian_pole_width_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_sharp_fourth_moment_height_two_consumer"
 
@@ -9288,32 +5630,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.separated_high_shell_density_of_polynomial
 #print axioms Legendre.Density.Moment.sum_dyadic_prefix_range
 #print axioms Legendre.Density.Moment.sum_range_abel
-#print axioms Legendre.Literature.InghamShellLogFiveBenchmark._proof_1
 #print axioms Legendre.Literature.layer4_ingham_shell_log_five_comparator
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_horizontal_twist._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_prefix_sample_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_prefix_sample_bound._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_prefix_sample_bound._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_variable_line_samples._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_variable_line_samples._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_variable_line_samples._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_variable_line_samples._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_variable_line_samples._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_variable_line_samples._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_variable_line_samples._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.dyadic_variable_line_samples._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.norm_abel_dyadic_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.norm_abel_dyadic_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.norm_abel_dyadic_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.norm_abel_dyadic_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.norm_abel_dyadic_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.norm_abel_dyadic_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.norm_abel_dyadic_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.sum_dyadic_prefix_range._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.sum_dyadic_prefix_range._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.sum_dyadic_prefix_range._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DyadicVariableSampling.0.Legendre.Density.Moment.sum_dyadic_prefix_range._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.SeparatedShellDensity.0.Legendre.Density.Moment.four_logs_le_of_le._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_dyadic_variable_one_term_consumer"
 
 -- Cumulative logarithmic Ingham bounds.
@@ -9333,7 +5650,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.ingham_density_log_bound_of_samples
 #print axioms Legendre.Zeta.ingham_density_log_seven
 #print axioms Legendre.Zeta.ingham_density_log_six_away_one
-#audit_private_axioms "_private.Legendre.Layer4.NearCriticalDensity.0.Legendre.Density.Moment.log_nat_pow_unit._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_log_seven_critical_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_log_six_three_quarters_consumer"
 
@@ -9355,22 +5671,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.ingham_density_log_five_away_one
 #print axioms Legendre.Zeta.ingham_density_log_five_up_to_three_quarters
 #print axioms Legendre.Zeta.zeroDensityCount_le_of_high_separated_count
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_exponent_defect_relation._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_exponent_defect_relation._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_exponent_defect_relation._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_exponent_defect_relation._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_exponent_defect_relation._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_exponent_defect_relation._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_exponent_defect_relation._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_polynomial_endpoint_powers._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_polynomial_endpoint_powers._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_polynomial_endpoint_powers._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_polynomial_endpoint_powers._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_polynomial_endpoint_powers._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_polynomial_endpoint_powers._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DensityBalance.0.Legendre.Density.Moment.balanced_polynomial_endpoint_powers._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDyadicCover.0.Legendre.Density.Moment.detector_dyadic_cover_support._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorDyadicCover.0.Legendre.Density.Moment.detector_dyadic_cover_support._proof_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_log_five_seven_eighths_consumer"
 
 -- Sharp weighted fourth moment and inner-strip Ingham density.
@@ -9393,7 +5693,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.layer4_ingham_integral_gap_comparator
 #print axioms Legendre.Literature.layer4_sharp_weighted_fourth_moment_comparator
 #print axioms Legendre.Zeta.ingham_density_log_four_middle
-#audit_private_axioms "_private.Legendre.Layer4.IntegralAlternative.0.Legendre.Density.Moment.integral_alternative_count_of_input._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_log_four_four_fifths_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_sharp_weighted_fourth_moment_height_two_consumer"
 
@@ -9413,16 +5712,9 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.sum_zeta_multiplicity_le_mollified_circle
 #print axioms Legendre.Zeta.sum_zeta_multiplicity_le_mollified_circle_near_one_center
 #print axioms Legendre.Zeta.sum_zeta_multiplicity_le_mollified_circle_of_center_bound
-#audit_private_axioms "_private.Legendre.Layer4.JensenCircleMean.0.Legendre.Zeta.sum_divisor_le_circle_log_norm._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaJensen.0.Legendre.Density.Detector.finiteSeries_analyticAt._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaJensen.0.Legendre.Density.Detector.norm_mollifiedError_le_re_four._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaJensen.0.Legendre.Density.Detector.norm_mollifiedError_le_right_half_plane._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaJensen.0.Legendre.Density.Detector.norm_mollifiedError_le_right_half_plane._proof_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_mollified_jensen_disk_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_mollified_jensen_disk_consumer._simp_1_1"
 
 -- Height-integrated mollified Jensen bounds.
-#print axioms Legendre.Literature.MollifiedVerticalDensityBenchmark._proof_1
 #print axioms Legendre.Literature.layer4_mollified_vertical_density_comparator
 #print axioms Legendre.Zeta.integral_mollified_circleAverage_le_vertical
 #print axioms Legendre.Zeta.sum_zeta_multiplicity_le_mollified_circle_with_center_error
@@ -9431,19 +5723,13 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_mollified_vertical_density_consumer"
 
 -- Dyadic mollified moments and the explicit shrinking Ingham strip.
-#print axioms Legendre.Density.Detector.detectorDyadicBlockMeanBound._proof_1
-#print axioms Legendre.Density.Detector.detectorDyadicBlockMeanBound._proof_2
 #print axioms Legendre.Density.Detector.detectorDyadicMeanBound_sqrt_weights
 #print axioms Legendre.Density.Detector.integral_detectorPolynomial_norm_sq_le_dyadic
 #print axioms Legendre.Density.Detector.integral_mollifiedError_norm_sq_le_detector_and_remainder
 #print axioms Legendre.Density.Detector.integral_mollifiedError_norm_sq_le_dyadic
 #print axioms Legendre.Density.Detector.integral_mollifiedError_norm_sq_le_finite_energy
-#print axioms Legendre.Density.Detector.mollifiedEulerErrorBound._proof_1
 #print axioms Legendre.Density.Detector.norm_mollifiedError_sub_detectorPolynomial_le
 #print axioms Legendre.Density.Moment.three_fifths_defect_le_balanced_sub_huxley_book
-#print axioms Legendre.Literature.InghamShrinkingStripBenchmark._proof_1
-#print axioms Legendre.Literature.InghamShrinkingStripBenchmark._proof_2
-#print axioms Legendre.Literature.InghamShrinkingStripBenchmark._proof_3
 #print axioms Legendre.Literature.layer4_ingham_shrinking_strip_comparator
 #print axioms Legendre.Literature.layer4_mollified_dyadic_density_comparator
 #print axioms Legendre.Literature.layer4_mollified_finite_energy_density_comparator
@@ -9456,17 +5742,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeroDensityCount_le_mollified_vertical_center_moment
 #print axioms Legendre.Zeta.zeroDensityCount_le_mollified_vertical_min_center_offset
 #print axioms Legendre.Zeta.zeroDensityCount_le_mollified_vertical_near_one_offset
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaDyadic.0.Legendre.Density.Detector.integral_detectorPolynomial_norm_sq_le_dyadic._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaDyadic.0.Legendre.Density.Detector.integral_detectorPolynomial_norm_sq_le_dyadic._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaDyadic.0.Legendre.Density.Detector.integral_detectorPolynomial_norm_sq_le_dyadic._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaDyadic.0.Legendre.Density.Detector.integral_detectorPolynomial_norm_sq_le_dyadic._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaDyadic.0.Legendre.Density.Detector.integral_detectorPolynomial_norm_sq_le_dyadic._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaDyadic.0.Legendre.Density.Detector.integral_detectorPolynomial_norm_sq_le_dyadic._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaDyadic.0.Legendre.Density.Detector.integral_detectorPolynomial_norm_sq_le_dyadic._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaMeanSquare.0.Legendre.Density.Detector.norm_finiteSeries_moebius_le_rpow_sum"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaVertical.0.Legendre.Zeta.zeroDensityCount_le_of_multiplicity_sweep._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaVertical.0.Legendre.Zeta.zeroDensityCount_le_of_multiplicity_sweep._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaVertical.0.Legendre.Zeta.zeroDensityCount_le_of_multiplicity_sweep._simp_1_3"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_mollified_finite_energy_density_consumer"
 
 -- Index-weighted Dirichlet means and compact mollified moments.
@@ -9476,7 +5752,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.integral_detectorTail_norm_sq_le_weighted
 #print axioms Legendre.Density.Detector.Smooth.mollifiedError_eq_smoothed_terms
 #print axioms Legendre.Density.Detector.integral_mollifiedError_norm_sq_le_weighted_energy
-#print axioms Legendre.Density.Detector.mollifiedWeightedEnergyBound._proof_1
 #print axioms Legendre.Density.Detector.mollifierSquareCoefficient.eq_1
 #print axioms Legendre.Density.Detector.mollifier_sq_eq_finiteSeries
 #print axioms Legendre.Density.Moment.critical_mollifier_fourth_moment
@@ -9492,53 +5767,13 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.layer4_mollified_weighted_density_comparator
 #print axioms Legendre.Literature.layer4_smoothed_tail_local_moment_comparator
 #print axioms Legendre.Zeta.zeroDensityCount_le_mollified_weighted_energy
-#audit_private_axioms "_private.Legendre.Layer4.DetectorRectangle.0.Legendre.Density.Detector.Smooth.detector_rectangle_with_both_poles._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorRectangle.0.Legendre.Density.Detector.Smooth.detector_rectangle_with_both_poles._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorRectangle.0.Legendre.Density.Detector.Smooth.detector_rectangle_with_both_poles._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorRectangle.0.Legendre.Density.Detector.Smooth.detector_rectangle_with_both_poles._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorRectangle.0.Legendre.Density.Detector.Smooth.detector_rectangle_with_both_poles._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorRectangle.0.Legendre.Density.Detector.Smooth.detector_rectangle_with_both_poles._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorRectangle.0.Legendre.Density.Detector.Smooth.detector_rectangle_with_both_poles._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorRectangle.0.Legendre.Density.Detector.Smooth.detector_rectangle_with_both_poles._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.gaussianTime._proof_1"
 #audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.gaussianTime.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integrable_gaussianTime"
 #audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_phase"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_phase._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_phase._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_phase._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_phase._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_phase._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_phase._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_phase._simp_1_8"
 #audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_gaussianTime_subsetPolynomial_le_kernel"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.integral_subsetPolynomial_norm_sq_high_weighted._simp_1_9"
 #audit_private_axioms "_private.Legendre.Layer4.DirichletMeanValueWeighted.0.Legendre.Density.Moment.log_succ_gap_bounds"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaSmoothed.0.Legendre.Density.Detector.Smooth.integral_detectorTail_norm_sq_le_weighted._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaSmoothed.0.Legendre.Density.Detector.Smooth.integral_detectorTail_norm_sq_le_weighted._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaSmoothed.0.Legendre.Density.Detector.Smooth.integral_detectorTail_norm_sq_le_weighted._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaSmoothed.0.Legendre.Density.Detector.Smooth.integral_detectorTail_norm_sq_le_weighted._simp_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Detector.mollifierSquareCoefficient_support"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Detector.mollifierSquareCoefficient_support._proof_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Detector.norm_mollifierSquareCoefficient_le"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.critical_mollifier_fourth_moment._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.critical_mollifier_fourth_moment._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.critical_mollifier_fourth_moment._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.critical_mollifier_fourth_moment._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.critical_mollifier_fourth_moment._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.critical_mollifier_fourth_moment._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.critical_mollifier_fourth_moment._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.weighted_criticalProduct_second_moment._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifierFourthMoment.0.Legendre.Density.Moment.weighted_criticalProduct_second_moment._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_weighted_smoothed_empty_tail_consumer"
 
 -- Critical convolution and the actual smoothed shell second moment.
@@ -9558,7 +5793,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.Smooth.detector_right_bound_wide
 #print axioms Legendre.Density.Detector.Smooth.detector_right_integrable_wide
 #print axioms Legendre.Density.Detector.Smooth.mollifiedError_eq_smoothed_terms_wide
-#print axioms Legendre.Density.Detector.Smooth.smoothedMollifiedMomentBound._proof_1
 #print axioms Legendre.Density.Detector.Smooth.smoothed_mollifiedError_shell_second_moment
 #print axioms Legendre.Density.Detector.Smooth.zeta_strip_away_bound_wide
 #print axioms Legendre.Density.Moment.criticalMass_second_moment
@@ -9572,41 +5806,9 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.CriticalConvolution.0.Legendre.Density.Moment.criticalWeight_mass_pos"
 #audit_private_axioms "_private.Legendre.Layer4.CriticalConvolution.0.Legendre.Density.Moment.criticalWeight_shift_le_height"
 #audit_private_axioms "_private.Legendre.Layer4.CriticalConvolution.0.Legendre.Density.Moment.integral_criticalWeight_strip_le_height"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorHorizontal.0.Legendre.Density.Detector.Smooth.detector_high_bound_wide._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorHorizontal.0.Legendre.Density.Detector.Smooth.detector_high_bound_wide._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorHorizontal.0.Legendre.Density.Detector.Smooth.detector_high_bound_wide._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorHorizontal.0.Legendre.Density.Detector.Smooth.detector_high_bound_wide._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorHorizontal.0.Legendre.Density.Detector.Smooth.detector_high_bound_wide._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorHorizontal.0.Legendre.Density.Detector.Smooth.detector_high_bound_wide._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorHorizontal.0.Legendre.Density.Detector.Smooth.detector_high_bound_wide._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorShift.0.Legendre.Density.Detector.Smooth.detectorMean_eq_both_residues_wide._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorShift.0.Legendre.Density.Detector.Smooth.detectorMean_eq_both_residues_wide._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorShift.0.Legendre.Density.Detector.Smooth.detectorMean_eq_both_residues_wide._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorShift.0.Legendre.Density.Detector.Smooth.detectorMean_eq_both_residues_wide._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorShift.0.Legendre.Density.Detector.Smooth.detectorMean_eq_both_residues_wide._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorShift.0.Legendre.Density.Detector.Smooth.detectorMean_eq_both_residues_wide._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorShift.0.Legendre.Density.Detector.Smooth.detectorMean_eq_both_residues_wide._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.DetectorShift.0.Legendre.Density.Detector.Smooth.detectorMean_eq_both_residues_wide._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.smoothed_mollifiedError_shell_ingham_power._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.smoothed_mollifiedError_shell_ingham_power._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.smoothed_mollifiedError_shell_ingham_power._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.smoothed_mollifiedError_shell_ingham_power._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.smoothed_mollifiedError_shell_ingham_power._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.smoothed_mollifiedError_shell_ingham_power._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.smoothed_mollifiedError_shell_ingham_power._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.three_halves_moment_bound"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaBalancedMoment.0.Legendre.Density.Moment.three_halves_moment_bound._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaSmoothedMoment.0.Legendre.Density.Detector.Smooth.detectorWeight_head_error_le"
 #audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaSmoothedMoment.0.Legendre.Density.Detector.Smooth.stronglyMeasurable_criticalIntegral_vertical"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._simp_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._simp_1_12"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.smoothed_tail_index_energy_le._simp_1_9"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_smoothed_mollified_right_endpoint_consumer"
 
 -- Cayley density increments and the uniform fifth-log Ingham bound.
@@ -9636,46 +5838,11 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.sum_zeta_multiplicity_le_of_height_window_bound
 #print axioms Legendre.Zeta.zeroDensityCount_le_cayley_vertical
 #print axioms Legendre.Zeta.zeroDensityCount_le_of_multiplicity_sweep
-#audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.ingham_density_log_five_increment._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.ingham_density_log_five_increment._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.ingham_density_log_five_increment._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.ingham_density_log_five_increment._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.ingham_density_log_five_increment._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.ingham_density_log_five_increment._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.ingham_density_log_five_increment._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.log_one_add_le_two_sqrt"
 #audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.two_thirds_double_le"
 #audit_private_axioms "_private.Legendre.Layer4.InghamCayleyDensity.0.Legendre.Zeta.two_thirds_window_padding"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.sum_zeta_multiplicity_le_cayley_circle._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.sum_zeta_multiplicity_le_cayley_circle._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.sum_zeta_multiplicity_le_cayley_circle._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.sum_zeta_multiplicity_le_cayley_circle._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.sum_zeta_multiplicity_le_cayley_circle._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.sum_zeta_multiplicity_le_cayley_circle._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.sum_zeta_multiplicity_le_cayley_circle._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.sum_zeta_multiplicity_le_cayley_circle._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.zeroDensityCount_le_cayley_vertical._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.zeroDensityCount_le_cayley_vertical._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.zeroDensityCount_le_cayley_vertical._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.zeroDensityCount_le_cayley_vertical._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.zeroDensityCount_le_cayley_vertical._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.zeroDensityCount_le_cayley_vertical._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.zeroDensityCount_le_cayley_vertical._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaCayley.0.Legendre.Zeta.zeroDensityCount_le_cayley_vertical._simp_1_8"
 #audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaJensen.0.Legendre.Density.Detector.log_norm_one_sub_sq_le"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_second_moment._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_second_moment._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_second_moment._proof_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_tendsto"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_tendsto._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_tendsto._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_tendsto._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_tendsto._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_tendsto._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_tendsto._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaRightMoment.0.Legendre.Density.Moment.mollifiedError_right_tendsto._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.MollifiedZetaSmoothedMoment.0.Legendre.Density.Detector.Smooth.smoothed_mollifiedError_window_second_moment._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.SmoothedDivisorMoment.0.Legendre.Density.Moment.uniform_divisor_square_tail._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_two_thirds_right_half_plane_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_uniform_log_five_ingham_endpoints_consumer"
 
@@ -9686,59 +5853,10 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.layer4_zeta_weyl_comparator
 #print axioms Legendre.Zeta.riemannZeta_critical_weyl_bound
 #print axioms Legendre.Zeta.riemannZeta_critical_weyl_epsilon
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_block_weighted_weyl_two_thirds._simp_1_9"
 #audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_prefix_weyl_two_thirds_sq"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_prefix_weyl_two_thirds_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_prefix_weyl_two_thirds_sq._proof_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_shift_correlation_lag"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_shift_correlation_lag._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.CriticalWeylBlocks.0.Legendre.Density.Oscillation.logarithmic_shift_correlation_lag._proof_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.averaged_columns_row_bound"
 #audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._proof_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._proof_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._proof_1_12"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.sum_lag_inverse_sqrt_le._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_12"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_13"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_14"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._proof_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._simp_1_15"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._simp_1_16"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._simp_1_17"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._simp_1_18"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._simp_1_19"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._simp_1_20"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.InverseSqrtDifferencing.0.Legendre.Density.Oscillation.Tools.van_der_corput_nat_interval_inverse_sqrt._simp_1_21"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeyl.0.Legendre.Density.Oscillation.critical_block_weyl_through_square._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeyl.0.Legendre.Zeta.riemannZeta_critical_weyl_bound._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeyl.0.Legendre.Zeta.zeta_critical_finite_euler_square_error._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_weyl_maximum_block_endpoint_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_weyl_two_signed_endpoints_consumer"
 
@@ -9752,23 +5870,13 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.riemannZeta_weyl_strip
 #audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.gamma_norm_nonzero_of_nonnegative"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.gamma_norm_ratio_on_strip"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.gamma_norm_ratio_on_strip._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.gamma_real_factor_ratio_left"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.riemannZeta_weyl_left"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.riemannZeta_weyl_left._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.riemannZeta_weyl_left._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.riemannZeta_weyl_left._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.riemannZeta_weyl_left._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.riemannZeta_weyl_left._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.riemannZeta_weyl_left._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylReflection.0.Legendre.Zeta.riemannZeta_weyl_left._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaWeylStrip.0.Legendre.Zeta.cubic_gaussian_le"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaWeylStrip.0.Legendre.Zeta.gaussian_localize_weyl_weight"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaWeylStrip.0.Legendre.Zeta.norm_poleRemovedZeta_localized"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaWeylStrip.0.Legendre.Zeta.norm_poleRemovedZeta_strip"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaWeylStrip.0.Legendre.Zeta.riemannZeta_one_line_log_bound._proof_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_weyl_closed_strip_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_weyl_closed_strip_consumer._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_weyl_first_derivative_consumer"
 
 -- Harmonic diagonal, linear Euler cutoff, and the Hardy--Littlewood second moment.
@@ -9786,24 +5894,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_second_moment_tendsto_one
 #audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_critical_hilbertPhaseSum_le"
 #audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.ordered_log_kernel_comparison._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.sum_inv_sqrt_Icc_le._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.sum_inv_sqrt_Icc_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.sum_inv_sqrt_Icc_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.Exponential.WeightedLogBlocks.0.Legendre.Density.Oscillation.critical_block_first_derivative._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaLinearEuler.0.Legendre.Zeta.exists_dyadic_euler_cutoff"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaLinearEuler.0.Legendre.Zeta.sum_sqrt_dyadic_cutoffs"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaLinearEuler.0.Legendre.Zeta.zeta_critical_finite_euler_linear_error._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaLinearEuler.0.Legendre.Zeta.zeta_critical_finite_euler_linear_error._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Density.Moment.continuous_critical_euler_sum._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Density.Moment.integral_Icc_le_sqrt_length_mul_sqrt_square._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Density.Moment.integral_Icc_le_sqrt_length_mul_sqrt_square._simp_1_2"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_linear_euler_cutoff_endpoints_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_second_moment_eventually_ge_consumer"
 
@@ -9813,8 +5905,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.eulerBernoulliCoefficient.eq_1
 #print axioms Legendre.Zeta.eulerBernoulliCoefficient_summable_norm
 #print axioms Legendre.Zeta.eulerBernoulliCoefficient_zero
-#print axioms Legendre.Zeta.eulerBernoulliScale._proof_1
-#print axioms Legendre.Zeta.eulerFourierMode._proof_1
 #print axioms Legendre.Zeta.eulerFourierMode.eq_1
 #print axioms Legendre.Zeta.eulerFourierMode_hasDerivAt
 #print axioms Legendre.Zeta.hasSum_eulerBernoulli
@@ -9826,40 +5916,7 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_second_moment_linear_error
 #audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.eulerFourierMode_eq_fourier"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.eulerFourierMode_fract"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.hasSum_eulerBernoulli._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.hasSum_eulerBernoulli._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.hasSum_eulerBernoulli._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.hasSum_eulerBernoulli._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.hasSum_eulerBernoulli._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.hasSum_eulerBernoulli._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.hasSum_eulerBernoulli._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerBernoulli.0.Legendre.Zeta.hasSum_eulerBernoulli._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerFourierMode.0.Legendre.Zeta.norm_integral_eulerFourierMode_cpow_le._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerSharpTail.0.Legendre.Zeta.norm_riemannZeta_sub_finite_euler_le_cutoff_power._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerSharpTail.0.Legendre.Zeta.norm_riemannZeta_sub_finite_euler_le_cutoff_power._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerSharpTail.0.Legendre.Zeta.norm_riemannZeta_sub_finite_euler_le_cutoff_power._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerSharpTail.0.Legendre.Zeta.norm_riemannZeta_sub_finite_euler_le_cutoff_power._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerSharpTail.0.Legendre.Zeta.norm_riemannZeta_sub_finite_euler_le_cutoff_power._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerSharpTail.0.Legendre.Zeta.norm_riemannZeta_sub_finite_euler_le_cutoff_power._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerSharpTail.0.Legendre.Zeta.norm_riemannZeta_sub_finite_euler_le_cutoff_power._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaEulerSharpTail.0.Legendre.Zeta.norm_riemannZeta_sub_finite_euler_le_cutoff_power._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.critical_euler_error_on_long_window"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.zeta_second_moment_linear_error._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.zeta_second_moment_tendsto_one._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.zeta_second_moment_tendsto_one._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.zeta_second_moment_tendsto_one._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.zeta_second_moment_tendsto_one._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.zeta_second_moment_tendsto_one._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.zeta_second_moment_tendsto_one._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaSecondMoment.0.Legendre.Zeta.zeta_second_moment_tendsto_one._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_finite_euler_unit_cutoff_consumer"
 
 -- Critical-line fourth moment lower bound, divisor energy and weighted pairing.
@@ -9871,13 +5928,11 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Detector.truncatedZetaSquare_support
 #print axioms Legendre.Density.Moment.continuous_fourthMomentWeight
 #print axioms Legendre.Density.Moment.coprime_harmonic_pairs_lower
-#print axioms Legendre.Density.Moment.criticalDivisorCoefficient._proof_1
 #print axioms Legendre.Density.Moment.criticalDivisorCoefficient.eq_1
 #print axioms Legendre.Density.Moment.divisor_square_harmonic_fourth_lower
 #print axioms Legendre.Density.Moment.divisor_square_harmonic_log_four_lower
 #print axioms Legendre.Density.Moment.fourthMomentKernel.eq_1
 #print axioms Legendre.Density.Moment.fourthMomentKernel_zero
-#print axioms Legendre.Density.Moment.fourthMomentWeight._proof_1
 #print axioms Legendre.Density.Moment.fourthMomentWeight.eq_1
 #print axioms Legendre.Density.Moment.fourthMomentWeight_le_one
 #print axioms Legendre.Density.Moment.fourthMomentWeight_nonneg
@@ -9889,7 +5944,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.subsetPolynomial.eq_1
 #print axioms Legendre.Density.Moment.sum_norm_criticalDivisorCoefficient_le
 #print axioms Legendre.Density.sum_inv_sqrt_Icc_le
-#print axioms Legendre.Literature.InghamFourthMomentMainTerm._proof_1
 #print axioms Legendre.Literature.layer4_fourth_moment_order_comparator
 #print axioms Legendre.Zeta.critical_euler_error_on_dyadic_window
 #print axioms Legendre.Zeta.norm_critical_euler_error_le
@@ -9897,43 +5951,16 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_fourth_moment_log_four_lower
 #print axioms Legendre.Zeta.zeta_fourth_moment_log_four_lower_dyadic
 #print axioms Legendre.Zeta.zeta_fourth_moment_order
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.CoprimeHarmonic.0.Legendre.Density.Moment.coprime_harmonic_pairs_lower._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.CoprimeHarmonic.0.Legendre.Density.Moment.coprime_harmonic_pairs_lower._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.CoprimeHarmonic.0.Legendre.Density.Moment.coprime_harmonic_pairs_lower._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.CoprimeHarmonic.0.Legendre.Density.Moment.coprime_harmonic_pairs_lower._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.CoprimeHarmonic.0.Legendre.Density.Moment.coprime_harmonic_pairs_lower._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.CoprimeHarmonic.0.Legendre.Density.Moment.sum_inv_square_from_two_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.CoprimeHarmonic.0.Legendre.Density.Moment.sum_inv_square_from_two_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorEnergyLower.0.Legendre.Density.Moment.divisor_square_harmonic_fourth_lower._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentKernel.0.Legendre.Density.Moment.abs_weightSecond_le"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentKernel.0.Legendre.Density.Moment.weightFirst._proof_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentKernel.0.Legendre.Density.Moment.weightFirst.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentKernel.0.Legendre.Density.Moment.weightFirst_hasDerivAt"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentKernel.0.Legendre.Density.Moment.weightSecond._proof_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentKernel.0.Legendre.Density.Moment.weightSecond.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentKernel.0.Legendre.Density.Moment.weight_hasDerivAt"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentKernel.0.Legendre.Density.Moment.weightedPhase_integration_by_parts"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentPairing.0.Legendre.Density.Moment.log_gap_of_small_index"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentPairing.0.Legendre.Density.Moment.log_gap_of_small_index._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentPairing.0.Legendre.Density.Moment.log_gap_of_small_index._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentPairing.0.Legendre.Density.Moment.norm_weighted_polynomial_pairing_sub_diagonal_le._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentPairing.0.Legendre.Density.Moment.weighted_polynomial_pairing_eq"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentTestPolynomial.0.Legendre.Density.Moment.integral_scaled_criticalDivisorPolynomial_norm_sq_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentTestPolynomial.0.Legendre.Density.Moment.integral_scaled_criticalDivisorPolynomial_norm_sq_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentTestPolynomial.0.Legendre.Density.Moment.integral_scaled_criticalDivisorPolynomial_norm_sq_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentTestPolynomial.0.Legendre.Density.Moment.integral_scaled_criticalDivisorPolynomial_norm_sq_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentTestPolynomial.0.Legendre.Density.Moment.integral_scaled_criticalDivisorPolynomial_norm_sq_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentTestPolynomial.0.Legendre.Density.Moment.integral_scaled_criticalDivisorPolynomial_norm_sq_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentTestPolynomial.0.Legendre.Density.Moment.integral_scaled_criticalDivisorPolynomial_norm_sq_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentTestPolynomial.0.Legendre.Density.Moment.norm_weighted_euler_square_sub_divisor_diagonal_le._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.TruncatedZetaSquare.0.Legendre.Density.Detector.eulerHalfCoefficient_eq_real"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.TruncatedZetaSquare.0.Legendre.Density.Detector.euler_sum_sq_eq_finiteSeries._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.TruncatedZetaSquare.0.Legendre.Density.Detector.truncatedZetaSquare_apply._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.TruncatedZetaSquare.0.Legendre.Density.Detector.truncatedZetaSquare_apply._proof_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentLower.0.Legendre.Zeta.norm_weighted_pairing_sq_le"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentLower.0.Legendre.Zeta.norm_weighted_pairing_sq_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentLower.0.Legendre.Zeta.norm_weighted_pairing_sq_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentLower.0.Legendre.Zeta.norm_weighted_pairing_sq_le._simp_1_3"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_cubic_scale_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_divisor_energy_consumer"
 
@@ -9952,73 +5979,33 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.harmonicFactorTuples_eq_zeta_pow
 #print axioms Legendre.Density.Moment.harmonicFactorTuples_four_eq_square_sum
 #print axioms Legendre.Density.Moment.isMultiplicative_positiveSquareIndicator
-#print axioms Legendre.Density.Moment.positiveSquareIndicator._proof_1
 #print axioms Legendre.Density.Moment.positiveSquareIndicator_apply
 #print axioms Legendre.Density.Moment.sum_Icc_floor_sub_integral_le
 #print axioms Legendre.Density.Moment.sum_harmonic_convolution
 #print axioms Legendre.Density.Moment.sum_inv_square_from_two_le
 #print axioms Legendre.Density.Moment.zeta_pow_four_eq_divisorCountSquare_mul_positiveSquareIndicator
 #print axioms Legendre.Literature.layer4_harmonic_divisor_square_main_term_comparator
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.isSquare_mul_iff_of_coprime"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.isSquare_mul_iff_of_coprime._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.positiveSquareIndicator_prime_pow"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.sum_range_cast_add_one"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.sum_range_consecutive_product"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.sum_range_even_squares"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.sum_range_even_squares._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.sum_range_even_squares._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.zeta_pow_four_eq_divisorCountSquare_mul_positiveSquareIndicator._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareEuler.0.Legendre.Density.Moment.zeta_pow_two_apply"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareRecurrence.0.Legendre.Density.Moment.harmonicFactorTuples_four_eq_square_sum._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.abs_square_scaled_log_four_sub_basel_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.abs_square_scaled_log_four_sub_basel_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.abs_square_scaled_log_four_sub_basel_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.abs_square_scaled_log_four_sub_basel_le._simp_1_4"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicFactorTuples.0.Legendre.Density.Moment.harmonicFactorTuples.match_1.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicFactorTuples.0.Legendre.Density.Moment.harmonicFactorTuples.match_1.eq_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicFactorTuples.0.Legendre.Density.Moment.log_sum_scaled_error"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicFactorTuples.0.Legendre.Density.Moment.log_sum_scaled_error._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicFactorTuples.0.Legendre.Density.Moment.sum_inv_floor_le"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.integral_inverse_mul_log_div_pow"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.integral_inverse_mul_log_div_pow._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.integral_inverse_mul_log_div_pow._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.integral_inverse_mul_log_div_pow._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.integral_inverse_mul_log_div_pow._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.integral_inverse_mul_log_div_pow._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.integral_inverse_mul_log_div_pow._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.integral_inverse_mul_log_div_pow._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_eq_first_add_sum_Ico_succ._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_floor_sub_integral_le._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_floor_sub_integral_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_floor_sub_integral_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicLogIntegral.0.Legendre.Density.Moment.sum_Icc_floor_sub_integral_le._simp_1_4"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.harmonicDivisorSquare.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_harmonic_divisor_square_fractional_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_harmonic_divisor_square_integer_limit_consumer"
 
 -- Signed contour shift and short divisor-polynomial mean square.
 #print axioms Legendre.Density.GammaBounds.gammaSquareGaussianWeight_signed_bound
-#print axioms Legendre.Literature.XiShortDivisorApproximation._proof_1
-#print axioms Legendre.Literature.XiShortDivisorApproximation._proof_2
 #print axioms Legendre.Literature.layer4_xi_short_divisor_polynomial_comparator
 #print axioms Legendre.Zeta.gaussian_strip_rectangle_limit
 #print axioms Legendre.Zeta.gaussian_strip_vertical_sub_residue
-#print axioms Legendre.Zeta.xiCriticalEnergy._proof_1
 #print axioms Legendre.Zeta.xiCriticalPolynomial.eq_1
 #print axioms Legendre.Zeta.xiFiniteSquare_head_subset_mean
 #print axioms Legendre.Zeta.xiFiniteSquare_left_error_mean
@@ -10029,23 +6016,11 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.xiSquareKernelWeight_analytic
 #print axioms Legendre.Zeta.xiSquareKernelWeight_signed_bound
 #print axioms Legendre.Zeta.xiSquareKernelWeight_zero
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.GaussianStripResidue.0.Legendre.Zeta.gaussian_strip_vertical_sub_residue._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFiniteLeftExpansion.0.Legendre.Zeta.finiteMellin_norm_left"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFiniteLeftMean.0.Legendre.Zeta.xiMellinKernel_left_shell"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_finite_head_middle._simp_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xi_norm_add_add_sq_le"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSignedKernel.0.Legendre.Zeta.xi_shift_polynomial_bound_signed"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSignedKernel.0.Legendre.Zeta.xi_shift_polynomial_bound_signed._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Density.Moment.subsetPolynomial.eq_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_singleton_residue_mean_consumer"
 
@@ -10055,7 +6030,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.norm_integral_unit_phase_le
 #print axioms Legendre.Literature.layer4_ingham_fourth_moment_main_term_comparator
 #print axioms Legendre.Zeta.continuous_xiReflectedPolynomial
-#print axioms Legendre.Zeta.fourthMomentContourCutoff._proof_1
 #print axioms Legendre.Zeta.fourthMomentContourCutoff_log_ratio
 #print axioms Legendre.Zeta.fourthMomentContourCutoff_tendsto
 #print axioms Legendre.Zeta.fourthMomentCutoffs_eventually
@@ -10076,82 +6050,26 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error
 #print axioms Legendre.Zeta.xiCriticalEnergy_Icc
 #print axioms Legendre.Zeta.xiCriticalEnergy_Ioc
-#print axioms Legendre.Zeta.xiCriticalFrequency._proof_1
 #print axioms Legendre.Zeta.xiCriticalFrequency.eq_1
 #print axioms Legendre.Zeta.xiCriticalFrequency_contDiff
 #print axioms Legendre.Zeta.xiCriticalFrequency_lower
 #print axioms Legendre.Zeta.xiCriticalFrequency_monotone
-#print axioms Legendre.Zeta.xiCriticalPhase._proof_1
 #print axioms Legendre.Zeta.xiCriticalPhase_hasDerivAt
 #print axioms Legendre.Zeta.xiReflectedPolynomial.eq_1
 #print axioms Legendre.Zeta.xiSquareNormalizer.eq_1
 #print axioms Legendre.Zeta.zeta_fourth_moment_ingham_limit
 #print axioms Legendre.Zeta.zeta_fourth_moment_shell_tendsto
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DyadicMomentLimit.0.Legendre.Density.Moment.tendsto_integral_fourth_log_of_shell._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DyadicMomentLimit.0.Legendre.Density.Moment.tendsto_integral_fourth_log_of_shell._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DyadicMomentLimit.0.Legendre.Density.Moment.tendsto_integral_fourth_log_of_shell._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DyadicMomentLimit.0.Legendre.Density.Moment.tendsto_integral_fourth_log_of_shell._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DyadicMomentLimit.0.Legendre.Density.Moment.tendsto_integral_fourth_log_of_shell._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DyadicMomentLimit.0.Legendre.Density.Moment.tendsto_integral_fourth_log_of_shell._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DyadicMomentLimit.0.Legendre.Density.Moment.tendsto_integral_fourth_log_of_shell._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DyadicMomentLimit.0.Legendre.Density.Moment.tendsto_log_const_mul_div_log"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentCutoffs.0.Legendre.Zeta.tendsto_log_rescaled_cutoff"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.FourthMomentCutoffs.0.Legendre.Zeta.tendsto_real_div_log_atTop"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.MeanSquareComparison.0.Legendre.Density.Moment.abs_div_integral_norm_sq_sub_le_of_mean._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.MeanSquareComparison.0.Legendre.Density.Moment.abs_div_integral_norm_sq_sub_le_of_mean._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.UnitPhaseIntegral.0.Legendre.Density.norm_integral_unit_phase_le._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.realPhase_add_frequency"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.realPhase_hasDerivAt"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.digamma_real_vertical_monotone"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.digamma_real_vertical_monotone._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalPhaseDerivative.0.Legendre.Zeta.xiCriticalPhase_hasDerivAt._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalReflection.0.Legendre.Zeta.riemannZeta_critical_square_eq_smoothed_reflection._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalReflection.0.Legendre.Zeta.riemannZeta_critical_square_eq_smoothed_reflection._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalReflection.0.Legendre.Zeta.riemannZeta_critical_square_eq_smoothed_reflection._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalReflection.0.Legendre.Zeta.riemannZeta_critical_square_eq_smoothed_reflection._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalReflection.0.Legendre.Zeta.riemannZeta_critical_square_eq_smoothed_reflection._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalReflection.0.Legendre.Zeta.riemannZeta_critical_square_eq_smoothed_reflection._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalReflection.0.Legendre.Zeta.riemannZeta_critical_square_eq_smoothed_reflection._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalReflection.0.Legendre.Zeta.xiSquareNormalizer_ratio"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiContour_cubic_log"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_cutoff._simp_1_8"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiCriticalEnergy_middle"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentApproximationLimit.0.Legendre.Zeta.tendsto_xiSmoothedZetaSquare_short_error._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_critical_energy_scaled_cutoff"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.tendsto_xiCriticalPolynomial_shell_mean._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiFourthMomentShell.0.Legendre.Zeta.zeta_fourth_moment_shell_tendsto._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_fourth_moment_integer_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_reflected_at_zero_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.xiCriticalPhase.eq_1"
@@ -10162,7 +6080,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.sum_divisor_square_inv_sqrt_le
 #print axioms Legendre.Density.abs_integral_dirichletPolynomial_sub_diagonal_le_index_energy
 #print axioms Legendre.Density.norm_logarithmic_hilbertPhaseSum_le
-#print axioms Legendre.Literature.InghamFourthMomentRemainder._proof_1
 #print axioms Legendre.Literature.layer4_ingham_fourth_moment_remainder_comparator
 #print axioms Legendre.Zeta.abs_fourth_pow_sub_le
 #print axioms Legendre.Zeta.abs_xiCriticalPolynomial_mean_sub_energy_le
@@ -10180,19 +6097,9 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.xiSmoothedZetaSquare_short_quarter_mean
 #print axioms Legendre.Zeta.zeta_fourth_moment_ingham_remainder
 #print axioms Legendre.Zeta.zeta_fourth_moment_shell_ingham_remainder
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.CriticalPolynomialMean.0.Legendre.Density.norm_logarithmic_hilbertPhaseSum_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sqrtArithmeticFunction._proof_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sqrtArithmeticFunction_conv_self"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sqrt_div_natCast"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sum_Icc_from_zero_eq_from_one"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xiSmoothedZetaSquare_short_quarter_mean._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder.0.Legendre.Zeta.sqrt_scaled_cubic_mul_sqrt_scaled_fourth"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder.0.Legendre.Zeta.zeta_fourth_moment_shell_ingham_remainder._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_ingham_fourth_moment_height_two_consumer"
 
 -- Fourth moment on moving intervals.
@@ -10206,22 +6113,10 @@ elab "#audit_private_axioms " target:str : command => do
 
 -- Large critical-line values on moving intervals.
 #print axioms Legendre.Density.sq_integral_sub_threshold_le_measure_mul_integral_sq
-#print axioms Legendre.Literature.ZetaShortIntervalLargeValuesBenchmark._proof_1
 #print axioms Legendre.Literature.layer4_short_interval_large_values_comparator
-#print axioms Legendre.Zeta.zetaShortIntervalLargeValueMeasure._proof_1
-#print axioms Legendre.Zeta.zetaShortIntervalLargeValueMeasure._proof_2
 #print axioms Legendre.Zeta.zeta_second_moment_short_interval_remainder
 #print axioms Legendre.Zeta.zeta_short_interval_large_value_measure_bound
 #print axioms Legendre.Zeta.zeta_short_interval_large_value_measure_log_window
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Density.sq_integral_sub_threshold_le_measure_mul_integral_sq._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Density.sq_integral_sub_threshold_le_measure_mul_integral_sq._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_large_zeta_value_on_dyadic_interval_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.zetaShortIntervalLargeValueMeasure.eq_1"
 
@@ -10243,7 +6138,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power
 #print axioms Legendre.Zeta.tendsto_zeta_second_moment_short_interval
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_thin_set_consumer"
-#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_thin_set_consumer._simp_1_1"
 
 -- Signed xi Mellin-kernel height derivative and variation.
 #print axioms Legendre.Density.GammaBounds.gammaReal_vertical_hasDerivAt
@@ -10256,49 +6150,13 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.xiMellinKernel_critical_contDiff
 #print axioms Legendre.Zeta.xiMellinKernel_vertical_deriv_bound
 #print axioms Legendre.Zeta.xiMellinKernel_vertical_variation_bound
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_1"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_2"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_3"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_4"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_5"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_6"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.hasSum_digamma_sub._simp_1_7"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._proof_1_1"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_2"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_3"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_4"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_5"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_6"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_7"
-#audit_private_axioms "_private.Legendre.GammaBounds.DigammaVerticalDifference.0.Legendre.Density.GammaBounds.norm_digamma_sub_le_div_height._simp_1_8"
-#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_1"
-#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_2"
-#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_3"
-#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_4"
-#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_5"
-#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_6"
-#audit_private_axioms "_private.Legendre.GammaBounds.GammaRealVerticalDerivative.0.Legendre.Density.GammaBounds.gammaSquareGaussianWeight_vertical_hasDerivAt._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.critical_line_hasDerivAt"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.gaussian_absorb_fifth"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.norm_critical_digamma_difference_div_le"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.norm_inv_le_of_abs_re_eq_half"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.signed_shell_height_rpow_le"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiMellinKernel_vertical_hasDerivAt._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinKernelDerivative.0.Legendre.Zeta.xiPolynomialRatio_vertical_hasDerivAt._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_imaginary_axis_kernel_derivative_consumer"
 
 -- Mixed Dirichlet and finite Xi-contour head estimates.
@@ -10320,19 +6178,14 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.xiQuarterCritical_abs_pairing_le
 #print axioms Legendre.Zeta.xiQuarterIndexEnergy_le
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletIndexEnergy_le_of_norm_le_add"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletIndexEnergy_le_of_norm_le_add._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletIndexEnergy_scale._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletMixedOffDiagonal_balanced_scale"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletMixedOffDiagonal_polarization"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletMixedOffDiagonal_polarization._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletMixedOffDiagonal_polarization._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletPolynomial_add_coeff"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletPolynomial_const_coeff"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.dirichletPolynomial_sub_coeff"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.mul_conj_polarization"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.norm_integral_dirichletMixedOffDiagonal_le_unscaled"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DirichletMixedMean.0.Legendre.Density.norm_integral_dirichletMixedOffDiagonal_self_le"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiLeftMixedCorrelation.0.Legendre.Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.continuous_xiMellinKernel_critical_pair"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.dirichletPolynomial_shifted_coeff"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_singleton_head_mean_consumer"
@@ -10357,33 +6210,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.xiSquare_comparable_cutoff_bounds
 #print axioms Legendre.Zeta.zeta_fourth_moment_shell_reflection
 #print axioms Legendre.Zeta.zeta_fourth_moment_shell_sub_mixed_le
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.norm_integral_xiCriticalPhase_pair_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.xiMellinKernel_contour_transfer._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiReflectedRemainder.0.Legendre.Zeta.norm_integral_phase_square_linearization_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiReflectedRemainder.0.Legendre.Zeta.zeta_fourth_moment_shell_reflection._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightMixedCorrelation.0.Legendre.Zeta.norm_integral_xiRightFinite_mul_conj_critical_le._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.xiSmoothedZetaSquare_continuousOn._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.xiSmoothedZetaSquare_continuousOn._simp_1_1"
 
 -- Dyadic phase estimates and cubic logarithmic error.
 #print axioms Legendre.Zeta.exists_fourthMoment_rectangle_cutoffs
@@ -10404,36 +6230,8 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_fourth_moment_shell_cubic_remainder
 #print axioms Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_relative_error
 #print axioms Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_10"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_11"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_12"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_7"
 
 -- Fourth moment estimates and independent checks.
-#print axioms Legendre.Literature.XiSmoothedMeanBenchmark._proof_1
 #print axioms Legendre.Literature.layer4_fourth_moment_cubic_window_comparator
 #print axioms Legendre.Literature.layer4_ingham_cubic_remainder_comparator
 #print axioms Legendre.Literature.layer4_xi_smoothed_mean_comparator
@@ -10449,18 +6247,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_fourth_moment_weighted_short_interval_remainder_inverse_log
 #print axioms Legendre.Zeta.zeta_short_interval_large_value_measure_cubic_bound
 #print axioms Legendre.Zeta.zeta_short_interval_large_value_measure_inverse_log
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power_inverse_log._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentWindowWeights.0.Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_short_interval_large_value_measure_cubic_bound._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_log_three_quarters_window_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_large_values_inverse_log_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_right_empty_consumer"
@@ -10472,49 +6258,25 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.abs_harmonic_floor_sub_log_gamma
 #print axioms Legendre.Density.Moment.abs_inverse_log_sum_sub_two_terms
 #print axioms Legendre.Density.Moment.abs_square_scaled_two_terms
-#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_1
-#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_2
-#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_3
-#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_4
-#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_5
 #print axioms Legendre.Density.Moment.divisorSquareCubicCoeff_pos
 #print axioms Legendre.Density.Moment.harmonicDivisorSquare_band
 #print axioms Legendre.Density.Moment.harmonicDivisorSquare_band_tendsto
 #print axioms Legendre.Density.Moment.harmonicDivisorSquare_transfer
 #print axioms Legendre.Density.Moment.squareLogMoment.eq_1
 #print axioms Legendre.Density.Moment.summable_log_pow_div_sq
-#print axioms Legendre.Literature.HarmonicDivisorSquareTwoTerms._proof_1
 #print axioms Legendre.Literature.layer4_harmonic_band_comparator
 #print axioms Legendre.Literature.layer4_harmonic_two_terms_comparator
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.band_poly"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.summable_log_pow_div_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.summable_log_pow_div_sq._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.abs_harmonic_floor_sub_log_gamma._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.integral_error_le"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.log_kernel_deriv"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.log_kernel_main"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.sum_harmonic_zero"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.sum_harmonic_zero._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_index"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_lift"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_step"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_step._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_two"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.abs_hasSum_le"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.hasSum_truncated"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.hasSum_truncated._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.hasSum_truncated._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.truncated_four"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.truncated_three"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_band_dyadic_consumer"
@@ -10529,56 +6291,23 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.abs_divisorSquare_sum_sub_main
 #print axioms Legendre.Literature.layer4_divisor_power_integral_comparator
 #print axioms Legendre.Literature.layer4_shifted_divisor_mean_comparator
-#print axioms Legendre.Zeta.divisorShift._proof_1
 #print axioms Legendre.Zeta.divisorShift.eq_1
 #print axioms Legendre.Zeta.shiftedDivisorEnergy_asymptotic
-#print axioms Legendre.Zeta.shiftedDivisorMain._proof_1
 #print axioms Legendre.Zeta.shiftedDivisorMain.eq_1
 #print axioms Legendre.Zeta.shiftedDivisorMain_zero
 #print axioms Legendre.Zeta.shiftedDivisorPolynomial_mean_two_terms
 #print axioms Legendre.Zeta.xiCriticalIndexEnergy_asymptotic
 #print axioms Legendre.Zeta.xiCriticalPolynomial_mean_two_terms
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_inv_sqrt_sub_main._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.correction._proof_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.density_bound"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.density_integral"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonalDerivative.eq_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonalMain._proof_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonalMain.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_7"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.divisor_abel"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.powerDensity_cont"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.power_transfer"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.shifted_index_le"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_8"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_mean_boundary_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_right_shift_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_square_integer_consumer"
@@ -10592,44 +6321,39 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Literature.layer4_shifted_divisor_correlation_comparator
 #print axioms Legendre.Zeta.xiCriticalPolynomial_double_mean_error
 #print axioms Legendre.Zeta.xiCriticalPolynomial_double_mean_two_terms
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.coeff._proof_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.log_pair_bound"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.log_pair_bound._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.scaled_norm._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.xiCriticalPolynomial_double_mean_error._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorDoubleMean.0.Legendre.Zeta.xiCriticalPolynomial_double_mean_error._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight.eq_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_bound._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._proof_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPairWeight.0.Legendre.Density.Moment.pairWeight_sum._simp_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DoubleMeanKernel.0.Legendre.Density.Moment.averaged_kernel_identity"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DoubleMeanKernel.0.Legendre.Density.Moment.translated_diagonal"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_count"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_count._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_count._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._proof_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_divisor_correlation._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_lcm_sum"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_lcm_sum._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_lcm_sum._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_pair_bound"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.shifted_pair_bound._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.small_divisors"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_double_mean_boundary_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_successor_consumer"
+
+/- The compiler gives tactic-generated proof terms unstable numeric suffixes.
+Enumerate these directly from the loaded project modules. Every authored
+theorem still has an explicit entry above. Report the full theorem count
+independently of the commands so the audit can detect missing entries. -/
+open Lean Elab Command in
+set_option maxHeartbeats 0 in
+run_cmd do
+  let header := (← getEnv).header
+  -- Different modules can generate the same equation lemma (e.g. momentGaussian.eq_1).
+  let mut seen : NameSet := {}
+  let mut generated : Nat := 0
+  for mod in header.moduleNames, data in header.moduleData do
+    unless mod.getRoot == `Legendre do continue
+    for ci in data.constants do
+      unless ci.isTheorem do continue
+      if seen.contains ci.name then continue
+      seen := seen.insert ci.name
+      let .str _ suffix := ci.name | continue
+      if suffix.startsWith "_proof_" || suffix.startsWith "_simp_" ||
+          suffix.startsWith "_abel_" then
+        generated := generated + 1
+        elabCommand (← `(#print axioms $(mkIdent ci.name)))
+  logInfo m!"Project theorem inventory: {seen.toList.length} total, {generated} generated"

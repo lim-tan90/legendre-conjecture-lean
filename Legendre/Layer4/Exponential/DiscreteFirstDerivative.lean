@@ -156,65 +156,6 @@ lemma weighted_telescope_succ (z w : ℕ → ℂ) (N : ℕ)
   have h := hstep N le_rfl
   linear_combination -h
 
-/-- A discrete first-derivative estimate (Kusmin--Landau): monotone consecutive
-phase increments, uniformly separated from the integers, force cancellation.
-The last increment is included to make the endpoint formula uniform, including `N=0`. -/
-theorem first_derivative_sum_bound (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (hβ : 0 < β)
-    (hlo : ∀ i ≤ N, β ≤ f (i + 1) - f i)
-    (hhi : ∀ i ≤ N, f (i + 1) - f i ≤ 1 - β)
-    (hmono : MonotoneOn (fun i => f (i + 1) - f i) (Set.Iic N)) :
-    ‖∑ i ∈ Finset.range N, phase (f i)‖ ≤ 2 / β := by
-  let d : ℕ → ℝ := fun i => f (i + 1) - f i
-  let w : ℕ → ℂ := fun i => phaseWeight (d i)
-  have hdlo : ∀ i ≤ N, 0 < d i := fun i hi => lt_of_lt_of_le hβ (hlo i hi)
-  have hdhi : ∀ i ≤ N, d i < 1 := by intro i hi; have := hhi i hi; dsimp [d]; linarith
-  have htel := weighted_telescope (fun i => phase (f i)) w N (by
-    intro i hi
-    exact phase_step_weight f i (hdlo i hi.le) (hdhi i hi.le))
-  have hvariation : (∑ i ∈ Finset.range N, ‖w i - w (i + 1)‖) =
-      (Real.cot (Real.pi * d 0) - Real.cot (Real.pi * d N)) / 2 := by
-    calc
-      (∑ i ∈ Finset.range N, ‖w i - w (i + 1)‖) =
-          ∑ i ∈ Finset.range N,
-            (Real.cot (Real.pi * d i) - Real.cot (Real.pi * d (i + 1))) / 2 := by
-        apply Finset.sum_congr rfl
-        intro i hi
-        have hiN : i < N := Finset.mem_range.mp hi
-        exact phaseWeight_difference_norm (hdlo i hiN.le)
-          (hmono (show i ≤ N from hiN.le) (show i + 1 ≤ N by omega) (by omega)) (hdhi (i + 1) (by omega))
-      _ = _ := by rw [← Finset.sum_div, Finset.sum_range_sub']
-  have hc0 := abs_cot_pi_le hβ (hlo 0 (Nat.zero_le N)) (hhi 0 (Nat.zero_le N))
-  have hcN := abs_cot_pi_le hβ (hlo N le_rfl) (hhi N le_rfl)
-  have hvbound : (∑ i ∈ Finset.range N, ‖w i - w (i + 1)‖) ≤ 1 / (2 * β) := by
-    rw [hvariation]
-    have h0 := (abs_le.mp hc0).2
-    have hN := (abs_le.mp hcN).1
-    change Real.cot (Real.pi * d 0) ≤ _ at h0
-    change _ ≤ Real.cot (Real.pi * d N) at hN
-    linarith
-  have hw0 := phaseWeight_norm_le hβ (hlo 0 (Nat.zero_le N)) (hhi 0 (Nat.zero_le N))
-  have hwN := phaseWeight_norm_le hβ (hlo N le_rfl) (hhi N le_rfl)
-  have hsum : ‖∑ i ∈ Finset.range N, phase (f (i + 1)) * (w i - w (i + 1))‖ ≤
-      ∑ i ∈ Finset.range N, ‖w i - w (i + 1)‖ := by
-    calc
-      _ ≤ ∑ i ∈ Finset.range N, ‖phase (f (i + 1)) * (w i - w (i + 1))‖ := norm_sum_le _ _
-      _ = _ := by simp only [norm_mul, phase_norm, one_mul]
-  have hβle : β ≤ 1 := by have := hlo 0 (Nat.zero_le N); have := hhi 0 (Nat.zero_le N); linarith
-  have hinv : 1 ≤ 1 / β := (le_div_iff₀ hβ).2 (by simpa using hβle)
-  rw [htel]
-  calc
-    _ ≤ ‖phase (f N) * w N - phase (f 0) * w 0‖ +
-        ‖∑ i ∈ Finset.range N, phase (f (i + 1)) * (w i - w (i + 1))‖ := norm_add_le _ _
-    _ ≤ (‖phase (f N) * w N‖ + ‖phase (f 0) * w 0‖) +
-        ∑ i ∈ Finset.range N, ‖w i - w (i + 1)‖ := add_le_add (norm_sub_le _ _) hsum
-    _ = (‖w N‖ + ‖w 0‖) + ∑ i ∈ Finset.range N, ‖w i - w (i + 1)‖ := by
-      simp only [norm_mul, phase_norm, one_mul]
-    _ ≤ (1 / 2 + 1 / (4 * β)) + (1 / 2 + 1 / (4 * β)) + 1 / (2 * β) := by
-      exact add_le_add (add_le_add hwN hw0) hvbound
-    _ = 1 + 1 / β := by ring
-    _ ≤ 1 / β + 1 / β := by simpa [add_comm] using add_le_add_right hinv (1 / β)
-    _ = 2 / β := by ring
-
 /-- Cancellation using only the increments attached to the summands. -/
 theorem first_derivative_sum_bound_succ (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (hβ : 0 < β)
     (hlo : ∀ i ≤ N, β ≤ f (i + 1) - f i)
@@ -272,6 +213,22 @@ theorem first_derivative_sum_bound_succ (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (
     _ ≤ 1 / β + 1 / β := by simpa [add_comm] using add_le_add_right hinv (1 / β)
     _ = 2 / β := by ring
 
+/-- A discrete first-derivative estimate (Kusmin--Landau): monotone consecutive
+phase increments, uniformly separated from the integers, force cancellation.
+The last increment is included to make the endpoint formula uniform, including `N=0`. -/
+theorem first_derivative_sum_bound (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (hβ : 0 < β)
+    (hlo : ∀ i ≤ N, β ≤ f (i + 1) - f i)
+    (hhi : ∀ i ≤ N, f (i + 1) - f i ≤ 1 - β)
+    (hmono : MonotoneOn (fun i => f (i + 1) - f i) (Set.Iic N)) :
+    ‖∑ i ∈ Finset.range N, phase (f i)‖ ≤ 2 / β := by
+  cases N with
+  | zero => simp; positivity
+  | succ n =>
+      have hsub : Set.Iic n ⊆ Set.Iic (n+1) := Set.Iic_subset_Iic.mpr (Nat.le_succ n)
+      exact first_derivative_sum_bound_succ f n β hβ
+        (fun i hi => hlo i (hsub hi)) (fun i hi => hhi i (hsub hi))
+        (hmono.mono hsub)
+
 lemma phase_int (q : ℤ) : phase (q : ℝ) = 1 := by
   unfold phase
   convert Complex.exp_int_mul_two_pi_mul_I q using 2
@@ -292,50 +249,6 @@ lemma phase_sub_int_mul (x : ℝ) (q : ℤ) (n : ℕ) :
     push_cast
     ring
   rw [heq, phase_add, phase_int, mul_one]
-
-/-- Integer translations of the increment strip do not affect the estimate. -/
-theorem first_derivative_sum_bound_strip (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (q : ℤ)
-    (hβ : 0 < β)
-    (hlo : ∀ i ≤ N, (q : ℝ) + β ≤ f (i + 1) - f i)
-    (hhi : ∀ i ≤ N, f (i + 1) - f i ≤ (q : ℝ) + 1 - β)
-    (hmono : MonotoneOn (fun i => f (i + 1) - f i) (Set.Iic N)) :
-    ‖∑ i ∈ Finset.range N, phase (f i)‖ ≤ 2 / β := by
-  let g : ℕ → ℝ := fun i => f i - (q : ℝ) * i
-  have hg : ∀ i, g (i + 1) - g i = (f (i + 1) - f i) - q := by
-    intro i
-    dsimp [g]
-    push_cast
-    ring
-  have H := first_derivative_sum_bound g N β hβ
-    (by intro i hi; rw [hg]; have := hlo i hi; linarith)
-    (by intro i hi; rw [hg]; have := hhi i hi; linarith)
-    (by
-      intro i hi j hj hij
-      dsimp only
-      rw [hg, hg]
-      exact sub_le_sub_right (hmono hi hj hij) _)
-  simpa only [g, phase_sub_int_mul] using H
-
-/-- Both directions of monotonicity are allowed in the discrete
-first-derivative estimate. -/
-theorem first_derivative_sum_bound_either (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (q : ℤ)
-    (hβ : 0 < β)
-    (hlo : ∀ i ≤ N, (q : ℝ) + β ≤ f (i + 1) - f i)
-    (hhi : ∀ i ≤ N, f (i + 1) - f i ≤ (q : ℝ) + 1 - β)
-    (hmono : MonotoneOn (fun i => f (i + 1) - f i) (Set.Iic N) ∨
-      AntitoneOn (fun i => f (i + 1) - f i) (Set.Iic N)) :
-    ‖∑ i ∈ Finset.range N, phase (f i)‖ ≤ 2 / β := by
-  rcases hmono with hmono | hanti
-  · exact first_derivative_sum_bound_strip f N β q hβ hlo hhi hmono
-  · have H := first_derivative_sum_bound_strip (fun i => -f i) N β (-q - 1) hβ
-      (by intro i hi; push_cast; have := hhi i hi; linarith)
-      (by intro i hi; push_cast; have := hlo i hi; linarith)
-      (by
-        intro i hi j hj hij
-        have := hanti hi hj hij
-        dsimp only
-        linarith)
-    simpa only [phase_neg, ← map_sum, Complex.norm_conj] using H
 
 theorem first_derivative_sum_bound_strip_succ (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (q : ℤ)
     (hβ : 0 < β)
@@ -359,6 +272,21 @@ theorem first_derivative_sum_bound_strip_succ (f : ℕ → ℝ) (N : ℕ) (β : 
       exact sub_le_sub_right (hmono hi hj hij) _)
   simpa only [g, phase_sub_int_mul] using H
 
+/-- Integer translations of the increment strip do not affect the estimate. -/
+theorem first_derivative_sum_bound_strip (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (q : ℤ)
+    (hβ : 0 < β)
+    (hlo : ∀ i ≤ N, (q : ℝ) + β ≤ f (i + 1) - f i)
+    (hhi : ∀ i ≤ N, f (i + 1) - f i ≤ (q : ℝ) + 1 - β)
+    (hmono : MonotoneOn (fun i => f (i + 1) - f i) (Set.Iic N)) :
+    ‖∑ i ∈ Finset.range N, phase (f i)‖ ≤ 2 / β := by
+  cases N with
+  | zero => simp; positivity
+  | succ n =>
+      have hsub : Set.Iic n ⊆ Set.Iic (n+1) := Set.Iic_subset_Iic.mpr (Nat.le_succ n)
+      exact first_derivative_sum_bound_strip_succ f n β q hβ
+        (fun i hi => hlo i (hsub hi)) (fun i hi => hhi i (hsub hi))
+        (hmono.mono hsub)
+
 /-- Both directions of monotonicity are allowed in the discrete
 first-derivative estimate. -/
 theorem first_derivative_sum_bound_either_succ (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (q : ℤ)
@@ -379,6 +307,23 @@ theorem first_derivative_sum_bound_either_succ (f : ℕ → ℝ) (N : ℕ) (β :
         dsimp only
         linarith)
     simpa only [phase_neg, ← map_sum, Complex.norm_conj] using H
+
+/-- Both directions of monotonicity are allowed in the discrete
+first-derivative estimate. -/
+theorem first_derivative_sum_bound_either (f : ℕ → ℝ) (N : ℕ) (β : ℝ) (q : ℤ)
+    (hβ : 0 < β)
+    (hlo : ∀ i ≤ N, (q : ℝ) + β ≤ f (i + 1) - f i)
+    (hhi : ∀ i ≤ N, f (i + 1) - f i ≤ (q : ℝ) + 1 - β)
+    (hmono : MonotoneOn (fun i => f (i + 1) - f i) (Set.Iic N) ∨
+      AntitoneOn (fun i => f (i + 1) - f i) (Set.Iic N)) :
+    ‖∑ i ∈ Finset.range N, phase (f i)‖ ≤ 2 / β := by
+  cases N with
+  | zero => simp; positivity
+  | succ n =>
+      have hsub : Set.Iic n ⊆ Set.Iic (n+1) := Set.Iic_subset_Iic.mpr (Nat.le_succ n)
+      exact first_derivative_sum_bound_either_succ f n β q hβ
+        (fun i hi => hlo i (hsub hi)) (fun i hi => hhi i (hsub hi))
+        (hmono.imp (fun h => h.mono hsub) (fun h => h.mono hsub))
 
 /-- The first-derivative bound on a contiguous block of natural indices. -/
 theorem first_derivative_sum_bound_Icc (f : ℕ → ℝ) (a b : ℕ) (β : ℝ) (q : ℤ)
