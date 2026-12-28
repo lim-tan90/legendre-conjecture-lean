@@ -13,9 +13,9 @@ open scoped Topology
 
 /-- The local Hardy--Littlewood second moment has the exact coefficient
 on all moving intervals admissible for the fourth-moment asymptotic. -/
-theorem tendsto_zeta_second_moment_short_interval {H : ℝ → ℝ}
+theorem tendsto_zeta_second_moment_short_interval_inverse_log {H : ℝ → ℝ}
     (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     Tendsto (fun T : ℝ => (∫ t : ℝ in T..T+H T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2)/
       (H T*Real.log T)) atTop (𝓝 1) := by
   obtain ⟨C,hC,h⟩ := zeta_second_moment_short_interval_remainder
@@ -30,29 +30,28 @@ theorem tendsto_zeta_second_moment_short_interval {H : ℝ → ℝ}
   have hLp : 0 < L := zero_lt_one.trans_le hlog
   have hTp : 0 ≤ T := by linarith only [hT]
   have hd : 0 < H T*L := mul_pos hHp hLp
-  have hPow : L⁻¹ ≤ L^(-(1/2 : ℝ)) := by
+  have hPow : L⁻¹ ≤ L^(-1 : ℝ) := by
     rw [← Real.rpow_neg_one]
-    exact Real.rpow_le_rpow_of_exponent_le hlog (by norm_num)
   rw [Real.dist_eq]
-  change |J/(H T*L)-1| ≤ C*((T/H T)*L^(-(1/2 : ℝ)))
+  change |J/(H T*L)-1| ≤ C*((T/H T)*L^(-1 : ℝ))
   rw [show J/(H T*L)-1 = (J-H T*L)/(H T*L) by rw [sub_div,div_self hd.ne'],
     abs_div,abs_of_pos hd]
   calc
     _ ≤ C*T/(H T*L) := div_le_div_of_nonneg_right (h T (H T) hT hHp.le hHT) hd.le
     _ = (C*(T/H T))*L⁻¹ := by ring
-    _ ≤ (C*(T/H T))*L^(-(1/2 : ℝ)) :=
+    _ ≤ (C*(T/H T))*L^(-1 : ℝ) :=
       mul_le_mul_of_nonneg_left hPow (by positivity)
     _ = _ := by ring
 
 /-- The part below squared-norm threshold `(log T)^(3-δ)` contributes a
 vanishing fraction of the local fourth moment for every positive `δ`. -/
-theorem tendsto_zeta_fourth_moment_below_log_power {H : ℝ → ℝ} {δ : ℝ}
+theorem tendsto_zeta_fourth_moment_below_log_power_inverse_log {H : ℝ → ℝ} {δ : ℝ}
     (hδ : 0 < δ) (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     Tendsto (fun T : ℝ => (∫ t in {t ∈ Icc T (T+H T) |
       ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2 < (Real.log T)^(3-δ)},
       ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^4)/(H T*(Real.log T)^4)) atTop (𝓝 0) := by
-  have hs := tendsto_zeta_second_moment_short_interval hH hLength
+  have hs := tendsto_zeta_second_moment_short_interval_inverse_log hH hLength
   have hp := (tendsto_rpow_neg_atTop hδ).comp Real.tendsto_log_atTop
   have hUpper := hs.mul hp
   rw [mul_zero] at hUpper
@@ -103,15 +102,15 @@ theorem tendsto_zeta_fourth_moment_below_log_power {H : ℝ → ℝ} {δ : ℝ}
 
 /-- The complementary high-value set carries the full local fourth-moment
 main term even when the threshold grows as `(log T)^(3-δ)`. -/
-theorem tendsto_zeta_fourth_moment_above_log_power {H : ℝ → ℝ} {δ : ℝ}
+theorem tendsto_zeta_fourth_moment_above_log_power_inverse_log {H : ℝ → ℝ} {δ : ℝ}
     (hδ : 0 < δ) (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     Tendsto (fun T : ℝ => (∫ t in {t ∈ Icc T (T+H T) |
       (Real.log T)^(3-δ) ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2},
       ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^4)/(H T*(Real.log T)^4))
       atTop (𝓝 (1/(2*Real.pi^2))) := by
-  have hFull := tendsto_zeta_fourth_moment_short_interval hH hLength
-  have hLow := tendsto_zeta_fourth_moment_below_log_power hδ hH hLength
+  have hFull := tendsto_zeta_fourth_moment_cubic_window hH hLength
+  have hLow := tendsto_zeta_fourth_moment_below_log_power_inverse_log hδ hH hLength
   have hlim := hFull.sub hLow
   rw [sub_zero] at hlim
   apply hlim.congr'
@@ -139,14 +138,14 @@ theorem tendsto_zeta_fourth_moment_above_log_power {H : ℝ → ℝ} {δ : ℝ}
 
 /-- The high-value set carrying the fourth-moment main term occupies at most
 a constant times `(log T)^(δ-2)` of the moving interval. -/
-theorem eventually_zeta_fourth_moment_above_log_power_measure_le {H : ℝ → ℝ} (δ : ℝ)
+theorem eventually_zeta_fourth_moment_above_log_power_measure_le_inverse_log {H : ℝ → ℝ} (δ : ℝ)
     (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     ∀ᶠ T : ℝ in atTop,
       volume.real {t ∈ Icc T (T+H T) |
         (Real.log T)^(3-δ) ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2} ≤
       2*H T*(Real.log T)^(δ-2) := by
-  have hSec := (tendsto_zeta_second_moment_short_interval hH hLength).eventually_lt_const
+  have hSec := (tendsto_zeta_second_moment_short_interval_inverse_log hH hLength).eventually_lt_const
     (show (1 : ℝ) < 2 by norm_num)
   filter_upwards [hH,hSec,Real.tendsto_log_atTop.eventually_ge_atTop 1]
     with T hsize h2 hlog
@@ -186,20 +185,20 @@ theorem eventually_zeta_fourth_moment_above_log_power_measure_le {H : ℝ → �
 /-- The ratio of the fourth and second moments forces a large value on
 each sufficiently high moving interval, with any squared-norm coefficient
 strictly below the ratio of their leading coefficients. -/
-theorem eventually_exists_zeta_critical_sq_ge_log_cube {H : ℝ → ℝ} {c : ℝ}
+theorem eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log {H : ℝ → ℝ} {c : ℝ}
     (hc : 0 < c) (hcq : c < 1/(2*Real.pi^2))
     (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     ∀ᶠ T : ℝ in atTop, ∃ t ∈ Icc T (T+H T),
       c*(Real.log T)^3 ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2 := by
   let f : ℝ → ℝ := fun t => ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2
   let M₂ := fun T : ℝ => (∫ t in T..T+H T, f t)/(H T*Real.log T)
   let M₄ := fun T : ℝ => (∫ t in T..T+H T, f t^2)/(H T*(Real.log T)^4)
   have hf : Continuous f := zeta_critical_continuous.norm.pow 2
-  have h₂ : Tendsto M₂ atTop (𝓝 1) := tendsto_zeta_second_moment_short_interval hH hLength
+  have h₂ : Tendsto M₂ atTop (𝓝 1) := tendsto_zeta_second_moment_short_interval_inverse_log hH hLength
   have h₄ : Tendsto M₄ atTop (𝓝 (1/(2*Real.pi^2))) := by
     simpa only [M₄,f,← pow_mul,show (2 : ℕ)*2=4 by decide] using
-      tendsto_zeta_fourth_moment_short_interval hH hLength
+      tendsto_zeta_fourth_moment_cubic_window hH hLength
   have hlim := h₄.sub ((tendsto_const_nhds (x := c)).mul h₂)
   rw [mul_one] at hlim
   have hDel : ∀ᶠ T in atTop, c*M₂ T < M₄ T := by
@@ -224,5 +223,51 @@ theorem eventually_exists_zeta_critical_sq_ge_log_cube {H : ℝ → ℝ} {c : �
     refine (div_le_div_of_nonneg_right he (mul_nonneg hsize.1.le (pow_nonneg hLp.le _))).trans_eq ?_
     field_simp [hLp.ne',hsize.1.ne']
   exact (not_lt_of_ge hle) hgt
+
+/-- Specialization to the square-root logarithmic window. -/
+theorem tendsto_zeta_second_moment_short_interval {H : ℝ → ℝ}
+    (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    Tendsto (fun T : ℝ => (∫ t : ℝ in T..T+H T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2)/
+      (H T*Real.log T)) atTop (𝓝 1) :=
+  tendsto_zeta_second_moment_short_interval_inverse_log hH (tendsto_inverse_log_window_of_sqrt hH hLength)
+
+/-- Specialization to the square-root logarithmic window. -/
+theorem tendsto_zeta_fourth_moment_below_log_power {H : ℝ → ℝ} {δ : ℝ}
+    (hδ : 0 < δ) (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    Tendsto (fun T : ℝ => (∫ t in {t ∈ Icc T (T+H T) |
+      ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2 < (Real.log T)^(3-δ)},
+      ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^4)/(H T*(Real.log T)^4)) atTop (𝓝 0) :=
+  tendsto_zeta_fourth_moment_below_log_power_inverse_log hδ hH (tendsto_inverse_log_window_of_sqrt hH hLength)
+
+/-- Specialization to the square-root logarithmic window. -/
+theorem tendsto_zeta_fourth_moment_above_log_power {H : ℝ → ℝ} {δ : ℝ}
+    (hδ : 0 < δ) (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    Tendsto (fun T : ℝ => (∫ t in {t ∈ Icc T (T+H T) |
+      (Real.log T)^(3-δ) ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2},
+      ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^4)/(H T*(Real.log T)^4))
+      atTop (𝓝 (1/(2*Real.pi^2))) :=
+  tendsto_zeta_fourth_moment_above_log_power_inverse_log hδ hH (tendsto_inverse_log_window_of_sqrt hH hLength)
+
+/-- Specialization to the square-root logarithmic window. -/
+theorem eventually_zeta_fourth_moment_above_log_power_measure_le {H : ℝ → ℝ} (δ : ℝ)
+    (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    ∀ᶠ T : ℝ in atTop,
+      volume.real {t ∈ Icc T (T+H T) |
+        (Real.log T)^(3-δ) ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2} ≤
+      2*H T*(Real.log T)^(δ-2) :=
+  eventually_zeta_fourth_moment_above_log_power_measure_le_inverse_log δ hH (tendsto_inverse_log_window_of_sqrt hH hLength)
+
+/-- Specialization to the square-root logarithmic window. -/
+theorem eventually_exists_zeta_critical_sq_ge_log_cube {H : ℝ → ℝ} {c : ℝ}
+    (hc : 0 < c) (hcq : c < 1/(2*Real.pi^2))
+    (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    ∀ᶠ T : ℝ in atTop, ∃ t ∈ Icc T (T+H T),
+      c*(Real.log T)^3 ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^2 :=
+  eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log hc hcq hH (tendsto_inverse_log_window_of_sqrt hH hLength)
 
 end Legendre.Zeta

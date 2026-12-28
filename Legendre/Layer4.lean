@@ -35,6 +35,15 @@ public import Legendre.Layer4.ZetaShortIntervalLargeValues
 public import Legendre.Layer4.ZetaFourthMomentConcentration
 public import Legendre.Layer4.FourthMoment.XiMellinKernelDerivative
 public import Legendre.Layer4.FourthMoment.XiLeftMixedCorrelation
+public import Legendre.Layer4.FourthMoment.XiSmoothedMeanRemainder
+public import Legendre.Layer4.FourthMoment.ZetaFourthMomentCubicShell
+public import Legendre.Layer4.FourthMoment.XiPhaseAssembly
+public import Legendre.Layer4.FourthMoment.XiPhaseHighBlocks
+public import Legendre.Layer4.FourthMoment.XiPhaseLowBlocks
+public import Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy
+public import Legendre.Layer4.FourthMoment.XiPhaseFinite
+public import Legendre.Layer4.FourthMoment.XiReflectedRemainder
+public import Legendre.Layer4.FourthMoment.XiPhaseContour
 public import Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic
 public import Legendre.Layer4.FourthMoment.XiShortPolynomial
 public import Legendre.Layer4.DetectorIntegral

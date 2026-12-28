@@ -12,15 +12,15 @@ open Set
 
 /-- A sufficiently small fixed proportion of the height has a positive
 reflection slope and keeps both logarithmic cutoffs within bounded distance. -/
-theorem exists_fourthMoment_fixed_cutoffs :
+theorem exists_fourthMoment_rectangle_cutoffs :
     ∃ a D T₀ : ℝ, 0 < a ∧ 0 < D ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →
       let M := ⌊a*T⌋₊
       let N := fourthMomentContourCutoff T
       1 ≤ M ∧ (M : ℝ) ≤ T ∧ 1 ≤ Real.log N ∧ 10*T ≤ (N : ℝ) ∧ (N : ℝ) ≤ 16*T ∧
       |Real.log M-Real.log T| ≤ D ∧ |Real.log N-Real.log T| ≤ D ∧
-      ∀ t ∈ Icc (T/2) T, 1+2*Real.log M ≤ xiCriticalFrequency t := by
+      ∀ t ∈ Icc (T/2) T, 1+Real.log N+Real.log M ≤ xiCriticalFrequency t := by
   let K := 59+|Real.eulerMascheroniConstant|+Real.log Real.pi
-  let A := K+Real.log 4+1
+  let A := 2*(K+Real.log 4)+Real.log 16+1
   let a := Real.exp (-A)
   let D := 1+max |Real.log (a/2)| (Real.log 16)
   let T₀ := max (4/a) (Real.exp 1)
@@ -89,6 +89,28 @@ theorem exists_fourthMoment_fixed_cutoffs :
   rw [Real.log_div hTpos.ne' (by norm_num : (4 : ℝ) ≠ 0)] at hheight
   change 2*Real.log (t/2+2)-2*K ≤ xiCriticalFrequency t at h
   dsimp only [A] at hMH
-  linarith only [h,hheight,hMH]
+  have hNH := Real.log_le_log (hTpos.trans_le hTN) hNhi
+  rw [Real.log_mul (by norm_num) hTpos.ne'] at hNH
+  linarith only [h,hheight,hMH,hNH]
+
+/-- A sufficiently small fixed proportion of the height has a positive
+reflection slope and keeps both logarithmic cutoffs within bounded distance. -/
+theorem exists_fourthMoment_fixed_cutoffs :
+    ∃ a D T₀ : ℝ, 0 < a ∧ 0 < D ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →
+      let M := ⌊a*T⌋₊
+      let N := fourthMomentContourCutoff T
+      1 ≤ M ∧ (M : ℝ) ≤ T ∧ 1 ≤ Real.log N ∧ 10*T ≤ (N : ℝ) ∧ (N : ℝ) ≤ 16*T ∧
+      |Real.log M-Real.log T| ≤ D ∧ |Real.log N-Real.log T| ≤ D ∧
+      ∀ t ∈ Icc (T/2) T, 1+2*Real.log M ≤ xiCriticalFrequency t := by
+  obtain ⟨a,D,T₀,ha,hD,hT₀,h⟩ := exists_fourthMoment_rectangle_cutoffs
+  refine ⟨a,D,T₀,ha,hD,hT₀,?_⟩
+  intro T hT
+  obtain ⟨hm,hmt,hl,hlo,hhi,hd,he,hgap⟩ := h T hT
+  refine ⟨hm,hmt,hl,hlo,hhi,hd,he,?_⟩
+  intro t ht
+  have hp : (0 : ℝ) < ⌊a*T⌋₊ := by exact_mod_cast hm
+  have hmn := Real.log_le_log hp (hmt.trans (show T ≤ (fourthMomentContourCutoff T : ℝ) by
+    linarith only [hT₀,hT,hlo]))
+  linarith only [hgap t ht,hmn]
 
 end Legendre.Zeta

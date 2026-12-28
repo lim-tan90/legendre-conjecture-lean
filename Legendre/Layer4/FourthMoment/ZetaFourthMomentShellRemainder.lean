@@ -31,43 +31,29 @@ private theorem sqrt_scaled_cubic_mul_sqrt_scaled_fourth {A B T L : ℝ}
       rw [Real.mul_self_sqrt ht,← Real.rpow_add' hl (by norm_num : (3/2 : ℝ)+2 ≠ 0)]
       norm_num
 
-/-- The critical-line fourth moment on a high dyadic shell has an error
-of logarithmic exponent seven halves. -/
-theorem zeta_fourth_moment_shell_ingham_remainder :
-    ∃ C T₀ : ℝ, 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →
-      |(∫ t : ℝ in T/2..T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^4)-
-        (T*(Real.log T)^4)/(4*Real.pi^2)| ≤ C*T*(1+Real.log T)^(7/2 : ℝ) := by
-  obtain ⟨a,D,T₀,ha,hD,hT₀,hCutoffs⟩ := exists_fourthMoment_fixed_cutoffs
+/-- Simultaneous cubic-log bounds for the unreflected approximation error
+and the polynomial main term at any pair of comparable cutoffs. -/
+theorem xiSquare_comparable_cutoff_bounds (D : ℝ) (hD : 0 < D) :
+    ∃ A B : ℝ, 0 < A ∧ 0 < B ∧ ∀ (M N : ℕ) (T : ℝ), 1 ≤ T → 1 ≤ M → (M : ℝ) ≤ T →
+      1 ≤ Real.log N → 10*T ≤ N → (N : ℝ) ≤ 16*T →
+      |Real.log M-Real.log T| ≤ D → |Real.log N-Real.log T| ≤ D →
+      IntegrableOn (fun t : ℝ => ‖xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*I)-
+        xiCriticalPolynomial M t‖^2) (Icc (T/2) T) ∧
+      (∫ t in Icc (T/2) T, ‖xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*I)-
+        xiCriticalPolynomial M t‖^2) ≤ A*T*(1+Real.log T)^3 ∧
+      |(∫ t : ℝ in T/2..T, ‖xiCriticalPolynomial M t‖^2)-
+        (4*Real.pi^2)⁻¹*T*(Real.log T)^4/2| ≤ B*T*(1+Real.log T)^3 := by
   obtain ⟨C₀,hC₀,hE⟩ := exists_xiCriticalEnergy_height_remainder D hD.le
   obtain ⟨C₁,hC₁,hMean⟩ := xiSmoothedZetaSquare_short_quarter_mean
   let q : ℝ := (4*Real.pi^2)⁻¹
-  let A : ℝ := 4*C₁*(2+2*C₀+(1+D)^3)
-  let B : ℝ := 2*(2*Real.pi+8)+C₀+16
-  have hq : 0 < q := by dsimp only [q]; positivity
-  have hA : 0 < A := by dsimp only [A]; positivity
-  have hB : 0 < B := by dsimp only [B]; positivity
-  let C := 2*√A*√(B+q)+A+B
-  have hC : 0 < C := by dsimp only [C]; positivity
-  refine ⟨C,T₀,hC,hT₀,?_⟩
-  intro T hT
-  let M := ⌊a*T⌋₊
-  let N := fourthMomentContourCutoff T
+  refine ⟨C₁*(2+2*C₀+(1+D)^3),2*Real.pi+8+C₀/2,by positivity,by positivity,?_⟩
+  intro M N T hT₁ hM hMT hNlog hNlo hNhi hMclose hNclose
   let L := 1+Real.log T
   let S := Icc (T/2) T
-  let z := fun t : ℝ => riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)
   let P := xiCriticalPolynomial M
-  let R := xiReflectedPolynomial M
-  let E := ∫ t in S, ‖z t^2-R t‖^2
-  let G := ∫ t in S, ‖R t‖^2
   let O := q*T*(Real.log T)^4
-  have hT₂ := hT₀.trans hT
-  have hT₁ : 1 ≤ T := by linarith only [hT₂]
   have hTp : 0 < T := zero_lt_one.trans_le hT₁
-  have hTle : T/2 ≤ T := by linarith only [hTp]
   have hlog := Real.log_nonneg hT₁
-  have hL : 1 ≤ L := by dsimp only [L]; linarith only [hlog]
-  have hL₀ : 0 ≤ L := zero_le_one.trans hL
-  obtain ⟨hM,hMT,hNlog,hNlo,hNhi,hMclose,hNclose,hgap⟩ := hCutoffs T hT
   have hTN : T ≤ (N : ℝ) := by linarith only [hNlo,hTp]
   have hMN : M ≤ N := by exact_mod_cast hMT.trans hTN
   have hN : 1 ≤ N := hM.trans hMN
@@ -108,14 +94,6 @@ theorem zeta_fourth_moment_shell_ingham_remainder :
     have hh := mul_le_mul_of_nonneg_left (add_le_add (add_le_add hHead hMid) hpowN)
       (mul_nonneg hC₁.le hTp.le)
     exact hh.trans_eq (by ring)
-  have hz : Continuous z := zeta_critical_continuous
-  have hr : Continuous R := continuous_xiReflectedPolynomial M
-  have hEbound : E ≤ A*T*L^3 := by
-    have he : IntegrableOn (fun t => ‖z t^2-R t‖^2) S :=
-      ((hz.pow 2).sub hr |>.norm.pow 2).continuousOn.integrableOn_Icc
-    have hb := integral_mono he (hXint.const_mul 4) (norm_riemannZeta_critical_sq_sub_reflected_le M)
-    rw [integral_const_mul] at hb
-    exact hb.trans ((mul_le_mul_of_nonneg_left hXbound (by norm_num)).trans_eq (by dsimp only [A]; ring))
   have hPmean :
       |(∫ t : ℝ in T/2..T, ‖P t‖^2)-O/2| ≤
         (2*Real.pi+8+C₀/2)*T*L^3 := by
@@ -141,6 +119,58 @@ theorem zeta_fourth_moment_shell_ingham_remainder :
         _ = _ := by ring
     apply (add_le_add hb (mul_le_mul_of_nonneg_left hEM (by positivity : 0 ≤ T/2))).trans_eq
     ring
+  exact ⟨hXint,hXbound.trans_eq (by ring),hPmean⟩
+
+/-- The critical-line fourth moment on a high dyadic shell has an error
+of logarithmic exponent seven halves. -/
+theorem zeta_fourth_moment_shell_ingham_remainder :
+    ∃ C T₀ : ℝ, 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →
+      |(∫ t : ℝ in T/2..T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^4)-
+        (T*(Real.log T)^4)/(4*Real.pi^2)| ≤ C*T*(1+Real.log T)^(7/2 : ℝ) := by
+  obtain ⟨a,D,T₀,ha,hD,hT₀,hCutoffs⟩ := exists_fourthMoment_fixed_cutoffs
+  obtain ⟨A₀,B₀,hA₀,hB₀,hBounds⟩ := xiSquare_comparable_cutoff_bounds D hD
+  let q : ℝ := (4*Real.pi^2)⁻¹
+  let A : ℝ := 4*A₀
+  let B : ℝ := 2*B₀+16
+  have hq : 0 < q := by dsimp only [q]; positivity
+  have hA : 0 < A := by dsimp only [A]; positivity
+  have hB : 0 < B := by dsimp only [B]; positivity
+  let C := 2*√A*√(B+q)+A+B
+  have hC : 0 < C := by dsimp only [C]; positivity
+  refine ⟨C,T₀,hC,hT₀,?_⟩
+  intro T hT
+  let M := ⌊a*T⌋₊
+  let N := fourthMomentContourCutoff T
+  let L := 1+Real.log T
+  let S := Icc (T/2) T
+  let z := fun t : ℝ => riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)
+  let P := xiCriticalPolynomial M
+  let R := xiReflectedPolynomial M
+  let E := ∫ t in S, ‖z t^2-R t‖^2
+  let G := ∫ t in S, ‖R t‖^2
+  let O := q*T*(Real.log T)^4
+  have hT₂ := hT₀.trans hT
+  have hT₁ : 1 ≤ T := by linarith only [hT₂]
+  have hTp : 0 < T := zero_lt_one.trans_le hT₁
+  have hTle : T/2 ≤ T := by linarith only [hTp]
+  have hlog := Real.log_nonneg hT₁
+  have hL : 1 ≤ L := by dsimp only [L]; linarith only [hlog]
+  have hL₀ : 0 ≤ L := zero_le_one.trans hL
+  obtain ⟨hM,hMT,hNlog,hNlo,hNhi,hMclose,hNclose,hgap⟩ := hCutoffs T hT
+  obtain ⟨hXint,hXbound,hPmean⟩ := hBounds M N T hT₁ hM hMT hNlog hNlo hNhi hMclose hNclose
+  have hM₁ : (1 : ℝ) ≤ M := by exact_mod_cast hM
+  have hLM : 1+Real.log M ≤ L :=
+    add_le_add_right (Real.log_le_log (zero_lt_one.trans_le hM₁) hMT) 1
+  have hpowM (k : ℕ) : (1+Real.log M)^k ≤ L^k :=
+    pow_le_pow_left₀ (by linarith only [Real.log_nonneg hM₁]) hLM _
+  have hz : Continuous z := zeta_critical_continuous
+  have hr : Continuous R := continuous_xiReflectedPolynomial M
+  have hEbound : E ≤ A*T*L^3 := by
+    have he : IntegrableOn (fun t => ‖z t^2-R t‖^2) S :=
+      ((hz.pow 2).sub hr |>.norm.pow 2).continuousOn.integrableOn_Icc
+    have hb := integral_mono he (hXint.const_mul 4) (norm_riemannZeta_critical_sq_sub_reflected_le M)
+    rw [integral_const_mul] at hb
+    exact hb.trans ((mul_le_mul_of_nonneg_left hXbound (by norm_num)).trans_eq (by dsimp only [A]; ring))
   have hCross :
       |(∫ t : ℝ in T/2..T, xiCriticalPhase t*(P t)^2).re| ≤ 8*T*L^3 := by
     apply (Complex.abs_re_le_norm _).trans

@@ -298,32 +298,30 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 对角主项，Gamma 相位使交叉积分低于主项的量级。
 [证明与字面比较器](docs/layer4-sharp-fourth-moment.md#inghams-leading-asymptotic)。
 
-**Ingham 四阶矩的定量余项（2026-12-02）。** 对所有实数 `T ≥ 2`，
-积分为 `T (log T)^4/(2π²) + O(T (1+log T)^(7/2))`，误差常数与高度无关。
-证明用四分之一线上的系数能量和对数频率的 Hilbert 不等式估计两个反射多项式。
+**Ingham 四阶矩的定量余项（2026-12-09）。** 对所有实数 `T ≥ 2`，
+积分为 `T (log T)^4/(2π²) + O(T (1+log T)^3)`，误差常数与高度无关。
+证明将含反射相位的混合积分按高度分块，分别估计各块的低频和高频部分，再对所有块求和。
 [证明与字面比较器](docs/layer4-sharp-fourth-moment.md#quantitative-remainder)。
 
-**移动区间上的四阶矩（2026-12-08）。** 对所有 `0 ≤ H ≤ T`，
+**移动区间上的四阶矩（2026-12-09）。** 对所有 `0 ≤ H ≤ T`，
 `[T,T+H]` 上的积分主项为 `H (log T)^4/(2π²)`，统一误差为
-`O(T (1+log T)^(7/2))`。对任意固定的 `ε > 0`，只要
-`H ≥ T/(log T)^(1/2−ε)`，就保留精确渐近系数。
+`O(T (1+log T)^3)`。对任意固定的 `ε > 0`，只要
+`H ≥ T/(log T)^(1−ε)`，就保留精确渐近系数。
 [证明与比较器](docs/layer4-sharp-fourth-moment.md#moving-intervals)。
 
-**移动区间上的 ζ 大值（2026-12-08）。** 当 `T` 充分大且
-`T/√log T ≤ H ≤ T` 时，`[T,T+H]` 内满足
-`|ζ(1/2+it)|² ≥ (log T)/4` 的点集测度至少为 `c H/(log T)^2`，
-其中 `c > 0` 为绝对常数。二阶矩和四阶矩给出的完整下界可用于
-`T/log T` 量级的区间。
+**移动区间上的 ζ 大值（2026-12-09）。** 存在绝对常数 `c > 0` 和 `D ≥ 1`，
+使得当 `log T ≥ 1` 且 `D T/log T ≤ H ≤ T` 时，`[T,T+H]` 内满足
+`|ζ(1/2+it)|² ≥ (log T)/4` 的点集测度至少为 `c H/(log T)^2`。
 [证明与比较器](docs/layer4-sharp-fourth-moment.md#large-values-on-moving-intervals)。
 
-**移动区间上的加权四阶矩（2026-12-08）。** 将 `[T,T+H]` 缩放为
-`[0,1]` 并以 `(log T)^4` 归一化后，只要 `(T/H)/√log T → 0`，
+**移动区间上的加权四阶矩（2026-12-09）。** 将 `[T,T+H]` 缩放为
+`[0,1]` 并以 `(log T)^4` 归一化后，只要 `(T/H)/log T → 0`，
 四阶矩测度对任意连续权重都收敛到常数密度 `1/(2π²)`。对光滑权重，
 误差显式依赖权重的全变差。
 [证明与比较器](docs/layer4-sharp-fourth-moment.md#weighted-moving-intervals)。
 
-**四阶矩在大值上的集中（2026-12-08）。** 对满足
-`(T/H)/√log T → 0` 的移动区间和任意固定的 `δ > 0`，
+**四阶矩在大值上的集中（2026-12-09）。** 对满足
+`(T/H)/log T → 0` 的移动区间和任意固定的 `δ > 0`，
 `|ζ(1/2+it)|² ≥ (log T)^(3−δ)` 的点集承载完整的四阶矩主项。
 该点集占区间的比例至多为 `2(log T)^(δ−2)`，在 `δ < 2` 时趋于零。
 [证明与比较器](docs/layer4-sharp-fourth-moment.md#concentration-of-the-fourth-moment)。
@@ -337,10 +335,15 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 **有限 ξ 轮廓头项的均方（2026-12-09）。** 对 `1 ≤ M ≤ T`，
 有限轮廓头项与临界除数多项式在 `[T/2,T]` 上的均方积分之差为
 `O(T (1+log T)^3)`，左移轮廓余项与多项式的交叉积分也满足同阶估计。
-完整四阶矩的三次对数余项仍待证明。
+完整四阶矩还包括中段、尾部及反射项。
 [证明与剩余估计](docs/layer4-sharp-fourth-moment.md#finite-contour-head)。
 
-当前验证（2026-12-09）包括 **4,463 项构建**、**9,542 个定理的公理审计**、**449 个 Lean 文件**和 **256 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+**完整未反射平滑项的均方（2026-12-09）。** 在 `[T/2,T]` 上，
+平滑项的均方积分为 `T log⁴ T/(8π²) + O(T (1+log T)³)`。
+该估计涵盖中段和无穷尾部。[反射混合积分估计](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral)也已证明。
+[证明与剩余估计](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean)。
+
+当前验证包括 **4,475 项构建**、**9,642 个定理的公理审计**、**461 个 Lean 文件**和 **260 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
@@ -624,7 +627,7 @@ Huxley、Guth–Maynard 三条零密度曲线均已证明。Ingham 界保留精�
 统一只带 `(log T)^5`。Huxley、Guth–Maynard 与合并得到的全局 `30/13` 界
 允许任意正的高度指数损失。上述估计均覆盖 `σ∈[1/2,1]`、`T≥2` 和解析重数。
 Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 的统一误差为
-`O(T (1+log T)^(7/2))`。下表九项历史短区间指数结果已完成陈述形式化。[Ingham 密度](docs/layer4-ingham-shell-log-five.md#uniform-fifth-log-bound)。
+`O(T (1+log T)^3)`。下表九项历史短区间指数结果已完成陈述形式化。[Ingham 密度](docs/layer4-ingham-shell-log-five.md#uniform-fifth-log-bound)。
 
 **目标.** 勒让德猜想（A.-M. Legendre, *Essai sur la théorie des nombres*,
 第 2 版, Courcier, Paris, 1808）：开区间 `(n²,(n+1)²)` 中有素数。`θ < 1/2` 足以推出最终成立；
@@ -760,13 +763,14 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 | `Legendre.Zeta.zeta_fourth_moment_log_four` / `zeta_fourth_moment_symmetric_log_four` | `[0,T]` 与 `[-T,T]` 上临界线四阶矩 `O(T log^4 T)` | **已证明**，覆盖全部 `T≥2` | [Layer4/ZetaFourthMomentSharp.lean](Legendre/Layer4/ZetaFourthMomentSharp.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_log_four_lower_dyadic` / `zeta_fourth_moment_order` | `[T,2T]` 上的下界和 `[0,T]` 上的 `T log^4 T` 双边量级 | **已证明**，适用于充分大的 `T` | [Layer4/ZetaFourthMomentLower.lean](Legendre/Layer4/ZetaFourthMomentLower.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_ingham_limit` | 临界线四阶矩归一化后趋于 `1/(2π²)` | **已证明** | [Layer4/ZetaFourthMomentIngham.lean](Legendre/Layer4/ZetaFourthMomentIngham.lean) |
-| `Legendre.Zeta.zeta_fourth_moment_ingham_remainder` | Ingham 主项及对 `T ≥ 2` 成立的统一误差 `O(T (1+log T)^(7/2))` | **已证明** | [Layer4/ZetaFourthMomentInghamRemainder.lean](Legendre/Layer4/ZetaFourthMomentInghamRemainder.lean) |
-| `Legendre.Zeta.tendsto_zeta_fourth_moment_short_interval_log_window` | `[T,T+H]` 上的精确四阶矩系数，覆盖 `H ≥ T/(log T)^(1/2−ε)` | **已证明** | [Layer4/ZetaFourthMomentShortInterval.lean](Legendre/Layer4/ZetaFourthMomentShortInterval.lean) |
-| `Legendre.Zeta.zeta_short_interval_large_value_measure_log_window` | 超过平方阈值 `(log T)/4` 的点集测度至少为 `c H/(log T)^2` | **已证明** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
-| `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval` | 缩放后的四阶矩对任意连续权重收敛到密度 `1/(2π²)` | **已证明** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
-| `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power` | 平方阈值 `(log T)^(3−δ)` 以上保留精确四阶矩系数 | **已证明** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
+| `Legendre.Zeta.zeta_fourth_moment_ingham_cubic_remainder` | Ingham 主项及对 `T ≥ 2` 成立的统一误差 `O(T (1+log T)^3)` | **已证明** | [Layer4/ZetaFourthMomentInghamRemainder.lean](Legendre/Layer4/ZetaFourthMomentInghamRemainder.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_log_window_cubic` | `[T,T+H]` 上的精确四阶矩系数，覆盖 `H ≥ T/(log T)^(1−ε)` | **已证明** | [Layer4/ZetaFourthMomentShortInterval.lean](Legendre/Layer4/ZetaFourthMomentShortInterval.lean) |
+| `Legendre.Zeta.zeta_short_interval_large_value_measure_inverse_log` | 超过平方阈值 `(log T)/4` 的点集测度至少为 `c H/(log T)^2` | **已证明** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log` | 缩放后的四阶矩对任意连续权重收敛到密度 `1/(2π²)` | **已证明** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power_inverse_log` | 平方阈值 `(log T)^(3−δ)` 以上保留精确四阶矩系数 | **已证明** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
 | `Legendre.Zeta.xiMellinKernel_vertical_deriv_bound` | 保留带符号的轮廓幂次，核的导数额外衰减一个高度因子 | **已证明** | [Layer4/FourthMoment/XiMellinKernelDerivative.lean](Legendre/Layer4/FourthMoment/XiMellinKernelDerivative.lean) |
 | `Legendre.Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le` | 有限 ξ 轮廓头项的均方，统一误差为三次对数阶 | **已证明** | [Layer4/FourthMoment/XiLeftMixedCorrelation.lean](Legendre/Layer4/FourthMoment/XiLeftMixedCorrelation.lean) |
+| `Legendre.Zeta.xiSmoothedZetaSquare_shell_remainder` | 完整未反射平滑项的均方主项与三次对数余项 | **已证明** | [Layer4/FourthMoment/XiSmoothedMeanRemainder.lean](Legendre/Layer4/FourthMoment/XiSmoothedMeanRemainder.lean) |
 
 每一行都直接链接到 GitHub 源码中的精确声明；点击 `Lnn` 锚点即可跳到对应行。
 
@@ -830,7 +834,7 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 | 1 | Bertrand 公设、Chebyshev 函数 `ψ(x)`、`θ(x)`、初等素数计数界 | 历史起点与定量直觉 | **已完成（Nagura）**：**[ExplicitBounds.lean](Legendre/ExplicitBounds.lean)** 与 **[Nagura.lean](Legendre/Nagura.lean)** 包含 `HasPrimeIn`、`(x,2x]` 素数定理、Chebyshev `θ` 桥、`θ/ψ/π` 显式界、**Nagura 的 `(x, 6x/5]`（`x ≥ 25`）** 以及显式 `ψ` 界；Dusart 型 PNT 强度常数仍未形式化 |
 | 2 | Riemann ζ 函数：Euler 乘积、解析延拓、函数方程、无零点区域、辐角原理、对数导数 | 所有零密度与短区间定理的起点 | **文档所列完整范围完成**：ζ 基础、显式 c=1/2000000 无零区域（高度≥3）、局部辐角原理、保留重数的全局 N(T)=O(T log T)、带误差截断 Perron 公式及公理审计 |
 | 3 | 素数计数基础：`π(x)`、`ψ(x)`、部分求和、Perron 公式、截断显式公式、带误差项的 PNT | 把 ζ 的信息转成素数计数信息 | **文档所列范围已完成**：半权 Perron 反演及截断误差、部分求和、ψ/θ/π 的经典 PNT 误差项、固定负左边界、精确原点留数及完整轮廓统一余项界的有限零点和式，以及经典误差尺度的次线性素数区间；[完整公式](docs/perron-uniform-explicit-formula.md) |
-| 4 | 零密度理论：`N(σ,T)`、Ingham 零密度估计、Huxley 的 `12/5` 估计、大筛法、Dirichlet 多项式均值估计（含 Guth–Maynard 型大值估计） | 为短区间提供密度输入 | **基础已有证明**：统一零密度指数接口、近 1 计数界、由 Hilbert 不等式推出的 Dirichlet 多项式 `O(N)` 均方误差；连续大值测度、有限加法大筛、优化间隔采样、实际两分支零点检测及实部可变样本界**已有证明**；**路线图验收齐备**：Ingham 1940 的统一五次对数界、全局 Huxley `12/5` 及实际大值输入均已证明；完整 Huxley 与 Guth–Maynard 曲线以及全局 `30/13` 已证明；Ingham 四阶矩的首项系数 `1/(2π²)` 和误差 `O(T (1+log T)^(7/2))` 已证明。[密度范围](docs/layer4-guth-central-density.md)、[四阶矩范围](docs/layer4-sharp-fourth-moment.md) |
+| 4 | 零密度理论：`N(σ,T)`、Ingham 零密度估计、Huxley 的 `12/5` 估计、大筛法、Dirichlet 多项式均值估计（含 Guth–Maynard 型大值估计） | 为短区间提供密度输入 | **基础已有证明**：统一零密度指数接口、近 1 计数界、由 Hilbert 不等式推出的 Dirichlet 多项式 `O(N)` 均方误差；连续大值测度、有限加法大筛、优化间隔采样、实际两分支零点检测及实部可变样本界**已有证明**；**路线图验收齐备**：Ingham 1940 的统一五次对数界、全局 Huxley `12/5` 及实际大值输入均已证明；完整 Huxley 与 Guth–Maynard 曲线以及全局 `30/13` 已证明；Ingham 四阶矩的首项系数 `1/(2π²)` 和误差 `O(T (1+log T)^3)` 已证明。[密度范围](docs/layer4-guth-central-density.md)、[四阶矩范围](docs/layer4-sharp-fourth-moment.md) |
 | 5 | 短区间定理：Ingham 1937、Huxley 1972、Baker–Harman 1996 的加权零密度 + 筛法、Baker–Harman–Pintz 2001 | 给出 `p_{n+1} - p_n ≪ p_n^{θ+ε}` | **陈述级已在本仓库形式化**：**[Layer5.lean](Legendre/Layer5.lean)** 含指数规范化的 `+ε`、常数与阈值约定、区间 ↔ 间隙等价，以及到 **[Conditional.lean L70](Legendre/Conditional.lean#L70)** 中粗粒度 `Prop` 的等价；深层证明 **mathlib 中没有** |
 | 6 | 显式计算层：区间算术、可验证素性证书、分段筛检查器、reflection / `native_decide` 风格的验证计算 | 覆盖有限范围 `n ≤ 7.05 × 10¹³`（以及旧纪录 `n ≤ 2 × 10⁹`） | **未形式化**；已发表计算是外部计算 |
 | 7 | 几乎素数筛法：筛权重、Chen 的 `P₂` 定理、`P_k` 估计、Buchstab/线性筛 | 形式化几乎素数路线（所有 `n` 的 `P₄`、最终 `P₂`） | mathlib 有 `Nat.IsAtMostAlmostPrime` 与 `Ω`；**没有筛法**；`P₁` 等价性见 **[Conditional.lean L190](Legendre/Conditional.lean#L190)** |

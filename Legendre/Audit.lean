@@ -476,6 +476,18 @@ import all Legendre.Layer4.FourthMoment.XiMellinKernelDerivative
 import all Legendre.Layer4.FourthMoment.DirichletMixedMean
 import all Legendre.Layer4.FourthMoment.XiMellinMixedMean
 import all Legendre.Layer4.FourthMoment.XiLeftMixedCorrelation
+import all Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates
+import all Legendre.Layer4.FourthMoment.XiSquareMixedLimit
+import all Legendre.Layer4.FourthMoment.XiRightMixedCorrelation
+import all Legendre.Layer4.FourthMoment.XiSmoothedMeanRemainder
+import all Legendre.Layer4.FourthMoment.ZetaFourthMomentCubicShell
+import all Legendre.Layer4.FourthMoment.XiPhaseAssembly
+import all Legendre.Layer4.FourthMoment.XiPhaseHighBlocks
+import all Legendre.Layer4.FourthMoment.XiPhaseLowBlocks
+import all Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy
+import all Legendre.Layer4.FourthMoment.XiPhaseFinite
+import all Legendre.Layer4.FourthMoment.XiReflectedRemainder
+import all Legendre.Layer4.FourthMoment.XiPhaseContour
 import all Legendre.Layer4.ZetaShortIntervalLargeValues
 import all Legendre.Layer4.ZetaEulerFourierMode
 import all Legendre.Layer4.ZetaEulerBernoulli
@@ -9721,7 +9733,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_zeta_weyl_two_signed_endpoints_consumer"
 
 -- Closed strip Weyl growth and all critical-line complex derivatives.
-#print axioms Legendre.Literature.ZetaWeylDerivativeBenchmark._proof_1
 #print axioms Legendre.Literature.layer4_zeta_weyl_derivative_comparator
 #print axioms Legendre.Literature.layer4_zeta_weyl_strip_comparator
 #print axioms Legendre.Zeta.poleRemovedZeta_weyl_boundary
@@ -10178,7 +10189,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sqrtArithmeticFunction_conv_self"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sqrt_div_natCast"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorPolynomialEnergy.0.Legendre.Density.Moment.sum_Icc_from_zero_eq_from_one"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.norm_integral_xiCriticalPhase_mul_polynomial_sq_le_absolute_mass._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiShortPolynomial.0.Legendre.Zeta.xiSmoothedZetaSquare_short_quarter_mean._proof_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder.0.Legendre.Zeta.sqrt_scaled_cubic_mul_sqrt_scaled_fourth"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ZetaFourthMomentShellRemainder.0.Legendre.Zeta.zeta_fourth_moment_shell_ingham_remainder._simp_1_1"
@@ -10191,13 +10201,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.zeta_fourth_moment_short_interval_relative_error
 #print axioms Legendre.Zeta.zeta_fourth_moment_short_interval_remainder
 #audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.rpow_seven_halves_le_of_le_double"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_remainder._simp_1_7"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_log_quarter_window_consumer"
 
 -- Large critical-line values on moving intervals.
@@ -10218,7 +10221,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_5"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_6"
 #audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_second_moment_short_interval_remainder._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_short_interval_large_value_measure_bound._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_large_zeta_value_on_dyadic_interval_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.zetaShortIntervalLargeValueMeasure.eq_1"
 
@@ -10230,7 +10232,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_weighted_short_interval
 #print axioms Legendre.Zeta.zeta_fourth_moment_weighted_short_interval_remainder
 #audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentWindowWeights.0.Legendre.Zeta.exists_smooth_approximation_unit_interval"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentWindowWeights.0.Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_corner_weight_consumer"
 
 -- Concentration of the fourth moment on moving intervals.
@@ -10240,16 +10241,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power
 #print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power
 #print axioms Legendre.Zeta.tendsto_zeta_second_moment_short_interval
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_7"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_8"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube._simp_1_9"
-#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_thin_set_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_thin_set_consumer._simp_1_1"
 
@@ -10343,6 +10334,133 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiLeftMixedCorrelation.0.Legendre.Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.continuous_xiMellinKernel_critical_pair"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.dirichletPolynomial_shifted_coeff"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.norm_integral_xiMellinKernel_contour_mix_dirichlet_le._simp_1_1"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_singleton_head_mean_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.xiCriticalPolynomial.eq_1"
+
+-- Smoothed mean and reflected contour estimates.
+#print axioms Legendre.Density.dirichletIndexEnergy_mask
+#print axioms Legendre.Zeta.norm_integral_phase_square_linearization_le
+#print axioms Legendre.Zeta.norm_integral_xiCriticalPhase_pair_le
+#print axioms Legendre.Zeta.norm_integral_xiPhase_contour_pair_le
+#print axioms Legendre.Zeta.norm_integral_xiRightFinite_mul_conj_critical_le
+#print axioms Legendre.Zeta.norm_integral_xiSmoothed_sub_mul_conj_critical_le
+#print axioms Legendre.Zeta.norm_integral_xiSquare_tail_mul_le
+#print axioms Legendre.Zeta.sum_Ioc_three_halves_le
+#print axioms Legendre.Zeta.tendsto_integral_xiSquare_partial_mul
+#print axioms Legendre.Zeta.xiFiniteSquare_uniform_bound
+#print axioms Legendre.Zeta.xiMellinKernel_contour_transfer
+#print axioms Legendre.Zeta.xiRightIndexEnergy_le
+#print axioms Legendre.Zeta.xiSmoothedZetaSquare_continuousOn
+#print axioms Legendre.Zeta.xiSmoothedZetaSquare_shell_remainder
+#print axioms Legendre.Zeta.xiSquareIntegralTerm_majorant
+#print axioms Legendre.Zeta.xiSquare_comparable_cutoff_bounds
+#print axioms Legendre.Zeta.zeta_fourth_moment_shell_reflection
+#print axioms Legendre.Zeta.zeta_fourth_moment_shell_sub_mixed_le
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiCriticalInterference.0.Legendre.Zeta.norm_integral_xiCriticalPhase_pair_le._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiMellinMixedMean.0.Legendre.Zeta.xiMellinKernel_contour_transfer._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiReflectedRemainder.0.Legendre.Zeta.norm_integral_phase_square_linearization_le._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiReflectedRemainder.0.Legendre.Zeta.zeta_fourth_moment_shell_reflection._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._proof_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.sum_Ioc_three_halves_le._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_8"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates.0.Legendre.Zeta.xiRightIndexEnergy_le._simp_1_9"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiRightMixedCorrelation.0.Legendre.Zeta.norm_integral_xiRightFinite_mul_conj_critical_le._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._proof_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.norm_integral_xiSquare_tail_mul_le._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.xiSmoothedZetaSquare_continuousOn._proof_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiSquareMixedLimit.0.Legendre.Zeta.xiSmoothedZetaSquare_continuousOn._simp_1_1"
+
+-- Dyadic phase estimates and cubic logarithmic error.
+#print axioms Legendre.Zeta.exists_fourthMoment_rectangle_cutoffs
+#print axioms Legendre.Zeta.norm_integral_xiFinite_mul_phase_polynomial_le
+#print axioms Legendre.Zeta.norm_integral_xiPhase_high_block_le
+#print axioms Legendre.Zeta.norm_integral_xiPhase_low_block_le
+#print axioms Legendre.Zeta.norm_integral_xiPhase_mul_le_of_energy
+#print axioms Legendre.Zeta.norm_integral_xiSmoothed_mul_phase_polynomial_le
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_cubic_window
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_log_window_cubic
+#print axioms Legendre.Zeta.xiCriticalEnergy.eq_1
+#print axioms Legendre.Zeta.xiCriticalEnergy_half_le
+#print axioms Legendre.Zeta.xiCriticalEnergy_top_blocks_le
+#print axioms Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le
+#print axioms Legendre.Zeta.xiPhase_rectangle_size
+#print axioms Legendre.Zeta.xiQuarter_subset_mass_le
+#print axioms Legendre.Zeta.zeta_fourth_moment_ingham_cubic_remainder
+#print axioms Legendre.Zeta.zeta_fourth_moment_shell_cubic_remainder
+#print axioms Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_relative_error
+#print axioms Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._proof_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._proof_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_10"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_11"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_12"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_8"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalEnergy_half_le._simp_1_9"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le._proof_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseDyadicEnergy.0.Legendre.Zeta.xiCriticalPolynomial_top_blocks_mean_le._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.XiPhaseLowBlocks.0.Legendre.Zeta.norm_integral_xiPhase_low_block_le._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentShortInterval.0.Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder._simp_1_7"
+
+-- Fourth moment estimates and independent checks.
+#print axioms Legendre.Literature.XiSmoothedMeanBenchmark._proof_1
+#print axioms Legendre.Literature.layer4_fourth_moment_cubic_window_comparator
+#print axioms Legendre.Literature.layer4_ingham_cubic_remainder_comparator
+#print axioms Legendre.Literature.layer4_xi_smoothed_mean_comparator
+#print axioms Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log
+#print axioms Legendre.Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le_inverse_log
+#print axioms Legendre.Zeta.one_add_cube_div_fourth_le
+#print axioms Legendre.Zeta.tendsto_inverse_log_window_of_sqrt
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power_inverse_log
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power_inverse_log
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log
+#print axioms Legendre.Zeta.tendsto_zeta_fourth_moment_weighted_short_interval_inverse_log
+#print axioms Legendre.Zeta.tendsto_zeta_second_moment_short_interval_inverse_log
+#print axioms Legendre.Zeta.zeta_fourth_moment_weighted_short_interval_remainder_inverse_log
+#print axioms Legendre.Zeta.zeta_short_interval_large_value_measure_cubic_bound
+#print axioms Legendre.Zeta.zeta_short_interval_large_value_measure_inverse_log
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_8"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.eventually_exists_zeta_critical_sq_ge_log_cube_inverse_log._simp_1_9"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentConcentration.0.Legendre.Zeta.tendsto_zeta_fourth_moment_below_log_power_inverse_log._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaFourthMomentWindowWeights.0.Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.ZetaShortIntervalLargeValues.0.Legendre.Zeta.zeta_short_interval_large_value_measure_cubic_bound._simp_1_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_fourth_moment_log_three_quarters_window_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_large_values_inverse_log_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_right_empty_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_smoothed_double_consumer"

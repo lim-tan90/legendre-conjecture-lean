@@ -172,11 +172,11 @@ literal comparator `layer4_ingham_fourth_moment_main_term_comparator`.
 
 ## Quantitative remainder
 
-The theorem `Legendre.Zeta.zeta_fourth_moment_ingham_remainder` proves
-that a single absolute constant `C > 0` works at every real `T ≥ 2`:
+The theorem `Legendre.Zeta.zeta_fourth_moment_ingham_cubic_remainder` proves
+the following bound with a single absolute constant `C > 0` for every real `T ≥ 2`.
 
 ```text
-|∫₀ᵀ |ζ(1/2 + it)|⁴ dt − T (log T)⁴/(2π²)| ≤ C T (1+log T)^(7/2).
+|∫₀ᵀ |ζ(1/2 + it)|⁴ dt − T (log T)⁴/(2π²)| ≤ C T (1+log T)^3.
 ```
 
 A small fixed proportion of the height gives a polynomial cutoff with
@@ -192,36 +192,36 @@ The endpoint Hilbert estimate for an arbitrary coefficient vector
 `a` uses `∑ n |a_n|²` and `(∑ |a_n|)²`. For the critical divisor
 coefficients this gives `O(T (1+log T)^3)` as the diagonal error, and
 the phase estimate bounds the cross integral by `O(T (1+log T)^2)`.
-Cauchy–Schwarz pairs the cubic-log squared approximation error with
-the fourth-log squared norm to give the exponent `7/2` on a shell.
-Successive halving sums the shell errors. The previously proved
-fourth-moment upper bound handles the bounded initial heights.
+The [unreflected estimate](#unreflected-smoothed-mean) and
+[reflected mixed integral](#reflected-mixed-integral) retain the
+cubic logarithm on each shell. Successive halving sums these shell
+errors. The fourth-moment upper bound handles bounded initial heights.
 
-The literal statement is `InghamFourthMomentRemainder`, witnessed by
-`layer4_ingham_fourth_moment_remainder_comparator`. An independent
-consumer applies the theorem at `T = 2`.
-
+The literal statement is `InghamFourthMomentCubicRemainder`, witnessed by
+`layer4_ingham_cubic_remainder_comparator`. An independent consumer
+applies the theorem at `T = 2`. The previous seven-halves result
+remains available as a corollary.
 
 ## Moving intervals
 
 For `T ≥ 2` and every `0 ≤ H ≤ T`,
-`Legendre.Zeta.zeta_fourth_moment_short_interval_remainder` proves
+`Legendre.Zeta.zeta_fourth_moment_short_interval_cubic_remainder` proves
 
 ```text
-∫_T^(T+H) |ζ(1/2 + it)|⁴ dt = H (log T)⁴/(2π²) + O(T (1+log T)^(7/2)).
+∫_T^(T+H) |ζ(1/2 + it)|⁴ dt = H (log T)⁴/(2π²) + O(T (1+log T)^3).
 ```
 
 The proof subtracts the two cumulative integrals and uses
 `0 ≤ log(T+H)−log T ≤ H/T`. Replacing the difference of the cumulative main
 terms by `H (log T)^4/(2π²)` costs `O(H (1+log T)^3)`.
-For positive lengths the normalized error is `O((T/H)/√log T)` whenever
+For positive lengths the normalized error is `O((T/H)/log T)` whenever
 `log T ≥ 1`. It tends to zero for any moving window with
-`(T/H)/√log T → 0`, in particular when `H ≥ T/(log T)^(1/2−ε)`
+`(T/H)/log T → 0`, in particular when `H ≥ T/(log T)^(1−ε)`
 eventually for fixed `ε > 0`.
 
-The literal comparison is `InghamFourthMomentShortInterval`, proved by
-`layer4_fourth_moment_short_interval_comparator`. An independent consumer
-uses `H = T/(log T)^(1/4)`.
+The literal comparison is `InghamFourthMomentCubicWindow`, proved by
+`layer4_fourth_moment_cubic_window_comparator`. Independent consumers
+use `H = T/(log T)^(1/4)` and `H = T/(log T)^(3/4)`.
 
 
 ## Large values on moving intervals
@@ -229,10 +229,10 @@ uses `H = T/(log T)^(1/4)`.
 Write `V(T,H)` for the Lebesgue measure of the ordinates in `[T,T+H]`
 with `|ζ(1/2+it)|² ≥ (log T)/4`. For `T ≥ 2`, `log T ≥ 1`,
 and `D T ≤ H log T` with `H ≤ T`, the theorem
-`zeta_short_interval_large_value_measure_bound` proves
+`zeta_short_interval_large_value_measure_cubic_bound` proves
 
 ```text
-H² ≤ K V(T,H) (H (log T)² + T (log T)^(3/2))
+H² ≤ K V(T,H) (H (log T)² + T log T)
 ```
 
 with absolute constants `K,D>0`. The local second moment is
@@ -241,12 +241,11 @@ surplus of at least `H log T/2` under the length condition. Cauchy–Schwarz
 bounds the square of that surplus by the measure of the superlevel set times
 the local fourth moment.
 
-For all sufficiently large `T`, the length condition holds whenever
-`T/√log T ≤ H ≤ T`. The first term in the parentheses then bounds the
-second, yielding `V(T,H) ≥ c H/(log T)^2`. The literal comparator is
-`ZetaShortIntervalLargeValuesBenchmark`. An independent consumer extracts
-an actual large value on every sufficiently high dyadic interval.
-
+Taking `D ≥ 1` ensures that the first term in parentheses bounds
+the second. Thus `V(T,H) ≥ c H/(log T)^2` throughout the range
+`D T/log T ≤ H ≤ T`. The comparator is `ZetaShortIntervalLargeValuesBenchmark`.
+Independent consumers check the endpoint `H = D T/log T` and extract an
+actual large value on every sufficiently high dyadic interval.
 
 ## Weighted moving intervals
 
@@ -256,12 +255,12 @@ weighted fourth moment after the substitution `t = T+Hx` satisfies
 ```text
 ∫₀¹ w(x) |ζ(1/2+i(T+Hx))|⁴ dx
   = ((log T)⁴/(2π²)) ∫₀¹ w(x) dx
-    + O((T/H) (1+log T)^(7/2) (|w(1)| + ∫₀¹ |w'(x)| dx)).
+    + O((T/H) (1+log T)^3 (|w(1)| + ∫₀¹ |w'(x)| dx)).
 ```
 
 The moving-interval bound controls the primitive on every prefix of the
 unit interval with one constant. Integration by parts gives the weighted
-error. If `(T/H)/√log T → 0`, the normalized mass for the constant weight
+error. If `(T/H)/log T → 0`, the normalized mass for the constant weight
 is bounded and tends to `1/(2π²)`. Uniform approximation by Bernstein
 polynomials extends the limiting statement to all continuous weights.
 
@@ -271,8 +270,8 @@ consumer uses the weight `|x−1/2|` and verifies the limit `1/(8π²)`.
 
 ## Concentration of the fourth moment
 
-Suppose `0 < H ≤ T` eventually and `(T/H)/√log T → 0`. For every fixed
-`δ > 0` let `S(T,H)` consist of the ordinates in `[T,T+H]) with
+Suppose `0 < H ≤ T` eventually and `(T/H)/log T → 0`. For every fixed
+`δ > 0` let `S(T,H)` consist of the ordinates in `[T,T+H]` with
 `|ζ(1/2+it)|² ≥ (log T)^(3−δ)`. Then
 
 ```text
@@ -340,14 +339,66 @@ The comparator is `XiFiniteHeadMeanBenchmark`. The independent
 singleton check replaces the critical mean by the exact shell length
 `T/2`.
 
+### Unreflected smoothed mean
+
+Write `F(t) = xiSmoothedZetaSquare (1/2+it)` and let `P_M` be the critical
+divisor polynomial. On the line `Re w = 1`, the coefficients for
+`M < n ≤ N` have absolute values `d(n)/n^(3/2)`.
+`XiRightCoefficientEstimates` bounds their index energy by
+`O((1+log M)^3/M)`, uniformly in `N`. For the absolute mass squared,
+Cauchy–Schwarz gives the product of the tails of `d(n)^2/n^(3/2)`
+and `1/n^(3/2)`. The latter is at most `2/√M` by the integral test.
+
+In `XiRightMixedCorrelation` the two masks have disjoint support.
+The mixed diagonal vanishes, and the scaling `r = √M` balances the
+two index energies. The resulting correlation is `O(T (1+log M)^3)`.
+`XiSquareMixedLimit` supplies a summable majorant on every compact
+height interval, so the upper cutoff can tend to infinity. Together
+with the left-line estimate this bounds the integral of
+`(F-P_M) conj(P_M)` by `O(T (1+log T)^3)` for every `1 ≤ M ≤ T`.
+
+At the fixed proportional cutoff, the squared error integral has
+the same bound. Expanding the square now gives
+
+```
+∫_[T/2,T] |F(t)|² dt = T log⁴ T/(8π²) + O(T (1+log T)³).
+```
+
+`XiSmoothedMeanBenchmark` checks the exact coefficient and exponent.
+Independent consumers check the empty right mask and the doubled
+main coefficient.
+
+### Reflected mixed integral
+
+Let `θ = xiCriticalPhase`. The reflection formula gives two copies of
+the unreflected mean and twice the real part of the integral of `θ F²`.
+The identity `F² = 2 F P_M − P_M² + (F−P_M)²` leaves only the integral
+of `θ F P_M` to estimate. The phase has unit norm, so the squared error
+costs at most its unweighted mean square. The short polynomial square
+costs two logarithms. See `XiReflectedRemainder`.
+
+Choose `N = ⌈10T⌉` and `M = ⌊aT⌋` for a sufficiently small fixed
+positive `a`. The phase frequency is at least `1 + log N + log M`
+throughout the shell. For the initial head take `k = 0`. For each
+successive contour block `2^(k−1) N < n ≤ 2^k N`, split the critical
+polynomial at `K = ⌊M/2^(6k)⌋`.
+
+* For `m ≤ K`, the inequality `nm ≤ NM` keeps the phase derivative
+  at least one. The signed Mellin estimate, the left shift and
+  `√(2^k N) √K ≤ N/2^(2k)` give a bound
+  `O(N (1+log N)^2 (k+1)/2^k)` in `XiPhaseLowBlocks`.
+* For `K < m ≤ M`, each halving costs one cubic logarithm in
+  coefficient energy. Thus the mean square is `O(k T (1+log T)^3)`,
+  including when `K = 0`. In `XiPhaseHighBlocks` the weighted product
+  inequality with weight `(3/4)^(k−1)` pairs this with the geometrically
+  decaying contour mean square. Both resulting series converge.
+
+`XiPhaseAssembly` sums the bounds and passes to the complete contour
+using dominated convergence. `ZetaFourthMomentCubicShell` then gives
+the shell coefficient `1/(4π²)` with error `O(T (1+log T)^3)`.
+
 ### Remaining estimates
 
-The Layer 4 roadmap acceptance criteria are fulfilled. The next
-fourth-moment refinement is to improve the proved full-integral error
-from `O(T (1+log T)^(7/2))` to `O(T (1+log T)^3)`. The present
-comparison controls the left-line remainder of the finite head.
-Cubic-log bounds for the mixed integrals with the omitted middle and
-tail, including the terms with the reflected phase, remain open along
-this proof route. Formalizing the lower coefficients of the
-degree-four moment polynomial and a power-saving remainder would
-require further estimates.
+The Layer 4 roadmap acceptance criteria are fulfilled. Determining
+the lower coefficients of the degree-four moment polynomial and
+proving a power-saving remainder remain open in this repository.

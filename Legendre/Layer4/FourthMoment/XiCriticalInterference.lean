@@ -53,6 +53,66 @@ theorem norm_integral_xiCriticalPhase_log_phase_le (A B w : ℝ) (hA : 0 < A)
   simpa only [div_one] using norm_integral_unit_phase_le hAB (by norm_num : (0 : ℝ) < 1) hν hgap hinc hp
     (fun t _ => by rw [norm_mul,norm_xiCriticalPhase,norm_realPhase,mul_one])
 
+/-- Bilinear phase cancellation for arbitrary finite supports below
+the stationary frequency, uniformly on every positive subinterval. -/
+theorem norm_integral_xiCriticalPhase_pair_le (S U : Finset ℕ) (a b : ℕ → ℂ)
+    {A B : ℝ} (hA : 0 < A) (hAB : A ≤ B)
+    (hgap : ∀ n ∈ S, ∀ m ∈ U, ∀ t ∈ Icc A B,
+      1+Real.log n+Real.log m ≤ xiCriticalFrequency t) :
+    ‖∫ t : ℝ in A..B, subsetPolynomial S a t*(xiCriticalPhase t*subsetPolynomial U b t)‖ ≤
+      2*(∑ n ∈ S, ‖a n‖)*(∑ m ∈ U, ‖b m‖) := by
+  let F := fun n m : ℕ => fun t : ℝ => (a n*b m)*
+    (xiCriticalPhase t*realPhase (-(Real.log n+Real.log m)) t)
+  have hphase : Continuous xiCriticalPhase := continuous_iff_continuousAt.2
+    (fun t => (xiCriticalPhase_hasDerivAt t).continuousAt)
+  have hF (n m : ℕ) : Continuous (F n m) :=
+    continuous_const.mul (hphase.mul (continuous_realPhase _))
+  have hpoint (t : ℝ) :
+      subsetPolynomial S a t*(xiCriticalPhase t*subsetPolynomial U b t) = ∑ n ∈ S, ∑ m ∈ U, F n m t := by
+    unfold subsetPolynomial exponentialSum
+    simp only [Finset.mul_sum,Finset.sum_mul]
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro n hn
+    apply Finset.sum_congr rfl
+    intro m hm
+    dsimp only [F]
+    rw [show -(Real.log n+Real.log m) = -Real.log n+(-Real.log m) by ring,
+      ← realPhase_add_frequency]
+    ring
+  have hInt : (∫ t : ℝ in A..B, subsetPolynomial S a t*(xiCriticalPhase t*subsetPolynomial U b t)) =
+      ∑ n ∈ S, ∑ m ∈ U, (a n*b m)*
+        (∫ t : ℝ in A..B, xiCriticalPhase t*realPhase (-(Real.log n+Real.log m)) t) := by
+    simp_rw [hpoint]
+    rw [intervalIntegral.integral_finsetSum (s := S) (fun n _ =>
+      (continuous_finsetSum U fun m _ => hF n m).intervalIntegrable (μ := volume) _ _)]
+    apply Finset.sum_congr rfl
+    intro n hn
+    rw [intervalIntegral.integral_finsetSum (s := U) (fun m _ =>
+      (hF n m).intervalIntegrable (μ := volume) _ _)]
+    apply Finset.sum_congr rfl
+    intro m hm
+    exact intervalIntegral.integral_const_mul _ _
+  rw [hInt]
+  have hkernel (n m : ℕ) (hn : n ∈ S) (hm : m ∈ U) :
+      ‖∫ t : ℝ in A..B, xiCriticalPhase t*realPhase (-(Real.log n+Real.log m)) t‖ ≤ 2 := by
+    apply norm_integral_xiCriticalPhase_log_phase_le _ _ _ hA hAB
+    intro t ht
+    linarith only [hgap n hn m hm t ht]
+  apply (norm_sum_le _ _).trans
+  calc
+    _ ≤ ∑ n ∈ S, ∑ m ∈ U, (2*‖a n‖)*‖b m‖ := by
+      apply Finset.sum_le_sum
+      intro n hn
+      apply (norm_sum_le _ _).trans
+      apply Finset.sum_le_sum
+      intro m hm
+      rw [norm_mul,norm_mul]
+      exact (mul_le_mul_of_nonneg_left (hkernel n m hn hm) (by positivity)).trans_eq (by ring)
+    _ = 2*(∑ n ∈ S, ‖a n‖)*(∑ m ∈ U, ‖b m‖) := by
+      simp_rw [← Finset.mul_sum]
+      rw [← Finset.sum_mul,← Finset.mul_sum]
+
 /-- If the short polynomial's largest logarithmic pair lies below the
 Gamma phase slope, its cross integral costs at most length times energy. -/
 theorem norm_integral_xiCriticalPhase_mul_polynomial_sq_le_absolute_mass (M : ℕ)
@@ -61,61 +121,21 @@ theorem norm_integral_xiCriticalPhase_mul_polynomial_sq_le_absolute_mass (M : �
       2*(∑ n ∈ Finset.Icc 1 M, ‖verticalCoefficients zetaSquareCoefficient (1/2) n‖)^2 := by
   let S := Finset.Icc 1 M
   let a := verticalCoefficients zetaSquareCoefficient (1/2)
-  let F := fun n m : ℕ => fun t : ℝ => (a n*a m)*
-    (xiCriticalPhase t*realPhase (-(Real.log n+Real.log m)) t)
-  have hphase : Continuous xiCriticalPhase := continuous_iff_continuousAt.2
-    (fun t => (xiCriticalPhase_hasDerivAt t).continuousAt)
-  have hF (n m : ℕ) : Continuous (F n m) :=
-    continuous_const.mul (hphase.mul (continuous_realPhase _))
-  have hpoint (t : ℝ) :
-      xiCriticalPhase t*(xiCriticalPolynomial M t)^2 = ∑ n ∈ S, ∑ m ∈ S, F n m t := by
-    unfold xiCriticalPolynomial subsetPolynomial exponentialSum
-    simp only [pow_two,Finset.sum_mul,Finset.mul_sum]
-    apply Finset.sum_congr rfl
-    intro n hn
-    apply Finset.sum_congr rfl
-    intro m hm
-    dsimp only [F,a]
-    rw [show -(Real.log n+Real.log m) = -Real.log n+(-Real.log m) by ring,
-      ← realPhase_add_frequency]
-    ring
-  have hInt : (∫ t : ℝ in T/2..T, xiCriticalPhase t*(xiCriticalPolynomial M t)^2) =
-      ∑ n ∈ S, ∑ m ∈ S, (a n*a m)*
-        (∫ t : ℝ in T/2..T, xiCriticalPhase t*realPhase (-(Real.log n+Real.log m)) t) := by
-    simp_rw [hpoint]
-    rw [intervalIntegral.integral_finsetSum (s := S) (fun n _ =>
-      (continuous_finsetSum S fun m _ => hF n m).intervalIntegrable (μ := volume) _ _)]
-    apply Finset.sum_congr rfl
-    intro n hn
-    rw [intervalIntegral.integral_finsetSum (s := S) (fun m _ =>
-      (hF n m).intervalIntegrable (μ := volume) _ _)]
-    apply Finset.sum_congr rfl
-    intro m hm
-    exact intervalIntegral.integral_const_mul _ _
-  rw [hInt]
-  have hkernel (n m : ℕ) (hn : n ∈ S) (hm : m ∈ S) :
-      ‖∫ t : ℝ in T/2..T, xiCriticalPhase t*realPhase (-(Real.log n+Real.log m)) t‖ ≤ 2 := by
-    apply norm_integral_xiCriticalPhase_log_phase_le _ _ _ (by positivity) (by linarith only [hT])
-    intro t ht
+  have h := norm_integral_xiCriticalPhase_pair_le S S a a
+    (show 0 < T/2 by positivity) (show T/2 ≤ T by linarith only [hT]) (by
+    intro n hn m hm t ht
     have hn₀ : (0 : ℝ) < n := by exact_mod_cast (Finset.mem_Icc.mp hn).1
     have hm₀ : (0 : ℝ) < m := by exact_mod_cast (Finset.mem_Icc.mp hm).1
     have h₁ := Real.log_le_log hn₀ (show (n : ℝ) ≤ M by exact_mod_cast (Finset.mem_Icc.mp hn).2)
     have h₂ := Real.log_le_log hm₀ (show (m : ℝ) ≤ M by exact_mod_cast (Finset.mem_Icc.mp hm).2)
-    linarith only [h₁,h₂,hgap t ht]
-  apply (norm_sum_le _ _).trans
-  calc
-    _ ≤ ∑ n ∈ S, ∑ m ∈ S, (2*‖a n‖)*‖a m‖ := by
-      apply Finset.sum_le_sum
-      intro n hn
-      apply (norm_sum_le _ _).trans
-      apply Finset.sum_le_sum
-      intro m hm
-      rw [norm_mul,norm_mul]
-      exact (mul_le_mul_of_nonneg_left (hkernel n m hn hm) (by positivity)).trans_eq (by ring)
-    _ = 2*(∑ n ∈ S, ‖a n‖)^2 := by
-      simp_rw [← Finset.mul_sum]
-      rw [← Finset.sum_mul,← Finset.mul_sum]
-      ring
+    linarith only [h₁,h₂,hgap t ht])
+  have he (t : ℝ) : xiCriticalPhase t*(xiCriticalPolynomial M t)^2 =
+      subsetPolynomial S a t*(xiCriticalPhase t*subsetPolynomial S a t) := by
+    change xiCriticalPhase t*(xiCriticalPolynomial M t)^2 =
+      xiCriticalPolynomial M t*(xiCriticalPhase t*xiCriticalPolynomial M t)
+    ring
+  simp_rw [he]
+  exact h.trans_eq (by dsimp only [S,a]; ring)
 
 /-- If the short polynomial's largest logarithmic pair lies below the
 Gamma phase slope, its cross integral costs at most length times energy. -/

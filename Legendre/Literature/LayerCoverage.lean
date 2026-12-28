@@ -54,6 +54,15 @@ def InghamFourthMomentRemainder : Prop :=
 theorem layer4_ingham_fourth_moment_remainder_comparator : InghamFourthMomentRemainder :=
   Zeta.zeta_fourth_moment_ingham_remainder
 
+/-- Ingham's fourth-moment main term with the cubic logarithmic error. -/
+def InghamFourthMomentCubicRemainder : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 2 ≤ T →
+    |(∫ t : ℝ in 0..T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)-
+      T*(Real.log T)^4/(2*Real.pi^2)| ≤ C*T*(1+Real.log T)^3
+
+theorem layer4_ingham_cubic_remainder_comparator : InghamFourthMomentCubicRemainder :=
+  Zeta.zeta_fourth_moment_ingham_cubic_remainder
+
 /-- The exact leading coefficient on moving critical-line intervals at a
 fixed logarithmic margin above the remainder scale. -/
 def InghamFourthMomentShortInterval : Prop :=
@@ -65,35 +74,46 @@ def InghamFourthMomentShortInterval : Prop :=
 theorem layer4_fourth_moment_short_interval_comparator : InghamFourthMomentShortInterval :=
   fun _ _ => Zeta.tendsto_zeta_fourth_moment_short_interval_log_window
 
+/-- The exact leading coefficient on moving critical-line intervals at a
+fixed logarithmic margin above the remainder scale. -/
+def InghamFourthMomentCubicWindow : Prop :=
+  ∀ (H : ℝ → ℝ) (ε : ℝ), 0 < ε →
+    (∀ᶠ T : ℝ in atTop, T/(Real.log T)^(1-ε) ≤ H T ∧ H T ≤ T) →
+    Tendsto (fun T : ℝ => (∫ t : ℝ in T..T+H T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/
+      (H T*(Real.log T)^4)) atTop (𝓝 (1/(2*Real.pi^2)))
+
+theorem layer4_fourth_moment_cubic_window_comparator : InghamFourthMomentCubicWindow :=
+  fun _ _ => Zeta.tendsto_zeta_fourth_moment_log_window_cubic
+
 /-- A measure bound for large critical-line values in moving intervals. -/
 def ZetaShortIntervalLargeValuesBenchmark : Prop :=
-  ∃ c T₀ : ℝ, 0 < c ∧ 2 ≤ T₀ ∧ ∀ T H : ℝ, T₀ ≤ T →
-    T/√(Real.log T) ≤ H → H ≤ T →
+  ∃ c D : ℝ, 0 < c ∧ 1 ≤ D ∧ ∀ T H : ℝ, 2 ≤ T → 1 ≤ Real.log T →
+    D*T ≤ H*Real.log T → H ≤ T →
     c*H/(Real.log T)^2 ≤
       volume.real {t ∈ Icc T (T+H) |
         Real.log T/4 ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2}
 
 theorem layer4_short_interval_large_values_comparator : ZetaShortIntervalLargeValuesBenchmark :=
-  Zeta.zeta_short_interval_large_value_measure_log_window
+  Zeta.zeta_short_interval_large_value_measure_inverse_log
 
 /-- The rescaled fourth moment paired with any fixed continuous test function. -/
 def ZetaFourthMomentWindowWeightBenchmark : Prop :=
   ∀ H w : ℝ → ℝ, Continuous w →
     (∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T) →
-    Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0) →
+    Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0) →
     Tendsto (fun T : ℝ => (∫ x : ℝ in 0..1,
       w x*‖riemannZeta ((1/2 : ℂ)+((T+H T*x : ℝ) : ℂ)*Complex.I)‖^4)/(Real.log T)^4)
       atTop (𝓝 ((1/(2*Real.pi^2))*(∫ x : ℝ in 0..1, w x)))
 
 theorem layer4_fourth_moment_window_weight_comparator : ZetaFourthMomentWindowWeightBenchmark :=
-  fun _ _ => Zeta.tendsto_zeta_fourth_moment_continuous_short_interval
+  fun _ _ => Zeta.tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log
 
 /-- A vanishing relative measure of high values can carry the full
 fourth-moment coefficient on a moving interval. -/
 def ZetaFourthMomentConcentrationBenchmark : Prop :=
   ∀ (H : ℝ → ℝ) (δ : ℝ), 0 < δ →
     (∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T) →
-    Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0) →
+    Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0) →
     (Tendsto (fun T : ℝ => (∫ t in {t ∈ Icc T (T+H T) |
       (Real.log T)^(3-δ) ≤ ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2},
       ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/(H T*(Real.log T)^4))
@@ -104,8 +124,8 @@ def ZetaFourthMomentConcentrationBenchmark : Prop :=
 
 theorem layer4_fourth_moment_concentration_comparator : ZetaFourthMomentConcentrationBenchmark :=
   fun _ δ hδ hH hLength => ⟨
-    Zeta.tendsto_zeta_fourth_moment_above_log_power hδ hH hLength,
-    Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le δ hH hLength⟩
+    Zeta.tendsto_zeta_fourth_moment_above_log_power_inverse_log hδ hH hLength,
+    Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le_inverse_log δ hH hLength⟩
 
 /-- A height derivative for the signed normalized Mellin kernel. -/
 def XiMellinKernelHeightDerivativeBenchmark : Prop :=
@@ -127,6 +147,15 @@ def XiFiniteHeadMeanBenchmark : Prop :=
 
 theorem layer4_xi_finite_head_mean_comparator : XiFiniteHeadMeanBenchmark :=
   Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le
+
+/-- Mean square of the complete unreflected smoothed term on a height shell. -/
+def XiSmoothedMeanBenchmark : Prop :=
+  ∃ C T₀ : ℝ, 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →
+    |(∫ t : ℝ in T/2..T, ‖Zeta.xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2)-
+      T*(Real.log T)^4/(8*Real.pi^2)| ≤ C*T*(1+Real.log T)^3
+
+theorem layer4_xi_smoothed_mean_comparator : XiSmoothedMeanBenchmark :=
+  Zeta.xiSmoothedZetaSquare_shell_remainder
 
 /-- The proved upper and lower bounds have Ingham's height and logarithm powers. -/
 def ZetaFourthMomentOrder : Prop :=

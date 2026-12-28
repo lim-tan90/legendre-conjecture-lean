@@ -15,19 +15,19 @@ open scoped Topology
 
 /-- The fourth moment on a moving window has the same leading density against
 any continuously differentiable weight on the rescaled unit interval. -/
-theorem zeta_fourth_moment_weighted_short_interval_remainder :
+theorem zeta_fourth_moment_weighted_short_interval_remainder_inverse_log :
     ∃ C : ℝ, 0 < C ∧ ∀ (T H : ℝ) (w : ℝ → ℝ), 2 ≤ T → 0 < H → H ≤ T →
       ContDiff ℝ 1 w →
       |(∫ x : ℝ in 0..1, w x*‖riemannZeta ((1/2 : ℂ)+((T+H*x : ℝ) : ℂ)*I)‖^4)-
         (Real.log T)^4/(2*Real.pi^2)*(∫ x : ℝ in 0..1, w x)| ≤
-        C*(T/H)*(1+Real.log T)^(7/2 : ℝ)*(|w 1|+(∫ x : ℝ in 0..1, |deriv w x|)) := by
-  obtain ⟨C,hC,hMoment⟩ := zeta_fourth_moment_short_interval_remainder
+        C*(T/H)*(1+Real.log T)^3*(|w 1|+(∫ x : ℝ in 0..1, |deriv w x|)) := by
+  obtain ⟨C,hC,hMoment⟩ := zeta_fourth_moment_short_interval_cubic_remainder
   refine ⟨C,hC,?_⟩
   intro T H w hT hH hHT hw
   let f : ℝ → ℝ := fun t => ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^4
   let q := (Real.log T)^4/(2*Real.pi^2)
   let g := fun x : ℝ => f (T+H*x)-q
-  let K := C*(T/H)*(1+Real.log T)^(7/2 : ℝ)
+  let K := C*(T/H)*(1+Real.log T)^3
   have hf : Continuous f := zeta_critical_continuous.norm.pow 4
   have hfc : Continuous (fun x : ℝ => f (T+H*x)) :=
     hf.comp (continuous_const.add (continuous_const.mul continuous_id))
@@ -41,7 +41,7 @@ theorem zeta_fourth_moment_weighted_short_interval_remainder :
         intervalIntegral.smul_integral_comp_add_mul,intervalIntegral.integral_const]
       simp [smul_eq_mul]
       ring
-    have hh : |H*(∫ y in 0..x, g y)| ≤ C*T*(1+Real.log T)^(7/2 : ℝ) := by
+    have hh : |H*(∫ y in 0..x, g y)| ≤ C*T*(1+Real.log T)^3 := by
       rw [he]
       change |(∫ t in T..T+H*x, f t)-H*x*(Real.log T)^4/(2*Real.pi^2)| ≤ _ at hin
       simpa only [q,mul_div_assoc] using hin
@@ -60,18 +60,18 @@ theorem zeta_fourth_moment_weighted_short_interval_remainder :
 
 /-- A fixed smooth weight on the rescaled window has the limiting constant
 density `1/(2π²)` whenever the moving interval is above the error scale. -/
-theorem tendsto_zeta_fourth_moment_weighted_short_interval {H w : ℝ → ℝ}
+theorem tendsto_zeta_fourth_moment_weighted_short_interval_inverse_log {H w : ℝ → ℝ}
     (hw : ContDiff ℝ 1 w) (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     Tendsto (fun T : ℝ => (∫ x : ℝ in 0..1,
       w x*‖riemannZeta ((1/2 : ℂ)+((T+H T*x : ℝ) : ℂ)*I)‖^4)/(Real.log T)^4)
       atTop (𝓝 ((1/(2*Real.pi^2))*(∫ x : ℝ in 0..1, w x))) := by
-  obtain ⟨C,hC,hbound⟩ := zeta_fourth_moment_weighted_short_interval_remainder
+  obtain ⟨C,hC,hbound⟩ := zeta_fourth_moment_weighted_short_interval_remainder_inverse_log
   let V := |w 1|+(∫ x : ℝ in 0..1, |deriv w x|)
   have hV : 0 ≤ V := add_nonneg (abs_nonneg _) (intervalIntegral.integral_nonneg
     (by norm_num) (fun _ _ => abs_nonneg _))
   apply tendsto_iff_dist_tendsto_zero.2
-  have hUpper := (tendsto_const_nhds (x := 16*C*V)).mul hLength
+  have hUpper := (tendsto_const_nhds (x := 8*C*V)).mul hLength
   rw [mul_zero] at hUpper
   apply squeeze_zero' (Eventually.of_forall fun _ => dist_nonneg) _ hUpper
   filter_upwards [eventually_ge_atTop (2 : ℝ),Real.tendsto_log_atTop.eventually_ge_atTop 1,hH]
@@ -87,17 +87,17 @@ theorem tendsto_zeta_fourth_moment_weighted_short_interval {H w : ℝ → ℝ}
   have he : J/L^4-q*A = (J-(q*A)*L^4)/L^4 := by
     rw [sub_div,mul_div_cancel_right₀ _ hden.ne']
   rw [Real.dist_eq,show 1/(2*Real.pi^2) = q by simp [q,one_div]]
-  change |J/L^4-q*A| ≤ (16*C*V)*((T/H T)*L^(-(1/2 : ℝ)))
+  change |J/L^4-q*A| ≤ (8*C*V)*((T/H T)*L^(-1 : ℝ))
   rw [he,abs_div,abs_of_pos hden]
-  have hB : |J-(q*A)*L^4| ≤ C*(T/H T)*(1+L)^(7/2 : ℝ)*V := by
+  have hB : |J-(q*A)*L^4| ≤ C*(T/H T)*(1+L)^3*V := by
     convert hbound T (H T) w hT hHp hHT hw using 2
     dsimp [q,L,A]
     ring
   calc
-    _ ≤ C*(T/H T)*(1+L)^(7/2 : ℝ)*V/L^4 := div_le_div_of_nonneg_right hB hden.le
-    _ = C*(T/H T)*V*((1+L)^(7/2 : ℝ)/L^4) := by ring
-    _ ≤ C*(T/H T)*V*(16*L^(-(1/2 : ℝ))) :=
-      mul_le_mul_of_nonneg_left (one_add_rpow_seven_halves_div_fourth_le hlog) (by positivity)
+    _ ≤ C*(T/H T)*(1+L)^3*V/L^4 := div_le_div_of_nonneg_right hB hden.le
+    _ = C*(T/H T)*V*((1+L)^3/L^4) := by ring
+    _ ≤ C*(T/H T)*V*(8*L^(-1 : ℝ)) :=
+      mul_le_mul_of_nonneg_left (one_add_cube_div_fourth_le hlog) (by positivity)
     _ = _ := by ring
 
 
@@ -126,9 +126,9 @@ private theorem exists_smooth_approximation_unit_interval {w : ℝ → ℝ} (hw 
 
 /-- The rescaled fourth-moment measures on the unit interval converge
 against every continuous weight to constant density `1/(2π²)`. -/
-theorem tendsto_zeta_fourth_moment_continuous_short_interval {H w : ℝ → ℝ}
+theorem tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log {H w : ℝ → ℝ}
     (hw : Continuous w) (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     Tendsto (fun T : ℝ => (∫ x : ℝ in 0..1,
       w x*‖riemannZeta ((1/2 : ℂ)+((T+H T*x : ℝ) : ℂ)*I)‖^4)/(Real.log T)^4)
       atTop (𝓝 ((1/(2*Real.pi^2))*(∫ x : ℝ in 0..1, w x))) := by
@@ -149,7 +149,7 @@ theorem tendsto_zeta_fourth_moment_continuous_short_interval {H w : ℝ → ℝ}
   have hSmooth (v : ℝ → ℝ) (hv : ContDiff ℝ 1 v) :
       Tendsto (F v) atTop (𝓝 (G v)) := by
     simp_rw [hF,G,q]
-    exact tendsto_zeta_fourth_moment_weighted_short_interval hv hH hLength
+    exact tendsto_zeta_fourth_moment_weighted_short_interval_inverse_log hv hH hLength
   let M : ℝ → ℝ := fun T => ∫ x : ℝ in 0..1, p T x
   have hMass : Tendsto M atTop (𝓝 q) := by
     have h := hSmooth (fun _ => 1) contDiff_const
@@ -203,5 +203,43 @@ theorem tendsto_zeta_fourth_moment_continuous_short_interval {H w : ℝ → ℝ}
       have hd : δ*(2*q+1) = ε/4 := by dsimp only [δ]; field_simp
       linarith only [hd]
     _ < ε := by linarith only [hε]
+
+/-- Specialization to the square-root logarithmic window. -/
+theorem zeta_fourth_moment_weighted_short_interval_remainder :
+    ∃ C : ℝ, 0 < C ∧ ∀ (T H : ℝ) (w : ℝ → ℝ), 2 ≤ T → 0 < H → H ≤ T →
+      ContDiff ℝ 1 w →
+      |(∫ x : ℝ in 0..1, w x*‖riemannZeta ((1/2 : ℂ)+((T+H*x : ℝ) : ℂ)*I)‖^4)-
+        (Real.log T)^4/(2*Real.pi^2)*(∫ x : ℝ in 0..1, w x)| ≤
+        C*(T/H)*(1+Real.log T)^(7/2 : ℝ)*(|w 1|+(∫ x : ℝ in 0..1, |deriv w x|)) := by
+  obtain ⟨C,hC,h⟩ := zeta_fourth_moment_weighted_short_interval_remainder_inverse_log
+  refine ⟨C,hC,?_⟩
+  intro T H w ht hh hht hw
+  have ht₀ : 0 < T := by linarith
+  have hL : 1 ≤ 1+Real.log T := le_add_of_nonneg_right (Real.log_nonneg (by linarith))
+  have hV : 0 ≤ |w 1|+(∫ x : ℝ in 0..1, |deriv w x|) :=
+    add_nonneg (abs_nonneg _) (intervalIntegral.integral_nonneg (by norm_num) (fun _ _ => abs_nonneg _))
+  apply (h T H w ht hh hht hw).trans
+  apply mul_le_mul_of_nonneg_right _ hV
+  apply mul_le_mul_of_nonneg_left _ (by positivity)
+  rw [← Real.rpow_natCast]
+  exact Real.rpow_le_rpow_of_exponent_le hL (by norm_num)
+
+/-- Specialization to the square-root logarithmic window. -/
+theorem tendsto_zeta_fourth_moment_weighted_short_interval {H w : ℝ → ℝ}
+    (hw : ContDiff ℝ 1 w) (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    Tendsto (fun T : ℝ => (∫ x : ℝ in 0..1,
+      w x*‖riemannZeta ((1/2 : ℂ)+((T+H T*x : ℝ) : ℂ)*I)‖^4)/(Real.log T)^4)
+      atTop (𝓝 ((1/(2*Real.pi^2))*(∫ x : ℝ in 0..1, w x))) :=
+  tendsto_zeta_fourth_moment_weighted_short_interval_inverse_log hw hH (tendsto_inverse_log_window_of_sqrt hH hLength)
+
+/-- Specialization to the square-root logarithmic window. -/
+theorem tendsto_zeta_fourth_moment_continuous_short_interval {H w : ℝ → ℝ}
+    (hw : Continuous w) (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
+    (hLength : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    Tendsto (fun T : ℝ => (∫ x : ℝ in 0..1,
+      w x*‖riemannZeta ((1/2 : ℂ)+((T+H T*x : ℝ) : ℂ)*I)‖^4)/(Real.log T)^4)
+      atTop (𝓝 ((1/(2*Real.pi^2))*(∫ x : ℝ in 0..1, w x))) :=
+  tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log hw hH (tendsto_inverse_log_window_of_sqrt hH hLength)
 
 end Legendre.Zeta

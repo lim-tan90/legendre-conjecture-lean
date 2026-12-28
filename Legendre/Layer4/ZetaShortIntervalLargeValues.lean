@@ -115,13 +115,13 @@ noncomputable def zetaShortIntervalLargeValueMeasure (T H : ℝ) : ℝ :=
 
 /-- The local second and fourth moments bound the measure of large values.
 One pair of absolute constants works down to a constant times `T / log T`. -/
-theorem zeta_short_interval_large_value_measure_bound :
+theorem zeta_short_interval_large_value_measure_cubic_bound :
     ∃ K D : ℝ, 0 < K ∧ 0 < D ∧ ∀ T H : ℝ, 2 ≤ T → 1 ≤ Real.log T →
       H ≤ T → D*T ≤ H*Real.log T →
       H^2 ≤ K*zetaShortIntervalLargeValueMeasure T H*
-        (H*(Real.log T)^2+T*(Real.log T)^(3/2 : ℝ)) := by
+        (H*(Real.log T)^2+T*(Real.log T)) := by
   obtain ⟨B,hB,hSecond⟩ := zeta_second_moment_short_interval_remainder
-  obtain ⟨C,hC,hFourth⟩ := zeta_fourth_moment_short_interval_relative_error
+  obtain ⟨C,hC,hFourth⟩ := zeta_fourth_moment_short_interval_cubic_relative_error
   let q : ℝ := (2*Real.pi^2)⁻¹
   have hq : 0 < q := by dsimp [q]; positivity
   refine ⟨4*(q+C),4*B,by positivity,by positivity,?_⟩
@@ -159,7 +159,7 @@ theorem zeta_short_interval_large_value_measure_bound :
     rw [hlen]
     dsimp [u]
     linarith only [hI₂]
-  have h4 : I₄ ≤ q*H*L^4+C*T*L^(7/2 : ℝ) := by
+  have h4 : I₄ ≤ q*H*L^4+C*T*L^3 := by
     have hdd : 0 < H*L^4 := by positivity
     have h := (abs_le.mp (hFourth T H hT hL hH hHT)).2
     rw [intervalIntegral.integral_of_le hab,← integral_Icc_eq_integral_Ioc] at h
@@ -167,16 +167,16 @@ theorem zeta_short_interval_large_value_measure_bound :
         ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*I)‖^4) = I₄ := by
       simp only [I₄,f,μ,I₀,← pow_mul,show (2 : ℕ)*2=4 by decide]
     rw [hIntegral] at h
-    change I₄/(H*L^4)-1/(2*Real.pi^2) ≤ C*(T/H)*L^(-(1/2 : ℝ)) at h
+    change I₄/(H*L^4)-1/(2*Real.pi^2) ≤ C*(T/H)*L^(-1 : ℝ) at h
     rw [sub_le_iff_le_add] at h
     have hh := (div_le_iff₀ hdd).1 h
-    have hpower : L^(-(1/2 : ℝ))*L^4 = L^(7/2 : ℝ) := by
-      rw [← Real.rpow_natCast L 4,← Real.rpow_add hLp]
-      norm_num
+    have hpower : L^(-1 : ℝ)*L^4 = L^3 := by
+      rw [Real.rpow_neg_one]
+      field_simp
     refine hh.trans_eq ?_
     rw [add_mul]
     calc
-      _ = C*T*(L^(-(1/2 : ℝ))*L^4)+q*H*L^4 := by
+      _ = C*T*(L^(-1 : ℝ)*L^4)+q*H*L^4 := by
         dsimp [q]
         field_simp
       _ = _ := by rw [hpower]; ring
@@ -188,22 +188,61 @@ theorem zeta_short_interval_large_value_measure_bound :
   rw [hV] at hMeas
   have hweighted : (H*L/2)^2 ≤ V*I₄ :=
     (pow_le_pow_left₀ (by positivity) hSurplus 2).trans hMeas
-  have hLshift : L^(7/2 : ℝ) = L^2*L^(3/2 : ℝ) := by
-    rw [← Real.rpow_natCast L 2,← Real.rpow_add hLp]
-    norm_num
-  have hIupper : I₄ ≤ (q+C)*((H*L^2+T*L^(3/2 : ℝ))*L^2) := by
+  have hIupper : I₄ ≤ (q+C)*((H*L^2+T*L)*L^2) := by
     refine h4.trans ?_
-    rw [hLshift]
     have h₁ : 0 ≤ C*(H*L^4) := by positivity
-    have h₂ : 0 ≤ q*(T*(L^2*L^(3/2 : ℝ))) := by positivity
+    have h₂ : 0 ≤ q*(T*(L^2*L)) := by positivity
     linear_combination h₁+h₂
   have hh := hweighted.trans (mul_le_mul_of_nonneg_left hIupper hV0)
-  change H^2 ≤ 4*(q+C)*V*(H*L^2+T*L^(3/2 : ℝ))
+  change H^2 ≤ 4*(q+C)*V*(H*L^2+T*L)
   apply le_of_mul_le_mul_right (a := L^2/4) _ (by positivity)
   calc
     _ = (H*L/2)^2 := by ring
-    _ ≤ V*((q+C)*((H*L^2+T*L^(3/2 : ℝ))*L^2)) := hh
+    _ ≤ V*((q+C)*((H*L^2+T*L)*L^2)) := hh
     _ = _ := by ring
+
+/-- Compatibility with the earlier bound for large values. -/
+theorem zeta_short_interval_large_value_measure_bound :
+    ∃ K D : ℝ, 0 < K ∧ 0 < D ∧ ∀ T H : ℝ, 2 ≤ T → 1 ≤ Real.log T →
+      H ≤ T → D*T ≤ H*Real.log T →
+      H^2 ≤ K*zetaShortIntervalLargeValueMeasure T H*
+        (H*(Real.log T)^2+T*(Real.log T)^(3/2 : ℝ)) := by
+  obtain ⟨K,D,hK,hD,h⟩ := zeta_short_interval_large_value_measure_cubic_bound
+  refine ⟨K,D,hK,hD,?_⟩
+  intro T H hT hL hHT hDT
+  have ht : 0 ≤ T := by linarith
+  exact (h T H hT hL hHT hDT).trans (mul_le_mul_of_nonneg_left
+    (add_le_add_right (mul_le_mul_of_nonneg_left
+      (Real.self_le_rpow_of_one_le hL (by norm_num : (1 : ℝ) ≤ 3/2)) ht) _)
+    (mul_nonneg hK.le measureReal_nonneg))
+
+/-- At a sufficiently large constant multiple of T/log T the large-value
+set already occupies at least a constant times H/(log T)². -/
+theorem zeta_short_interval_large_value_measure_inverse_log :
+    ∃ c D : ℝ, 0 < c ∧ 1 ≤ D ∧ ∀ T H : ℝ, 2 ≤ T → 1 ≤ Real.log T →
+      D*T ≤ H*Real.log T → H ≤ T →
+      c*H/(Real.log T)^2 ≤ zetaShortIntervalLargeValueMeasure T H := by
+  obtain ⟨K,D,hK,hD,h⟩ := zeta_short_interval_large_value_measure_cubic_bound
+  refine ⟨(2*K)⁻¹,max 1 D,by positivity,le_max_left _ _,?_⟩
+  intro T H hT₂ hL hlo hhi
+  let L := Real.log T
+  have hTp : 0 < T := by linarith
+  have hLp : 0 < L := zero_lt_one.trans_le hL
+  have hDTH : D*T ≤ H*L :=
+    (mul_le_mul_of_nonneg_right (le_max_right 1 D) hTp.le).trans hlo
+  have hTH : T ≤ H*L := (le_mul_of_one_le_left hTp.le (le_max_left 1 D)).trans hlo
+  have hHp : 0 < H := pos_of_mul_pos_left (hTp.trans_le hTH) hLp.le
+  let V := zetaShortIntervalLargeValueMeasure T H
+  have hV : 0 ≤ V := measureReal_nonneg
+  have hFourth : T*L ≤ H*L^2 :=
+    (mul_le_mul_of_nonneg_right hTH hLp.le).trans_eq (by ring)
+  have hBound : H^2 ≤ K*V*(2*(H*L^2)) :=
+    (h T H hT₂ hL hhi hDTH).trans
+      (mul_le_mul_of_nonneg_left ((add_le_add_right hFourth _).trans_eq (by ring)) (by positivity))
+  change (2*K)⁻¹*H/L^2 ≤ V
+  rw [mul_comm ((2*K)⁻¹),← div_eq_mul_inv,div_div,div_le_iff₀ (by positivity)]
+  apply le_of_mul_le_mul_right (a := H) _ hHp
+  simpa only [pow_two] using hBound.trans_eq (by ring)
 
 /-- For every sufficiently high interval of length at least
 `T / √(log T)`, the large-value set has measure at least a constant
@@ -212,9 +251,10 @@ theorem zeta_short_interval_large_value_measure_log_window :
     ∃ c T₀ : ℝ, 0 < c ∧ 2 ≤ T₀ ∧ ∀ T H : ℝ, T₀ ≤ T →
       T/√(Real.log T) ≤ H → H ≤ T →
       c*H/(Real.log T)^2 ≤ zetaShortIntervalLargeValueMeasure T H := by
-  obtain ⟨K,D,hK,hD,h⟩ := zeta_short_interval_large_value_measure_bound
+  obtain ⟨c,D,hc,hD₁,h⟩ := zeta_short_interval_large_value_measure_inverse_log
+  have hD := zero_lt_one.trans_le hD₁
   let T₀ := max 2 (Real.exp ((D+1)^2))
-  refine ⟨(2*K)⁻¹,T₀,by positivity,le_max_left _ _,?_⟩
+  refine ⟨c,T₀,hc,le_max_left _ _,?_⟩
   intro T H hT hlo hhi
   let L := Real.log T
   have hT₂ : 2 ≤ T := (le_max_left _ _).trans hT
@@ -228,27 +268,12 @@ theorem zeta_short_interval_large_value_measure_log_window :
   have hRoot : D+1 ≤ √L := by
     rw [← Real.sqrt_sq (show 0 ≤ D+1 by positivity)]
     exact Real.sqrt_le_sqrt hDlog
-  have hHp : 0 < H := (div_pos hTp (Real.sqrt_pos.2 hLp)).trans_le hlo
   have hTH : T ≤ H*√L := (div_le_iff₀ (Real.sqrt_pos.2 hLp)).1 hlo
   have hDTH : D*T ≤ H*L := by
     calc
       _ ≤ D*(H*√L) := mul_le_mul_of_nonneg_left hTH hD.le
-      _ ≤ √L*(H*√L) := mul_le_mul_of_nonneg_right (by linarith only [hRoot]) (by positivity)
+      _ ≤ √L*(H*√L) := mul_le_mul_of_nonneg_right (by linarith only [hRoot]) (hTp.le.trans hTH)
       _ = _ := by rw [mul_left_comm,← pow_two,Real.sq_sqrt hLp.le]
-  let V := zetaShortIntervalLargeValueMeasure T H
-  have hV : 0 ≤ V := measureReal_nonneg
-  have hLder : √L*L^(3/2 : ℝ) = L^2 := by
-    rw [Real.sqrt_eq_rpow,← Real.rpow_add hLp,show (1/2 : ℝ)+3/2=(2 : ℕ) by norm_num,Real.rpow_natCast]
-  have hFourth : T*L^(3/2 : ℝ) ≤ H*L^2 := by
-    calc
-      _ ≤ (H*√L)*L^(3/2 : ℝ) := mul_le_mul_of_nonneg_right hTH (by positivity)
-      _ = _ := by rw [mul_assoc,hLder]
-  have hBound : H^2 ≤ K*V*(2*(H*L^2)) :=
-    (h T H hT₂ hL hhi hDTH).trans
-      (mul_le_mul_of_nonneg_left ((add_le_add_right hFourth _).trans_eq (by ring)) (by positivity))
-  change (2*K)⁻¹*H/L^2 ≤ V
-  rw [mul_comm ((2*K)⁻¹),← div_eq_mul_inv,div_div,div_le_iff₀ (by positivity)]
-  apply le_of_mul_le_mul_right (a := H) _ hHp
-  simpa only [pow_two] using hBound.trans_eq (by ring)
+  exact h T H hT₂ hL hDTH hhi
 
 end Legendre.Zeta

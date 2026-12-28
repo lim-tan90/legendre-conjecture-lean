@@ -379,33 +379,33 @@ of `|ζ(1/2+it)|⁴` on `[0,T]`, divided by `T (log T)^4`, tends to
 contribution. Their Gamma phase makes the cross term negligible.
 [Proof and literal comparator](docs/layer4-sharp-fourth-moment.md#inghams-leading-asymptotic).
 
-**Ingham’s fourth-moment remainder (2026-12-02).** For every real
-`T ≥ 2`, the integral is `T (log T)^4/(2π²) + O(T (1+log T)^(7/2))`
-with one absolute error constant. A quarter-line coefficient estimate
-and a logarithmic Hilbert bound control the two reflected polynomials.
+**Ingham’s fourth-moment remainder (2026-12-09).** For every real
+`T ≥ 2`, the integral is `T (log T)^4/(2π²) + O(T (1+log T)^3)`
+with one absolute error constant. The proof separates the reflected
+mixed integral into dyadic blocks and controls their sum uniformly.
 [Proof and literal comparator](docs/layer4-sharp-fourth-moment.md#quantitative-remainder).
 
-**Fourth moment on moving intervals (2026-12-08).** The integral on
+**Fourth moment on moving intervals (2026-12-09).** The integral on
 `[T,T+H]` has main term `H (log T)^4/(2π²)` with the same absolute
-error order `O(T (1+log T)^(7/2))` for all `0 ≤ H ≤ T`. The exact
-coefficient follows uniformly when `H ≥ T/(log T)^(1/2−ε)` for any fixed
+error order `O(T (1+log T)^3)` for all `0 ≤ H ≤ T`. The exact
+coefficient follows uniformly when `H ≥ T/(log T)^(1−ε)` for any fixed
 `ε > 0`. [Proof and comparator](docs/layer4-sharp-fourth-moment.md#moving-intervals).
 
-**Large values on moving intervals (2026-12-08).** For sufficiently
-large `T` and `T/√log T ≤ H ≤ T`, the ordinates on `[T,T+H]` with
-`|ζ(1/2+it)|² ≥ (log T)/4` have measure at least `c H/(log T)^2`
-for one absolute `c > 0`. The full two-moment bound applies down to
-lengths of order `T/log T`. [Proof and comparator](docs/layer4-sharp-fourth-moment.md#large-values-on-moving-intervals).
+**Large values on moving intervals (2026-12-09).** For absolute
+constants `c > 0` and `D ≥ 1`, whenever `log T ≥ 1` and
+`D T/log T ≤ H ≤ T`, the ordinates on `[T,T+H]` with
+`|ζ(1/2+it)|² ≥ (log T)/4` have measure at least `c H/(log T)^2`.
+[Proof and comparator](docs/layer4-sharp-fourth-moment.md#large-values-on-moving-intervals).
 
-**Weighted fourth moment on moving intervals (2026-12-08).** After
+**Weighted fourth moment on moving intervals (2026-12-09).** After
 rescaling `[T,T+H]` to `[0,1]` and dividing the fourth moment by
 `(log T)^4`, the measures converge against every continuous weight to
-constant density `1/(2π²)` when `(T/H)/√log T → 0`. Smooth weights
+constant density `1/(2π²)` when `(T/H)/log T → 0`. Smooth weights
 have an explicit error depending on total variation.
 [Proof and comparator](docs/layer4-sharp-fourth-moment.md#weighted-moving-intervals).
 
-**Concentration of the fourth moment (2026-12-08).** On moving
-intervals with `(T/H)/√log T → 0`, the ordinates with squared norm at
+**Concentration of the fourth moment (2026-12-09).** On moving
+intervals with `(T/H)/log T → 0`, the ordinates with squared norm at
 least `(log T)^(3−δ)` carry the full fourth-moment main term for every
 fixed `δ > 0`. They occupy at most `2(log T)^(δ−2)` of the interval,
 which tends to zero for `δ < 2`.
@@ -421,11 +421,17 @@ and total variation on `[T/2,T]` retain the signed contour power
 **Mean square of the finite ξ-contour head (2026-12-09).**
 For `1 ≤ M ≤ T`, the finite contour head has the same shell mean square
 as the critical divisor polynomial up to `O(T (1+log T)^3)`.
-The left-line correlation has the same error order. The cubic-log
-estimate for the full fourth moment remains open in the repository.
+The left-line correlation has the same error order. The full integral
+also requires the middle range, the tail and the reflection term.
 [Proof and remaining estimates](docs/layer4-sharp-fourth-moment.md#finite-contour-head).
 
-Current validation (2026-12-09) covers **4,463 build jobs**, **9,542 audited theorem declarations**, **449 Lean files** and **256 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+**Mean square of the complete unreflected term (2026-12-09).**
+On `[T/2,T]` its squared norm integrates to
+`T log⁴ T/(8π²) + O(T (1+log T)³)`, including the middle range and
+infinite tail. The [reflection estimate](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral) supplies the remaining cancellation.
+[Proof and remaining estimates](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean).
+
+Current validation covers **4,475 build jobs**, **9,642 audited theorem declarations**, **461 Lean files** and **260 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -791,7 +797,7 @@ Ingham's exact exponent now has a uniform `(log T)^5` factor. The Huxley
 and Guth–Maynard curves and the combined global `30/13` bound allow
 arbitrary positive height losses. All cover `σ∈[1/2,1]`, `T≥2` and
 analytic multiplicities. Ingham’s critical-line fourth moment has the main term `T (log T)^4/(2π²)`
-with uniform error `O(T (1+log T)^(7/2))` for every `T≥2`. The nine historical short-interval exponent results
+with uniform error `O(T (1+log T)^3)` for every `T≥2`. The nine historical short-interval exponent results
 below have statement-level formalizations.
 [Ingham density](docs/layer4-ingham-shell-log-five.md#uniform-fifth-log-bound)
 [Fourth-moment proof](docs/layer4-sharp-fourth-moment.md).
@@ -936,13 +942,14 @@ global `30/13` bound.
 | `Legendre.Zeta.zeta_fourth_moment_log_four` / `zeta_fourth_moment_symmetric_log_four` | Critical-line fourth moment `O(T log^4 T)` on `[0,T]` and `[-T,T]` | **proved** for all `T≥2` | [Layer4/ZetaFourthMomentSharp.lean](Legendre/Layer4/ZetaFourthMomentSharp.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_log_four_lower_dyadic` / `zeta_fourth_moment_order` | Lower bound on `[T,2T]` and two-sided order `T log^4 T` on `[0,T]` | **proved** for sufficiently large `T` | [Layer4/ZetaFourthMomentLower.lean](Legendre/Layer4/ZetaFourthMomentLower.lean) |
 | `Legendre.Zeta.zeta_fourth_moment_ingham_limit` | Normalized critical-line fourth moment tends to `1/(2π²)` | **proved** | [Layer4/ZetaFourthMomentIngham.lean](Legendre/Layer4/ZetaFourthMomentIngham.lean) |
-| `Legendre.Zeta.zeta_fourth_moment_ingham_remainder` | Ingham’s main term with error `O(T (1+log T)^(7/2))` for `T ≥ 2` | **proved** | [Layer4/ZetaFourthMomentInghamRemainder.lean](Legendre/Layer4/ZetaFourthMomentInghamRemainder.lean) |
-| `Legendre.Zeta.tendsto_zeta_fourth_moment_short_interval_log_window` | Exact fourth-moment coefficient on `[T,T+H]` down to `H ≥ T/(log T)^(1/2−ε)` | **proved** | [Layer4/ZetaFourthMomentShortInterval.lean](Legendre/Layer4/ZetaFourthMomentShortInterval.lean) |
-| `Legendre.Zeta.zeta_short_interval_large_value_measure_log_window` | Measure at least `c H/(log T)^2` above the squared-norm threshold `(log T)/4` | **proved** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
-| `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval` | Rescaled fourth-moment density `1/(2π²)` against every continuous weight | **proved** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
-| `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power` | Exact fourth-moment coefficient above the squared-norm threshold `(log T)^(3−δ)` | **proved** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
+| `Legendre.Zeta.zeta_fourth_moment_ingham_cubic_remainder` | Ingham’s main term with error `O(T (1+log T)^3)` for `T ≥ 2` | **proved** | [Layer4/ZetaFourthMomentInghamRemainder.lean](Legendre/Layer4/ZetaFourthMomentInghamRemainder.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_log_window_cubic` | Exact fourth-moment coefficient on `[T,T+H]` down to `H ≥ T/(log T)^(1−ε)` | **proved** | [Layer4/ZetaFourthMomentShortInterval.lean](Legendre/Layer4/ZetaFourthMomentShortInterval.lean) |
+| `Legendre.Zeta.zeta_short_interval_large_value_measure_inverse_log` | Measure at least `c H/(log T)^2` above the squared-norm threshold `(log T)/4` | **proved** | [Layer4/ZetaShortIntervalLargeValues.lean](Legendre/Layer4/ZetaShortIntervalLargeValues.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log` | Rescaled fourth-moment density `1/(2π²)` against every continuous weight | **proved** | [Layer4/ZetaFourthMomentWindowWeights.lean](Legendre/Layer4/ZetaFourthMomentWindowWeights.lean) |
+| `Legendre.Zeta.tendsto_zeta_fourth_moment_above_log_power_inverse_log` | Exact fourth-moment coefficient above the squared-norm threshold `(log T)^(3−δ)` | **proved** | [Layer4/ZetaFourthMomentConcentration.lean](Legendre/Layer4/ZetaFourthMomentConcentration.lean) |
 | `Legendre.Zeta.xiMellinKernel_vertical_deriv_bound` | Signed contour power with one inverse-height factor in the kernel derivative | **proved** | [Layer4/FourthMoment/XiMellinKernelDerivative.lean](Legendre/Layer4/FourthMoment/XiMellinKernelDerivative.lean) |
 | `Legendre.Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le` | Finite ξ-contour head mean square with a uniform cubic-log error | **proved** | [Layer4/FourthMoment/XiLeftMixedCorrelation.lean](Legendre/Layer4/FourthMoment/XiLeftMixedCorrelation.lean) |
+| `Legendre.Zeta.xiSmoothedZetaSquare_shell_remainder` | Unreflected shell mean with cubic-log remainder | **proved** | [Layer4/FourthMoment/XiSmoothedMeanRemainder.lean](Legendre/Layer4/FourthMoment/XiSmoothedMeanRemainder.lean) |
 
 Each row links directly to the exact declaration in the GitHub source; click the
 `Lnn` anchor to jump to that line.
@@ -1010,7 +1017,7 @@ This table is the roadmap, not a claim that the work is done.
 | 1 | Bertrand's postulate, Chebyshev functions `ψ(x)`, `θ(x)`, elementary prime-counting bounds | historical base case and quantitative intuition | **complete (Nagura)** in **[ExplicitBounds.lean](Legendre/ExplicitBounds.lean)** and **[Nagura.lean](Legendre/Nagura.lean)**: `HasPrimeIn`, prime in `(x,2x]`, Chebyshev `θ` bridge, explicit `θ/ψ/π` bounds, **Nagura's `(x, 6x/5]` for `x ≥ 25`**, and explicit `ψ` bounds; Dusart-type PNT-strength constants remain open |
 | 2 | Riemann zeta: Euler product, analytic continuation, functional equation, zero-free region, argument principle, logarithmic derivative | every zero-density and short-interval theorem starts here | **documented scope complete**: zeta foundations, explicit c=1/2000000 zero-free region (height≥3), local argument principle, global multiplicity-weighted N(T)=O(T log T), truncated Perron with error and audit |
 | 3 | Prime-counting foundations: `π(x)`, `ψ(x)`, partial summation, Perron's formula, truncated explicit formula, PNT with error term | turns zeta information into prime-counting information | **documented scope complete**: half-weighted Perron inversion/error, partial summation, classical ψ/θ/π PNT error terms, a finite multiplicity-weighted zero-sum formula with fixed negative edge, evaluated origin residue and uniform full-contour bound, and sublinear classical-rate prime intervals; [exact uniform formula](docs/perron-uniform-explicit-formula.md) |
-| 4 | Zero-density theory: `N(σ,T)`, Ingham's zero-density estimate, Huxley's `12/5` estimate, large sieve, mean-value estimates for Dirichlet polynomials (including Guth–Maynard-type large-value estimates) | supplies the density input for short intervals | **proved here**: uniform density-exponent convention, near-one count, `O(N)` Dirichlet-polynomial mean-square error from a proved Hilbert inequality; continuous large-value measure, finite additive large sieve, optimized separated samples, actual two-branch zero detection and varying-real-part sample bounds **proved**; **roadmap acceptance complete**: uniform fifth-log Ingham 1940 density and global Huxley `12/5` proved, with actual large-value input; full curved Huxley, Guth–Maynard and global `30/13` are proved; Ingham’s fourth-moment coefficient `1/(2π²)` and error `O(T (1+log T)^(7/2))` proved. [Density scope](docs/layer4-guth-central-density.md), [moment scope](docs/layer4-sharp-fourth-moment.md) |
+| 4 | Zero-density theory: `N(σ,T)`, Ingham's zero-density estimate, Huxley's `12/5` estimate, large sieve, mean-value estimates for Dirichlet polynomials (including Guth–Maynard-type large-value estimates) | supplies the density input for short intervals | **proved here**: uniform density-exponent convention, near-one count, `O(N)` Dirichlet-polynomial mean-square error from a proved Hilbert inequality; continuous large-value measure, finite additive large sieve, optimized separated samples, actual two-branch zero detection and varying-real-part sample bounds **proved**; **roadmap acceptance complete**: uniform fifth-log Ingham 1940 density and global Huxley `12/5` proved, with actual large-value input; full curved Huxley, Guth–Maynard and global `30/13` are proved; Ingham’s fourth-moment coefficient `1/(2π²)` and error `O(T (1+log T)^3)` proved. [Density scope](docs/layer4-guth-central-density.md), [moment scope](docs/layer4-sharp-fourth-moment.md) |
 | 5 | Short-interval theorems: Ingham 1937, Huxley 1972, weighted zero-density + sieve for Baker–Harman 1996 and Baker–Harman–Pintz 2001 | gives `p_{n+1} - p_n ≪ p_n^{θ+ε}` | **statement level formalized here** in **[Layer5.lean](Legendre/Layer5.lean)**: normalized exponent `+ε`, constant and threshold conventions, interval ↔ gap equivalence, and equivalence to the coarse `Prop`s in **[Conditional.lean L70](Legendre/Conditional.lean#L70)**; the deep proofs are **not in mathlib** |
 | 6 | Explicit/computational layer: interval arithmetic, verified primality certificates, segmented-sieve checker, reflection or `native_decide`-style verified computation | covers the finite range `n ≤ 7.05 × 10¹³` (and the older `n ≤ 2 × 10⁹` record) | **not formalized**; the published computation is external |
 | 7 | Sieve theory for almost primes: sieve weights, Chen's `P₂` theorem, `P_k` estimates, Buchstab/linear sieve | formalizes the almost-prime route (`P₄` for all `n`, `P₂` eventually) | mathlib has `Nat.IsAtMostAlmostPrime` and `Ω`; **no sieve theory**; `P₁` equivalence in **[Conditional.lean L190](Legendre/Conditional.lean#L190)** |

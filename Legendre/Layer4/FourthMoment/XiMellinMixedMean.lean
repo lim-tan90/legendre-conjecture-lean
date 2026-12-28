@@ -108,6 +108,71 @@ private theorem continuous_xiMellinKernel_critical_pair {c : ℝ}
     (hG (hs.add hw) hwspos).div (hG hs hspos) (fun p => Gammaℝ_ne_zero_of_re_pos (hspos p))
   exact (((hratio.pow 2).mul ((hgamma.pow 2).mul (hw.pow 2).cexp)).div hw hw₀)
 
+/-- Fubini transfer for a shifted polynomial against any bounded
+continuous factor. A Gaussian bound for each horizontal integral
+suffices, including when the factor contains the Gamma phase. -/
+theorem xiMellinKernel_contour_transfer {T c B K : ℝ} (hT : 1 ≤ T)
+    (hc₁ : -(1/4 : ℝ) ≤ c) (hc₂ : c ≤ 1) (hc₀ : c ≠ 0)
+    (P Q : ℝ → ℂ) (hp : Continuous P) (hq : Continuous Q)
+    {A D : ℝ} (ha : ∀ t, ‖P t‖ ≤ A) (hd : ∀ t, ‖Q t‖ ≤ D)
+    (hmean : ∀ u : ℝ,
+      ‖∫ t : ℝ in T/2..T, xiMellinKernel ((1/2 : ℂ)+(t : ℂ)*I) ((c : ℂ)+(u : ℂ)*I)*
+        (P (t+u)*Q t)‖ ≤ (B/|c|)*T^c*momentGaussian u*K) :
+    ‖∫ t : ℝ in T/2..T,
+      (∫ u : ℝ, xiMellinKernel ((1/2 : ℂ)+(t : ℂ)*I) ((c : ℂ)+(u : ℂ)*I)*P (t+u))*Q t‖ ≤
+      (B*(∫ u : ℝ, momentGaussian u)/|c|)*T^c*K := by
+  let I₀ := Icc (T/2) T
+  let μ := volume.restrict I₀
+  have hμ : IsFiniteMeasure μ := ⟨by simp [μ,I₀,Real.volume_Icc]⟩
+  have hAB : T/2 ≤ T := by linarith only [hT]
+  let F : ℝ × ℝ → ℂ := fun p =>
+    xiMellinKernel ((1/2 : ℂ)+(p.1 : ℂ)*I) ((c : ℂ)+(p.2 : ℂ)*I)*(P (p.1+p.2)*Q p.1)
+  have hF : Continuous F := (continuous_xiMellinKernel_critical_pair hc₁ hc₀).mul
+    ((hp.comp (continuous_fst.add continuous_snd)).mul (hq.comp continuous_fst))
+  let R := ((4*(Real.pi*xiMellinConstant)/|c|)*T^c)*(A*D)
+  have hA := (norm_nonneg _).trans (ha 0)
+  have hD := (norm_nonneg _).trans (hd 0)
+  have hR : 0 ≤ R := by
+    have hT₀ : 0 ≤ T := by linarith only [hT]
+    have hC := xiMellinConstant_pos
+    dsimp only [R]
+    positivity
+  have hFI : Integrable F (μ.prod volume) := by
+    have hi : Integrable (fun p : ℝ × ℝ => momentGaussian p.2) (μ.prod volume) := by
+      simpa only [one_mul] using (integrable_const (1 : ℝ) (μ := μ)).mul_prod momentGaussian_integrable
+    apply (hi.const_mul R).mono' hF.aestronglyMeasurable
+    have hmeas : ∀ᵐ p : ℝ × ℝ ∂(μ.prod volume), p.1 ∈ I₀ := by
+      exact (Measure.ae_prod_iff_ae_ae (measurable_fst measurableSet_Icc)).2 ((ae_restrict_mem measurableSet_Icc).mono
+        fun _ ht => Filter.Eventually.of_forall fun _ => ht)
+    filter_upwards [hmeas] with p hp
+    have hbound := xiMellinKernel_signed_shell_bound p.2 hT hp hc₁ hc₂ hc₀
+    simp only [F,norm_mul]
+    exact (mul_le_mul hbound (mul_le_mul (ha _) (hd _) (norm_nonneg _) hA)
+      (by positivity) ((norm_nonneg _).trans hbound)).trans_eq (by dsimp only [R]; ring)
+  have hSwap : (∫ t : ℝ in I₀, ∫ u : ℝ, F (t,u)) =
+      ∫ u : ℝ, ∫ t : ℝ in I₀, F (t,u) :=
+    integral_integral_swap hFI
+  rw [intervalIntegral.integral_of_le hAB,← integral_Icc_eq_integral_Ioc]
+  change ‖∫ t in I₀,
+    (∫ u : ℝ, xiMellinKernel ((1/2 : ℂ)+(t : ℂ)*I) ((c : ℂ)+(u : ℂ)*I)*
+      P (t+u))*Q t‖ ≤ _
+  have he (t : ℝ) :
+      (∫ u : ℝ, xiMellinKernel ((1/2 : ℂ)+(t : ℂ)*I) ((c : ℂ)+(u : ℂ)*I)*
+        P (t+u))*Q t =
+          ∫ u : ℝ, F (t,u) := by simp only [F,← integral_mul_const,mul_assoc]
+  simp_rw [he]
+  rw [hSwap]
+  have hpoint (u : ℝ) : ‖∫ t in I₀, F (t,u)‖ ≤ ((B/|c|)*T^c*K)*momentGaussian u := by
+    have h := hmean u
+    rw [intervalIntegral.integral_of_le hAB,← integral_Icc_eq_integral_Ioc] at h
+    exact h.trans_eq (by ring)
+  have hi : Integrable (fun u : ℝ => ∫ t in I₀, F (t,u)) := hFI.integral_prod_right
+  apply (norm_integral_le_integral_norm _).trans
+  have hh := integral_mono_ae hi.norm (momentGaussian_integrable.const_mul ((B/|c|)*T^c*K))
+    (Filter.Eventually.of_forall hpoint)
+  rw [integral_const_mul] at hh
+  exact hh.trans_eq (by ring)
+
 /-- The shifted mixed-polynomial estimate can be integrated on the contour
 with no loss relative to its Gaussian majorant. -/
 theorem norm_integral_xiMellinKernel_contour_mix_dirichlet_le :
@@ -124,65 +189,12 @@ theorem norm_integral_xiMellinKernel_contour_mix_dirichlet_le :
   have hG : 0 < G := momentGaussian_integral_pos
   refine ⟨B*G,by positivity,?_⟩
   intro T c hT hc₁ hc₂ hc₀ N a b r hr
-  let I₀ := Icc (T/2) T
-  let μ := volume.restrict I₀
-  have hμ : IsFiniteMeasure μ := ⟨by simp [μ,I₀,Real.volume_Icc]⟩
-  have hAB : T/2 ≤ T := by linarith only [hT]
-  let S := Finset.Icc 1 N
-  let F : ℝ × ℝ → ℂ := fun p =>
-    xiMellinKernel ((1/2 : ℂ)+(p.1 : ℂ)*I) ((c : ℂ)+(p.2 : ℂ)*I)*
-      (dirichletPolynomial N a (p.1+p.2)*star (dirichletPolynomial N b p.1))
-  have hF : Continuous F :=
-    (continuous_xiMellinKernel_critical_pair hc₁ hc₀).mul
-      (((continuous_dirichletPolynomial N a).comp (continuous_fst.add continuous_snd)).mul
-        ((continuous_dirichletPolynomial N b).comp continuous_fst).star)
-  let R := ((4*(Real.pi*xiMellinConstant)/|c|)*T^c)*
-    ((∑ n ∈ S, ‖a n‖)*(∑ n ∈ S, ‖b n‖))
-  have hR : 0 ≤ R := by
-    have hT₀ : 0 ≤ T := by linarith only [hT]
-    have hC := xiMellinConstant_pos
-    dsimp only [R]
-    positivity
-  have hFI : Integrable F (μ.prod volume) := by
-    have hi : Integrable (fun p : ℝ × ℝ => momentGaussian p.2) (μ.prod volume) := by
-      simpa only [one_mul] using (integrable_const (1 : ℝ) (μ := μ)).mul_prod momentGaussian_integrable
-    apply (hi.const_mul R).mono' hF.aestronglyMeasurable
-    have hmeas : ∀ᵐ p : ℝ × ℝ ∂(μ.prod volume), p.1 ∈ I₀ := by
-      exact (Measure.ae_prod_iff_ae_ae (measurable_fst measurableSet_Icc)).2 ((ae_restrict_mem measurableSet_Icc).mono
-        fun _ ht => Filter.Eventually.of_forall fun _ => ht)
-    filter_upwards [hmeas] with p hp
-    have hbound := xiMellinKernel_signed_shell_bound p.2 hT hp hc₁ hc₂ hc₀
-    have ha : ‖dirichletPolynomial N a (p.1+p.2)‖ ≤ ∑ n ∈ S, ‖a n‖ :=
-      subsetPolynomial_norm S a _
-    have hb : ‖dirichletPolynomial N b p.1‖ ≤ ∑ n ∈ S, ‖b n‖ :=
-      subsetPolynomial_norm S b _
-    simp only [F,norm_mul,norm_star]
-    exact (mul_le_mul hbound (mul_le_mul ha hb (norm_nonneg _) (by positivity))
-      (by positivity) ((norm_nonneg _).trans hbound)).trans_eq (by dsimp only [R]; ring)
-  have hSwap : (∫ t : ℝ in I₀, ∫ u : ℝ, F (t,u)) =
-      ∫ u : ℝ, ∫ t : ℝ in I₀, F (t,u) :=
-    integral_integral_swap hFI
-  rw [intervalIntegral.integral_of_le hAB,← integral_Icc_eq_integral_Ioc]
-  change ‖∫ t in I₀,
-    (∫ u : ℝ, xiMellinKernel ((1/2 : ℂ)+(t : ℂ)*I) ((c : ℂ)+(u : ℂ)*I)*
-      dirichletPolynomial N a (t+u))*star (dirichletPolynomial N b t)‖ ≤ _
-  have he (t : ℝ) :
-      (∫ u : ℝ, xiMellinKernel ((1/2 : ℂ)+(t : ℂ)*I) ((c : ℂ)+(u : ℂ)*I)*
-        dirichletPolynomial N a (t+u))*star (dirichletPolynomial N b t) =
-          ∫ u : ℝ, F (t,u) := by simp only [F,← integral_mul_const,mul_assoc]
-  simp_rw [he]
-  rw [hSwap]
-  let K := 4*(r^2*dirichletIndexEnergy N a+(r⁻¹)^2*dirichletIndexEnergy N b)+
-    (T/2)*(∑ n ∈ S, ‖a n‖*‖b n‖)
-  have hpoint (u : ℝ) : ‖∫ t in I₀, F (t,u)‖ ≤ ((B/|c|)*T^c*K)*momentGaussian u := by
-    have h := hmean T c u hT hc₁ hc₂ hc₀ N a b r hr
-    rw [intervalIntegral.integral_of_le hAB,← integral_Icc_eq_integral_Ioc] at h
-    exact h.trans_eq (by dsimp only [K,S]; ring)
-  have hi : Integrable (fun u : ℝ => ∫ t in I₀, F (t,u)) := hFI.integral_prod_right
-  apply (norm_integral_le_integral_norm _).trans
-  have hh := integral_mono_ae hi.norm (momentGaussian_integrable.const_mul ((B/|c|)*T^c*K))
-    (Filter.Eventually.of_forall hpoint)
-  rw [integral_const_mul] at hh
-  exact hh.trans_eq (by dsimp only [G,K,S]; ring)
+  exact xiMellinKernel_contour_transfer hT hc₁ hc₂ hc₀
+    (dirichletPolynomial N a) (fun t => star (dirichletPolynomial N b t))
+    (continuous_dirichletPolynomial N a) (continuous_dirichletPolynomial N b).star
+    (subsetPolynomial_norm (Finset.Icc 1 N) a)
+    (D := ∑ n ∈ Finset.Icc 1 N, ‖b n‖)
+    (fun t => by rw [norm_star]; exact subsetPolynomial_norm (Finset.Icc 1 N) b t)
+    (fun u => hmean T c u hT hc₁ hc₂ hc₀ N a b r hr)
 
 end Legendre.Zeta

@@ -1922,8 +1922,8 @@ theorem layer4_ingham_fourth_moment_integer_consumer :
 theorem layer4_ingham_fourth_moment_height_two_consumer :
     ∃ C : ℝ, 0 < C ∧
       |(∫ t : ℝ in 0..2, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)-
-        2*(Real.log 2)^4/(2*Real.pi^2)| ≤ 2*C*(1+Real.log 2)^(7/2 : ℝ) := by
-  obtain ⟨C,hC,h⟩ := Zeta.zeta_fourth_moment_ingham_remainder
+        2*(Real.log 2)^4/(2*Real.pi^2)| ≤ 2*C*(1+Real.log 2)^3 := by
+  obtain ⟨C,hC,h⟩ := Zeta.zeta_fourth_moment_ingham_cubic_remainder
   exact ⟨C,hC,by simpa only [mul_comm C (2 : ℝ)] using h 2 le_rfl⟩
 
 /-- An explicit shrinking relative window retains the exact fourth-moment coefficient. -/
@@ -1936,6 +1936,18 @@ theorem layer4_fourth_moment_log_quarter_window_consumer :
   filter_upwards [eventually_ge_atTop (0 : ℝ),Real.tendsto_log_atTop.eventually_ge_atTop 1]
     with T hT hlog
   rw [show (1/2 : ℝ)-1/4 = 1/4 by norm_num]
+  exact ⟨le_rfl,div_le_self hT (Real.one_le_rpow hlog (by norm_num))⟩
+
+/-- A window below the previous square-root logarithm threshold retains the exact fourth-moment coefficient. -/
+theorem layer4_fourth_moment_log_three_quarters_window_consumer :
+    let H := fun T : ℝ => T/(Real.log T)^(3/4 : ℝ)
+    Tendsto (fun T : ℝ => (∫ t : ℝ in T..T+H T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/
+      (H T*(Real.log T)^4)) atTop (𝓝 (1/(2*Real.pi^2))) := by
+  dsimp only
+  apply Zeta.tendsto_zeta_fourth_moment_log_window_cubic (ε := 1/4) (by norm_num)
+  filter_upwards [eventually_ge_atTop (0 : ℝ),Real.tendsto_log_atTop.eventually_ge_atTop 1]
+    with T hT hlog
+  rw [show (1 : ℝ)-1/4 = 3/4 by norm_num]
   exact ⟨le_rfl,div_le_self hT (Real.one_le_rpow hlog (by norm_num))⟩
 
 /-- The positive measure bound gives an actual large zeta value on each high dyadic interval. -/
@@ -1958,11 +1970,27 @@ theorem layer4_large_zeta_value_on_dyadic_interval_consumer :
   obtain ⟨t,ht,hv⟩ := hs
   exact ⟨t,by simpa only [two_mul] using ht,hv⟩
 
+/-- At the inverse-log endpoint the measure bound loses three
+logarithms relative to the initial height. -/
+theorem layer4_large_values_inverse_log_consumer :
+    ∃ c D : ℝ, 0 < c ∧ 1 ≤ D ∧ ∀ᶠ T : ℝ in atTop,
+      c*T/(Real.log T)^3 ≤ Zeta.zetaShortIntervalLargeValueMeasure T (D*T/Real.log T) := by
+  obtain ⟨c,D,hc,hD,h⟩ := Zeta.zeta_short_interval_large_value_measure_inverse_log
+  have hd : 0 < D := zero_lt_one.trans_le hD
+  refine ⟨c*D,D,mul_pos hc hd,hD,?_⟩
+  filter_upwards [eventually_ge_atTop (2 : ℝ),Real.tendsto_log_atTop.eventually_ge_atTop D]
+    with T ht hl
+  have hp : 0 < Real.log T := hd.trans_le hl
+  have hhi : D*T/Real.log T ≤ T := (div_le_iff₀ hp).2
+    ((mul_le_mul_of_nonneg_right hl (by linarith : 0 ≤ T)).trans_eq (mul_comm _ _))
+  apply le_trans _ (h T _ ht (hD.trans hl) (by rw [div_mul_cancel₀ _ hp.ne']) hhi)
+  exact le_of_eq (by ring)
+
 /-- A continuous weight with a corner at the midpoint gives a quarter of
 the unweighted limit, without differentiability at the corner. -/
 theorem layer4_fourth_moment_corner_weight_consumer {H : ℝ → ℝ}
     (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hSize : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hSize : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     Tendsto (fun T : ℝ => (∫ x : ℝ in 0..1,
       |x-1/2| * ‖riemannZeta ((1/2 : ℂ)+((T+H T*x : ℝ) : ℂ)*Complex.I)‖^4)/(Real.log T)^4)
       atTop (𝓝 (1/(8*Real.pi^2))) := by
@@ -1997,7 +2025,7 @@ theorem layer4_fourth_moment_corner_weight_consumer {H : ℝ → ℝ}
     rw [← intervalIntegral.integral_add_adjacent_intervals
       (hw.intervalIntegrable 0 (1/2)) (hw.intervalIntegrable (1/2) 1),hLeft,hRight]
     norm_num
-  have h := Zeta.tendsto_zeta_fourth_moment_continuous_short_interval hw hH hSize
+  have h := Zeta.tendsto_zeta_fourth_moment_continuous_short_interval_inverse_log hw hH hSize
   rw [hMass,show 1/(2*Real.pi^2)*(1/4) = 1/(8*Real.pi^2) by ring] at h
   exact h
 
@@ -2005,7 +2033,7 @@ theorem layer4_fourth_moment_corner_weight_consumer {H : ℝ → ℝ}
 on a set occupying at most `2/log T` of the interval. -/
 theorem layer4_fourth_moment_thin_set_consumer {H : ℝ → ℝ}
     (hH : ∀ᶠ T : ℝ in atTop, 0 < H T ∧ H T ≤ T)
-    (hSize : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-(1/2 : ℝ))) atTop (𝓝 0)) :
+    (hSize : Tendsto (fun T : ℝ => (T/H T)*(Real.log T)^(-1 : ℝ)) atTop (𝓝 0)) :
     let S := fun T : ℝ => {t ∈ Set.Icc T (T+H T) | (Real.log T)^2 ≤
       ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2}
     Tendsto (fun T : ℝ => (∫ t in S T, ‖riemannZeta ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^4)/
@@ -2014,10 +2042,10 @@ theorem layer4_fourth_moment_thin_set_consumer {H : ℝ → ℝ}
   dsimp only
   constructor
   · simpa only [show (3 : ℝ)-1=(2 : ℕ) by norm_num,Real.rpow_natCast] using
-      Zeta.tendsto_zeta_fourth_moment_above_log_power (δ := 1) zero_lt_one hH hSize
+      Zeta.tendsto_zeta_fourth_moment_above_log_power_inverse_log (δ := 1) zero_lt_one hH hSize
   · simpa only [show (3 : ℝ)-1=(2 : ℕ) by norm_num,Real.rpow_natCast,
         show (1 : ℝ)-2= -1 by norm_num,Real.rpow_neg_one,← div_eq_mul_inv] using
-      Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le 1 hH hSize
+      Zeta.eventually_zeta_fourth_moment_above_log_power_measure_le_inverse_log 1 hH hSize
 
 /-- The derivative saves an inverse height on the imaginary contour
 away from the origin, where the real part of the contour point is zero. -/
@@ -2031,6 +2059,24 @@ theorem layer4_xi_imaginary_axis_kernel_derivative_consumer :
   have he := h t 0 1 (by norm_num) (by norm_num) (by simp)
   simpa only [Complex.ofReal_zero,Complex.ofReal_one,one_mul,zero_add,Real.rpow_zero,
     mul_one,div_mul_eq_mul_div] using he
+
+/-- At equal endpoints the right-line mask and both parts of its budget vanish. -/
+theorem layer4_xi_right_empty_consumer (M : ℕ) :
+    dirichletIndexEnergy M (fun n => if n ∈ Finset.Ioc M M then
+      verticalCoefficients Zeta.zetaSquareCoefficient (1/2+1) n else 0) = 0 := by
+  rw [dirichletIndexEnergy_mask M (Finset.Ioc M M) (by simp)]
+  simp
+
+/-- Doubling the unreflected mean recovers the full shell main coefficient. -/
+theorem layer4_xi_smoothed_double_consumer :
+    ∃ C T₀ : ℝ, 0 < C ∧ 2 ≤ T₀ ∧ ∀ T : ℝ, T₀ ≤ T →
+      |2*(∫ t : ℝ in T/2..T, ‖Zeta.xiSmoothedZetaSquare ((1/2 : ℂ)+(t : ℂ)*Complex.I)‖^2)-
+        T*(Real.log T)^4/(4*Real.pi^2)| ≤ C*T*(1+Real.log T)^3 := by
+  obtain ⟨C,T₀,hC,hT₀,h⟩ := Zeta.xiSmoothedZetaSquare_shell_remainder
+  refine ⟨2*C,T₀,by positivity,hT₀,fun T hT => ?_⟩
+  rw [show T*(Real.log T)^4/(4*Real.pi^2) = 2*(T*(Real.log T)^4/(8*Real.pi^2)) by ring,
+    ← mul_sub,abs_mul,abs_of_pos (by norm_num : (0 : ℝ) < 2)]
+  exact (mul_le_mul_of_nonneg_left (h T hT) (by norm_num : (0 : ℝ) ≤ 2)).trans_eq (by ring)
 
 /-- A one-term contour head compares to the exact length of the shell. -/
 theorem layer4_xi_singleton_head_mean_consumer :
