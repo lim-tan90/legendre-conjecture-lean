@@ -1893,6 +1893,31 @@ theorem layer4_harmonic_divisor_square_integer_limit_consumer :
     Moment.harmonicDivisorSquare_tendsto_log_four.comp
       (tendsto_natCast_atTop_atTop : Tendsto (fun n : ℕ => (n : ℝ)) atTop atTop)
 
+/-- At unit ratio both the sum and the predicted main term vanish. -/
+theorem layer4_divisor_band_empty_consumer (x : ℝ) :
+    (∑ n ∈ Finset.Ioc ⌊x⌋₊ ⌊1*x⌋₊, (n.divisors.card : ℝ)^2/n) -
+      Real.log 1/Real.pi^2*Real.log x^3 = 0 := by
+  simp
+
+/-- The dyadic band has the explicit leading coefficient at real endpoints. -/
+theorem layer4_divisor_band_dyadic_consumer :
+    Tendsto (fun x : ℝ => (∑ n ∈ Finset.Ioc ⌊x⌋₊ ⌊2*x⌋₊,
+      (n.divisors.card : ℝ)^2/n)/Real.log x^3) atTop (𝓝 (Real.log 2/Real.pi^2)) :=
+  Moment.harmonicDivisorSquare_band_tendsto (c := fun _ => 2)
+    tendsto_const_nhds (Eventually.of_forall fun _ => by norm_num)
+
+/-- A moving ratio tending to one gives vanishing normalized energy. -/
+theorem layer4_divisor_band_shrinking_consumer :
+    Tendsto (fun x : ℝ => (∑ n ∈ Finset.Ioc ⌊x⌋₊ ⌊(1+x⁻¹)*x⌋₊,
+      (n.divisors.card : ℝ)^2/n)/Real.log x^3) atTop (𝓝 0) := by
+  have h : Tendsto (fun x : ℝ => 1+x⁻¹) atTop (𝓝 1) := by
+    simpa using (tendsto_const_nhds (x := (1 : ℝ))).add
+      (tendsto_inv_atTop_zero : Tendsto (fun x : ℝ => x⁻¹) atTop (𝓝 0))
+  have hh : ∀ᶠ x : ℝ in atTop, 1 ≤ 1+x⁻¹ := by
+    filter_upwards [eventually_gt_atTop (0 : ℝ)] with x hx
+    exact le_add_of_nonneg_right (by positivity)
+  simpa using Moment.harmonicDivisorSquare_band_tendsto h hh
+
 /-- The first coefficient has residue one and a left-line mean-square saving. -/
 theorem layer4_xi_singleton_residue_mean_consumer :
     ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 1 ≤ T →

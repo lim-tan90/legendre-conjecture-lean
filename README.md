@@ -362,9 +362,12 @@ constant times `T log^4 T`. Together with the existing upper bound, this
 gives order `T log^4 T` for the integral on `[0,T]`.
 [Proof and comparator](docs/layer4-sharp-fourth-moment.md#matching-lower-bound).
 
-The harmonic divisor-square diagonal also has the exact coefficient
-`1/(4π²)` on `log^4 x`, with uniform error `O((1+log x)^3)` for every
-real cutoff `x≥1`.
+The harmonic divisor-square diagonal now has two explicit terms for every
+real cutoff `x≥1`. The coefficient of `log⁴ x` is `1/(4π²)`, and that of
+`log³ x` is `(2γ/3 + 2Q/π²)/ζ(2)`, where `Q = ∑ log d/d²` over positive
+integers. The remaining error is `O((1+log x)²)`. This determines the
+arithmetic contribution. The cubic coefficient of the full ζ fourth moment
+still requires the other terms.
 [Diagonal proof and comparator](docs/layer4-sharp-fourth-moment.md#leading-term-of-the-divisor-square-diagonal).
 
 **Short divisor-polynomial approximation (2026-12-02).** A finite ξ-contour
@@ -431,7 +434,7 @@ On `[T/2,T]` its squared norm integrates to
 infinite tail. The [reflection estimate](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral) supplies the remaining cancellation.
 [Proof and remaining estimates](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean).
 
-Current validation covers **4,475 build jobs**, **9,642 audited theorem declarations**, **461 Lean files** and **260 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+Current validation covers **4,479 build jobs**, **9,685 audited theorem declarations**, **465 Lean files** and **263 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**

@@ -10,19 +10,18 @@ public import Mathlib.NumberTheory.ZetaValues
 @[expose] public section
 namespace Legendre.Density.Moment
 
-private theorem summable_log_div_sq : Summable (fun d : ℕ => Real.log d/(d : ℝ)^2) := by
-  obtain ⟨C,hC,hb⟩ := Legendre.Zeta.exists_log_pow_le_rpow 1 (show (0 : ℝ) < 1/2 by norm_num)
+theorem summable_log_pow_div_sq (k : ℕ) : Summable (fun d : ℕ => Real.log d^(k+1)/(d : ℝ)^2) := by
+  obtain ⟨C,hC,hb⟩ := Legendre.Zeta.exists_log_pow_le_rpow (k+1) (show (0 : ℝ) < 1/2 by norm_num)
   have hs := (Real.summable_nat_rpow (p := -(3/2 : ℝ))).2 (by norm_num)
   refine Summable.of_nonneg_of_le ?_ ?_ (hs.mul_left C)
   · intro d
     rcases d with _|d
     · simp
-    exact div_nonneg (Real.log_nonneg (by exact_mod_cast Nat.succ_pos d)) (sq_nonneg _)
+    exact div_nonneg (pow_nonneg (Real.log_nonneg (by exact_mod_cast Nat.succ_pos d)) _) (sq_nonneg _)
   · intro d
     by_cases hd : 2 ≤ d
     · have hp : (0 : ℝ) < d := by exact_mod_cast (show 0 < d by omega)
       have h := hb (d : ℝ) (by exact_mod_cast hd)
-      rw [pow_one] at h
       calc
         _ ≤ (C*(d : ℝ)^(1/2 : ℝ))/(d : ℝ)^2 := div_le_div_of_nonneg_right h (sq_nonneg _)
         _ = _ := by
@@ -139,7 +138,8 @@ theorem abs_square_scaled_log_four_sub_basel_le :
             _ ≤ (8*(1+L)^3)*Real.log d := by
               nlinarith only [mul_nonneg (pow_nonneg (show 0 ≤ 1+L by linarith) 3) hdlog]
   have he := hu.sub hv
-  have hdom := summable_log_div_sq.mul_left (8*(1+L)^3)
+  have hs : Summable q := by simpa [q] using summable_log_pow_div_sq 0
+  have hdom := hs.mul_left (8*(1+L)^3)
   have hb := he.summable.tsum_le_tsum (fun d => (hdiff d).2) hdom
   have hn : 0 ≤ ∑' d : ℕ, (u d-v d) := tsum_nonneg fun d => (hdiff d).1
   rw [he.tsum_eq,tsum_mul_left] at hb

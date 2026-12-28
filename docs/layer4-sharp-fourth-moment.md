@@ -89,27 +89,35 @@ division by `T (log T)⁴`. The literal proposition
 
 ## Leading term of the divisor-square diagonal
 
-For every real cutoff `x≥1`,
+For every real cutoff `x≥1`, write `L=log x`, let `γ` denote Euler’s
+constant and put `Q=∑_{d≥1} log d/d²`. The arithmetic diagonal satisfies
 
 ```text
-∑_{1≤n≤x} d(n)²/n = (log x)⁴/(4π²) + O((1+log x)³).
+∑_{1≤n≤x} d(n)²/n = a L⁴ + b L³ + O((1+L)²),
+a = 1/(4π²),    b = (2γ/3 + 8aQ)/ζ(2).
 ```
 
-The uniform bound and the normalized limit are exported by
-`abs_harmonicDivisorSquare_sub_log_main_le` and
-`harmonicDivisorSquare_tendsto_log_four`. The literal diagonal comparator
-expands the sum through the integer part of the real cutoff.
-[Proof](../Legendre/Layer4/FourthMoment/DivisorSquareAsymptotic.lean)
-[Comparator](../Legendre/Literature/LayerCoverage.lean)
+[The two-term estimate](../Legendre/Layer4/FourthMoment/DivisorSquareAsymptotic.lean)
+exports `abs_harmonicDivisorSquare_sub_two_terms` and retains the leading
+term and limit as corollaries. The [comparator](../Legendre/Literature/LayerCoverage.lean)
+expands both the sum and the coefficient. Determining the cubic coefficient
+of the full fourth moment also requires the other analytic contributions.
 
-The fourth convolution power of the constant-one arithmetic function is
-the convolution of `d(n)²` with the positive-square indicator. Its weighted
-sum has leading term `(log x)⁴/24` by integral comparison. Square scales
-have total weight `ζ(2)=π²/6`, so the diagonal coefficient is
-`1/(24ζ(2))=1/(4π²)`. The square scales beyond one have total weight
-at most `3/4`, which lets induction absorb their errors.
-[Convolution identity](../Legendre/Layer4/FourthMoment/DivisorSquareEuler.lean)
-[Harmonic convolution estimate](../Legendre/Layer4/FourthMoment/HarmonicFactorTuples.lean)
+1. [Abel summation](../Legendre/Layer4/FourthMoment/HarmonicEulerCorrection.lean)
+   uses `|H_{⌊x⌋}−log x−γ|≤2/x`. Iteration gives the
+   [four-factor sum](../Legendre/Layer4/FourthMoment/HarmonicTupleCorrection.lean)
+   `L⁴/24 + (2γ/3)L³ + O((1+L)²)`.
+2. The [convolution identity](../Legendre/Layer4/FourthMoment/DivisorSquareEuler.lean)
+   expresses this sum through the diagonal at cutoffs `x/d²`, weighted by
+   `1/d²`. The [square-scale expansion](../Legendre/Layer4/FourthMoment/SquareScaleCorrection.lean)
+   gives coefficients `aζ(2)` and `bζ(2)−8aQ`. Using the positive part of
+   `L−2 log d` includes the omitted tail in the same quadratic error bound.
+3. The weights with `d≥2` sum to at most `3/4`. Strong induction on
+   `⌊x⌋` absorbs their errors in `harmonicDivisorSquare_transfer`.
+4. For `1≤c≤R`, [subtraction at real endpoints](../Legendre/Layer4/FourthMoment/DivisorSquareBand.lean)
+   gives `∑_{x<n≤cx} d(n)²/n = (log c/π²)L³ + O_R((1+L)²)`.
+   For a moving ratio tending to `r≥1` from within this range the normalized
+   sum tends to `log r/π²`, including zero at `r=1`.
 
 ## Short divisor-polynomial approximation
 

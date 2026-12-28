@@ -3,7 +3,8 @@ Copyright (c) 2026 The Legendre formalization contributors.
 Released under Apache 2.0 license as described in the file LICENSE.
 -/
 module
-public import Legendre.Layer4.FourthMoment.DivisorSquareScale
+public import Legendre.Layer4.FourthMoment.SquareScaleCorrection
+public import Legendre.Layer4.FourthMoment.HarmonicTupleCorrection
 public import Legendre.Layer4.FourthMoment.CoprimeHarmonic
 
 @[expose] public section
@@ -11,23 +12,19 @@ namespace Legendre.Density.Moment
 open Filter
 open scoped Topology
 
-/-- The harmonic divisor-square sum has leading coefficient 1/(4π²),
-with at most three logarithms in the remainder. -/
-theorem abs_harmonicDivisorSquare_sub_log_main_le :
+/-- The total weight of nontrivial square scales is at most three quarters.
+Hence a uniform error in the square convolution transfers to the underlying sum. -/
+theorem harmonicDivisorSquare_transfer (P : ℝ → ℝ) (k : ℕ) {B : ℝ} (hB : 0 < B)
+    (h : ∀ x : ℝ, 1 ≤ x →
+      |harmonicFactorTuples 4 x -
+        ∑ d ∈ Finset.Icc 1 ⌊√x⌋₊, P (x/(d : ℝ)^2)/(d : ℝ)^2| ≤ B*(1+Real.log x)^k) :
     ∃ C : ℝ, 0 < C ∧ ∀ x : ℝ, 1 ≤ x →
-      |harmonicDivisorSquare x-(Real.log x)^4/(4*Real.pi^2)| ≤ C*(1+Real.log x)^3 := by
-  obtain ⟨B,hB,hBasel⟩ := abs_square_scaled_log_four_sub_basel_le
-  let a : ℝ := (4*Real.pi^2)⁻¹
-  let C := 4*(4+a*B)
-  have ha : 0 < a := by dsimp [a]; positivity
-  have hC : 0 < C := by dsimp [C]; positivity
-  have hconst : a*(Real.pi^2/6) = 1/24 := by
-    dsimp [a]
-    field_simp [Real.pi_pos.ne']
-    ring
+      |harmonicDivisorSquare x-P x| ≤ C*(1+Real.log x)^k := by
+  let C := 4*B
+  have hC : 0 < C := by unfold C; positivity
   refine ⟨C,hC,?_⟩
   have haux : ∀ N : ℕ, ∀ x : ℝ, ⌊x⌋₊ = N → 1 ≤ x →
-      |harmonicDivisorSquare x-a*(Real.log x)^4| ≤ C*(1+Real.log x)^3 := by
+      |harmonicDivisorSquare x-P x| ≤ C*(1+Real.log x)^k := by
     intro N
     induction N using Nat.strong_induction_on with
     | h N ih =>
@@ -37,7 +34,7 @@ theorem abs_harmonicDivisorSquare_sub_log_main_le :
       let R := Finset.Icc 2 M
       let L := Real.log x
       let e := fun d : ℕ =>
-        (harmonicDivisorSquare (x/(d : ℝ)^2)-a*(Real.log (x/(d : ℝ)^2))^4)/(d : ℝ)^2
+        (harmonicDivisorSquare (x/(d : ℝ)^2)-P (x/(d : ℝ)^2))/(d : ℝ)^2
       have hx₀ : 0 < x := zero_lt_one.trans_le hx
       have hL : 0 ≤ L := Real.log_nonneg hx
       have hLg : 0 ≤ 1+L := by linarith only [hL]
@@ -50,28 +47,10 @@ theorem abs_harmonicDivisorSquare_sub_log_main_le :
         ext d
         simp only [S,R,Finset.mem_insert,Finset.mem_Icc]
         omega
-      have hE :
-          (∑ d ∈ S, e d) = harmonicFactorTuples 4 x -
-            a*(∑ d ∈ S, (Real.log (x/(d : ℝ)^2))^4/(d : ℝ)^2) := by
-        simp only [e,sub_div,mul_div_assoc,Finset.sum_sub_distrib,← Finset.mul_sum,
-          harmonicFactorTuples_four_eq_square_sum hx]
-        rfl
-      have hMain : |∑ d ∈ S, e d| ≤ (4+a*B)*(1+L)^3 := by
-        rw [hE]
-        let v := ∑ d ∈ S, (Real.log (x/(d : ℝ)^2))^4/(d : ℝ)^2
-        change |harmonicFactorTuples 4 x-a*v| ≤ _
-        have he : harmonicFactorTuples 4 x-a*v =
-            (harmonicFactorTuples 4 x-L^4/24)-a*(v-(Real.pi^2/6)*L^4) := by
-          rw [mul_sub,← mul_assoc,hconst]
-          ring
-        rw [he]
-        have hTuple : |harmonicFactorTuples 4 x-L^4/24| ≤ 4*(1+L)^3 := by
-          simpa [L,Nat.factorial_succ] using abs_harmonicFactorTuples_sub_log_main_le 3 hx
-        have hu := abs_sub_le (harmonicFactorTuples 4 x-L^4/24) 0 (a*(v-(Real.pi^2/6)*L^4))
-        rw [sub_zero,zero_sub,abs_neg,abs_mul,abs_of_pos ha] at hu
-        exact hu.trans ((add_le_add hTuple (mul_le_mul_of_nonneg_left (hBasel x hx) ha.le)).trans_eq
-          (by ring))
-      have hPoint (d : ℕ) (hd : d ∈ R) : |e d| ≤ C*(1+L)^3*((d : ℝ)⁻¹)^2 := by
+      have hMain : |∑ d ∈ S, e d| ≤ B*(1+L)^k := by
+        simp only [e,sub_div,Finset.sum_sub_distrib]
+        simpa only [harmonicFactorTuples_four_eq_square_sum hx] using h x hx
+      have hPoint (d : ℕ) (hd : d ∈ R) : |e d| ≤ C*(1+L)^k*((d : ℝ)⁻¹)^2 := by
         obtain ⟨hd₂,hdM⟩ := Finset.mem_Icc.mp hd
         have hdR : (d : ℝ) ≤ √x := ((by exact_mod_cast hdM : (d : ℝ) ≤ M)).trans
           (Nat.floor_le (Real.sqrt_nonneg _))
@@ -87,26 +66,75 @@ theorem abs_harmonicDivisorSquare_sub_log_main_le :
         have hyx : y ≤ x := div_le_self hx₀.le (show 1 ≤ (d : ℝ)^2 from
           one_le_pow₀ (by exact_mod_cast (show 1 ≤ d by omega)))
         have hlog := Real.log_le_log (zero_lt_one.trans_le hy) hyx
-        have hpow : (1+Real.log y)^3 ≤ (1+L)^3 :=
+        have hpow : (1+Real.log y)^k ≤ (1+L)^k :=
           pow_le_pow_left₀ (by linarith only [Real.log_nonneg hy]) (add_le_add_right hlog 1) _
         have hh := (ih ⌊y⌋₊ hfloor y rfl hy).trans (mul_le_mul_of_nonneg_left hpow hC.le)
-        change |(harmonicDivisorSquare y-a*(Real.log y)^4)/(d : ℝ)^2| ≤ _
+        change |(harmonicDivisorSquare y-P y)/(d : ℝ)^2| ≤ _
         rw [abs_div,abs_of_pos hden,div_eq_mul_inv,← inv_pow]
         exact mul_le_mul_of_nonneg_right hh (by positivity)
-      have hTail : |∑ d ∈ R, e d| ≤ C*(1+L)^3*(3/4) := by
+      have hTail : |∑ d ∈ R, e d| ≤ C*(1+L)^k*(3/4) := by
         apply (Finset.abs_sum_le_sum_abs _ _).trans
         apply (Finset.sum_le_sum hPoint).trans
         rw [← Finset.mul_sum]
         exact mul_le_mul_of_nonneg_left (sum_inv_square_from_two_le M) (by positivity)
       rw [heS,Finset.sum_insert (by simp [R])] at hMain
-      have hfirst : e 1 = harmonicDivisorSquare x-a*L^4 := by simp [e,L]
+      have hfirst : e 1 = harmonicDivisorSquare x-P x := by simp [e]
       rw [← hfirst,show e 1 = (e 1+∑ d ∈ R, e d)-(∑ d ∈ R, e d) by ring]
       have h := abs_sub_le (e 1+∑ d ∈ R, e d) 0 (∑ d ∈ R, e d)
       rw [sub_zero,zero_sub,abs_neg] at h
       exact h.trans ((add_le_add hMain hTail).trans_eq (by dsimp only [C]; ring))
   intro x hx
-  rw [div_eq_mul_inv,mul_comm ((Real.log x)^4)]
   exact haux ⌊x⌋₊ x rfl hx
+
+/-- The cubic coefficient of the arithmetic diagonal. -/
+noncomputable def divisorSquareCubicCoeff : ℝ :=
+  (2*Real.eulerMascheroniConstant/3 + 8*(4*Real.pi^2)⁻¹*squareLogMoment)/(Real.pi^2/6)
+
+/-- Two logarithmic terms for the harmonic divisor-square sum at every real cutoff. -/
+theorem abs_harmonicDivisorSquare_sub_two_terms :
+    ∃ C : ℝ, 0 < C ∧ ∀ x : ℝ, 1 ≤ x →
+      |harmonicDivisorSquare x-((Real.log x)^4/(4*Real.pi^2) +
+        divisorSquareCubicCoeff*(Real.log x)^3)| ≤ C*(1+Real.log x)^2 := by
+  let a : ℝ := (4*Real.pi^2)⁻¹
+  let b := divisorSquareCubicCoeff
+  obtain ⟨A,hA,hT⟩ := abs_harmonicFactorTuples_four_sub_two_terms
+  obtain ⟨B,hB,hS⟩ := abs_square_scaled_two_terms a b
+  apply harmonicDivisorSquare_transfer _ 2 (show 0 < A+B by positivity)
+  intro x hx
+  have ha : a*(Real.pi^2/6) = 1/24 := by
+    unfold a
+    field_simp
+    ring
+  have hb : b*(Real.pi^2/6) = 2*Real.eulerMascheroniConstant/3 + 8*a*squareLogMoment :=
+    div_mul_cancel₀ _ (by positivity)
+  have he (L : ℝ) : (a*L^4+b*L^3)*(Real.pi^2/6)-8*a*L^3*squareLogMoment =
+      L^4/24+(2*Real.eulerMascheroniConstant/3)*L^3 := by
+    linear_combination L^4*ha + L^3*hb
+  have hs := hS x hx
+  rw [he,abs_sub_comm] at hs
+  have h := (abs_sub_le _ _ _).trans (add_le_add (hT x hx) hs)
+  rw [add_mul]
+  apply le_trans _ (add_le_add (le_refl (A*(1+Real.log x)^2))
+    (mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (Real.log_nonneg hx)
+      (show Real.log x ≤ 1+Real.log x by linarith) 2) hB))
+  simpa only [a,b,div_eq_mul_inv,mul_comm _ ((4*Real.pi^2)⁻¹)] using h
+
+/-- The harmonic divisor-square sum has leading coefficient 1/(4π²),
+with at most three logarithms in the remainder. -/
+theorem abs_harmonicDivisorSquare_sub_log_main_le :
+    ∃ C : ℝ, 0 < C ∧ ∀ x : ℝ, 1 ≤ x →
+      |harmonicDivisorSquare x-(Real.log x)^4/(4*Real.pi^2)| ≤ C*(1+Real.log x)^3 := by
+  obtain ⟨C,hC,h⟩ := abs_harmonicDivisorSquare_sub_two_terms
+  refine ⟨C+|divisorSquareCubicCoeff|,by positivity,fun x hx => ?_⟩
+  have hl := Real.log_nonneg hx
+  have ht := h x hx
+  rw [← sub_sub] at ht
+  rw [← sub_zero (harmonicDivisorSquare x - (Real.log x)^4/(4*Real.pi^2))]
+  apply (abs_sub_le _ (divisorSquareCubicCoeff*(Real.log x)^3) 0).trans
+  rw [sub_zero,abs_mul,abs_of_nonneg (pow_nonneg hl _),add_mul]
+  exact add_le_add (ht.trans (mul_le_mul_of_nonneg_left
+    (pow_le_pow_right₀ (by linarith : 1 ≤ 1+Real.log x) (by decide : 2 ≤ 3)) hC.le))
+    (mul_le_mul_of_nonneg_left (pow_le_pow_left₀ hl (by linarith) 3) (abs_nonneg _))
 
 /-- Normalizing by four logarithms leaves the divisor energy coefficient. -/
 theorem harmonicDivisorSquare_tendsto_log_four :

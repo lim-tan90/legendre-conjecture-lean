@@ -175,6 +175,27 @@ def HarmonicDivisorSquareMainTerm : Prop :=
 theorem layer4_harmonic_divisor_square_main_term_comparator : HarmonicDivisorSquareMainTerm :=
   Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le
 
+/-- Both arithmetic coefficients, including the square-scale correction. -/
+def HarmonicDivisorSquareTwoTerms : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ x : ℝ, 1 ≤ x →
+    |(∑ n ∈ Finset.Icc 1 ⌊x⌋₊, (n.divisors.card : ℝ)^2/(n : ℝ)) -
+      ((Real.log x)^4/(4*Real.pi^2) +
+        ((2*Real.eulerMascheroniConstant/3 +
+          8*(4*Real.pi^2)⁻¹*(∑' d : ℕ, Real.log d/(d : ℝ)^2))/(Real.pi^2/6))*
+        (Real.log x)^3)| ≤ C*(1+Real.log x)^2
+
+theorem layer4_harmonic_two_terms_comparator : HarmonicDivisorSquareTwoTerms :=
+  Density.Moment.abs_harmonicDivisorSquare_sub_two_terms
+
+/-- Uniform over all bounded ratios, including the empty band. -/
+def HarmonicDivisorSquareBand : Prop :=
+  ∀ R : ℝ, 1 ≤ R → ∃ C : ℝ, 0 < C ∧ ∀ x c : ℝ, 1 ≤ x → 1 ≤ c → c ≤ R →
+    |(∑ n ∈ Finset.Ioc ⌊x⌋₊ ⌊c*x⌋₊, (n.divisors.card : ℝ)^2/n) -
+      Real.log c/Real.pi^2*Real.log x^3| ≤ C*(1+Real.log x)^2
+
+theorem layer4_harmonic_band_comparator : HarmonicDivisorSquareBand :=
+  fun _ hR => Density.Moment.harmonicDivisorSquare_band hR
+
 /-- The normalized contour admits a short divisor-polynomial approximation
 with a length-dependent error and the actual omitted coefficient energy. -/
 def XiShortDivisorApproximation : Prop :=

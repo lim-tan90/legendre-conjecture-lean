@@ -480,6 +480,10 @@ import all Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates
 import all Legendre.Layer4.FourthMoment.XiSquareMixedLimit
 import all Legendre.Layer4.FourthMoment.XiRightMixedCorrelation
 import all Legendre.Layer4.FourthMoment.XiSmoothedMeanRemainder
+import all Legendre.Layer4.FourthMoment.DivisorSquareBand
+import all Legendre.Layer4.FourthMoment.SquareScaleCorrection
+import all Legendre.Layer4.FourthMoment.HarmonicTupleCorrection
+import all Legendre.Layer4.FourthMoment.HarmonicEulerCorrection
 import all Legendre.Layer4.FourthMoment.ZetaFourthMomentCubicShell
 import all Legendre.Layer4.FourthMoment.XiPhaseAssembly
 import all Legendre.Layer4.FourthMoment.XiPhaseHighBlocks
@@ -9412,7 +9416,6 @@ elab "#audit_private_axioms " target:str : command => do
 
 -- Height-integrated mollified Jensen bounds.
 #print axioms Legendre.Literature.MollifiedVerticalDensityBenchmark._proof_1
-#print axioms Legendre.Literature.MollifiedVerticalDensityBenchmark._proof_2
 #print axioms Legendre.Literature.layer4_mollified_vertical_density_comparator
 #print axioms Legendre.Zeta.integral_mollified_circleAverage_le_vertical
 #print axioms Legendre.Zeta.sum_zeta_multiplicity_le_mollified_circle_with_center_error
@@ -9949,12 +9952,6 @@ elab "#audit_private_axioms " target:str : command => do
 #print axioms Legendre.Density.Moment.sum_inv_square_from_two_le
 #print axioms Legendre.Density.Moment.zeta_pow_four_eq_divisorCountSquare_mul_positiveSquareIndicator
 #print axioms Legendre.Literature.layer4_harmonic_divisor_square_main_term_comparator
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le._proof_1_3"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le._proof_1_5"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le._proof_1_6"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le._simp_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le._simp_1_2"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_log_main_le._simp_1_4"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_tendsto_log_four._simp_1_3"
@@ -9977,9 +9974,6 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.abs_square_scaled_log_four_sub_basel_le._simp_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.abs_square_scaled_log_four_sub_basel_le._simp_1_3"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.abs_square_scaled_log_four_sub_basel_le._simp_1_4"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.summable_log_div_sq"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.summable_log_div_sq._proof_1_1"
-#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.summable_log_div_sq._proof_1_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicFactorTuples.0.Legendre.Density.Moment.harmonicFactorTuples.match_1.eq_1"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicFactorTuples.0.Legendre.Density.Moment.harmonicFactorTuples.match_1.eq_2"
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicFactorTuples.0.Legendre.Density.Moment.log_sum_scaled_error"
@@ -10464,3 +10458,58 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_large_values_inverse_log_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_right_empty_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_xi_smoothed_double_consumer"
+
+-- Arithmetic diagonal and moving bands.
+#print axioms Legendre.Density.Moment.abs_harmonicDivisorSquare_sub_two_terms
+#print axioms Legendre.Density.Moment.abs_harmonicFactorTuples_four_sub_two_terms
+#print axioms Legendre.Density.Moment.abs_harmonic_floor_sub_log_gamma
+#print axioms Legendre.Density.Moment.abs_inverse_log_sum_sub_two_terms
+#print axioms Legendre.Density.Moment.abs_square_scaled_two_terms
+#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_1
+#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_2
+#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_3
+#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_4
+#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff._proof_5
+#print axioms Legendre.Density.Moment.divisorSquareCubicCoeff_pos
+#print axioms Legendre.Density.Moment.harmonicDivisorSquare_band
+#print axioms Legendre.Density.Moment.harmonicDivisorSquare_band_tendsto
+#print axioms Legendre.Density.Moment.harmonicDivisorSquare_transfer
+#print axioms Legendre.Density.Moment.squareLogMoment.eq_1
+#print axioms Legendre.Density.Moment.summable_log_pow_div_sq
+#print axioms Legendre.Literature.HarmonicDivisorSquareTwoTerms._proof_1
+#print axioms Legendre.Literature.layer4_harmonic_band_comparator
+#print axioms Legendre.Literature.layer4_harmonic_two_terms_comparator
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._proof_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._proof_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._proof_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareAsymptotic.0.Legendre.Density.Moment.harmonicDivisorSquare_transfer._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.band_poly"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._proof_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._proof_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareBand.0.Legendre.Density.Moment.harmonicDivisorSquare_band._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.summable_log_pow_div_sq._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareScale.0.Legendre.Density.Moment.summable_log_pow_div_sq._proof_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.abs_harmonic_floor_sub_log_gamma._proof_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.integral_error_le"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.log_kernel_deriv"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.log_kernel_main"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.sum_harmonic_zero"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicEulerCorrection.0.Legendre.Density.Moment.sum_harmonic_zero._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_index"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_lift"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_step"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_step._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.HarmonicTupleCorrection.0.Legendre.Density.Moment.tuple_two"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.abs_hasSum_le"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.hasSum_truncated"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.hasSum_truncated._proof_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.hasSum_truncated._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.truncated_four"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.SquareScaleCorrection.0.Legendre.Density.Moment.truncated_three"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_band_dyadic_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_band_empty_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_band_shrinking_consumer"

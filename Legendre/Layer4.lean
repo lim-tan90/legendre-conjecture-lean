@@ -36,6 +36,10 @@ public import Legendre.Layer4.ZetaFourthMomentConcentration
 public import Legendre.Layer4.FourthMoment.XiMellinKernelDerivative
 public import Legendre.Layer4.FourthMoment.XiLeftMixedCorrelation
 public import Legendre.Layer4.FourthMoment.XiSmoothedMeanRemainder
+public import Legendre.Layer4.FourthMoment.DivisorSquareBand
+public import Legendre.Layer4.FourthMoment.SquareScaleCorrection
+public import Legendre.Layer4.FourthMoment.HarmonicTupleCorrection
+public import Legendre.Layer4.FourthMoment.HarmonicEulerCorrection
 public import Legendre.Layer4.FourthMoment.ZetaFourthMomentCubicShell
 public import Legendre.Layer4.FourthMoment.XiPhaseAssembly
 public import Legendre.Layer4.FourthMoment.XiPhaseHighBlocks
