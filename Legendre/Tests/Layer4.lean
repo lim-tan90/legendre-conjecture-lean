@@ -1918,6 +1918,35 @@ theorem layer4_divisor_band_shrinking_consumer :
     exact le_add_of_nonneg_right (by positivity)
   simpa using Moment.harmonicDivisorSquare_band_tendsto h hh
 
+/-- The unweighted result specializes to integer cutoffs, including one. -/
+theorem layer4_divisor_square_integer_consumer :
+    ∃ C : ℝ, 0 < C ∧ ∀ N : ℕ, 1 ≤ N →
+      |(∑ n ∈ Finset.Icc 1 N, (n.divisors.card : ℝ)^2) -
+        N*(Real.log N)^3/Real.pi^2| ≤ C*N*(1+Real.log N)^2 := by
+  obtain ⟨C,hC,h⟩ := Moment.abs_divisorSquare_sum_sub_main
+  exact ⟨C,hC,fun N hN => by simpa only [Nat.floor_natCast] using h N (by exact_mod_cast hN)⟩
+
+/-- At the exact length boundary the two-term formula applies on either
+side of the origin, including intervals which cross zero. -/
+theorem layer4_divisor_mean_boundary_consumer :
+    ∃ C : ℝ, 0 < C ∧ ∀ (A : ℝ) (M : ℕ), 1 < M →
+      let H := M*(1+Real.log M)
+      |(∫ t in A..A+H, ‖Zeta.xiCriticalPolynomial M t‖^2) -
+        H*((Real.log M)^4/(4*Real.pi^2)+Moment.divisorSquareCubicCoeff*(Real.log M)^3)| ≤
+          C*H*(1+Real.log M)^2 := by
+  obtain ⟨C,hC,h⟩ := Zeta.xiCriticalPolynomial_mean_two_terms
+  exact ⟨C,hC,fun A M hM => h A _ M hM le_rfl⟩
+
+/-- The right-hand shift has no growing exponential factor. -/
+theorem layer4_divisor_right_shift_consumer :
+    ∃ C : ℝ, 0 < C ∧ ∀ (z : ℝ) (M : ℕ), z ≤ 0 → 1 < M →
+      |coefficientEnergy (Finset.Icc 1 M)
+        (verticalCoefficients Zeta.zetaSquareCoefficient ((1-z/Real.log M)/2)) -
+        Zeta.shiftedDivisorMain M z| ≤ C*(1+Real.log M)^2 := by
+  obtain ⟨C,hC,h⟩ := Zeta.shiftedDivisorEnergy_asymptotic
+  refine ⟨C,hC,fun z M hz hM => ?_⟩
+  simpa only [max_eq_right (Real.exp_le_one_iff.mpr hz),mul_one,Zeta.divisorShift] using h z M hM
+
 /-- The first coefficient has residue one and a left-line mean-square saving. -/
 theorem layer4_xi_singleton_residue_mean_consumer :
     ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 1 ≤ T →

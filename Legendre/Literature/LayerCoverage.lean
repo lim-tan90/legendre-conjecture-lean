@@ -196,6 +196,31 @@ def HarmonicDivisorSquareBand : Prop :=
 theorem layer4_harmonic_band_comparator : HarmonicDivisorSquareBand :=
   fun _ hR => Density.Moment.harmonicDivisorSquare_band hR
 
+/-- The same error constant works on both sides of the harmonic exponent. -/
+def DivisorSquarePowerIntegral : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ q x : ℝ, 1 ≤ x →
+    |(∑ n ∈ Finset.Icc 1 ⌊x⌋₊, (n.divisors.card : ℝ)^2*(n : ℝ)^(q-1)) -
+      (∫ t in (1 : ℝ)..x, t^(q-1)*((Real.log t)^3/Real.pi^2+
+        3*Density.Moment.divisorSquareCubicCoeff*(Real.log t)^2))| ≤
+      C*max (x^q) 1*(1+Real.log x)^2
+
+theorem layer4_divisor_power_integral_comparator : DivisorSquarePowerIntegral :=
+  Density.Moment.abs_divisorSquare_power_sum_sub_integral
+
+/-- The displacement, both Mellin integrals and the interval length
+condition are explicit in this comparison. -/
+def ShiftedDivisorPolynomialMean : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ (z A H : ℝ) (M : ℕ), 1 < M → M*(1+Real.log M) ≤ H →
+    |(∫ t in A..A+H, ‖Density.dirichletPolynomial M
+      (Density.verticalCoefficients Zeta.zetaSquareCoefficient ((1-z/Real.log M)/2)) t‖^2) -
+      H*((Real.log M)^4/Real.pi^2*(∫ u in (0 : ℝ)..1, Real.exp (z*u)*u^3) +
+        3*Density.Moment.divisorSquareCubicCoeff*(Real.log M)^3*
+          (∫ u in (0 : ℝ)..1, Real.exp (z*u)*u^2))| ≤
+      C*max (Real.exp z) 1*H*(1+Real.log M)^2
+
+theorem layer4_shifted_divisor_mean_comparator : ShiftedDivisorPolynomialMean :=
+  Zeta.shiftedDivisorPolynomial_mean_two_terms
+
 /-- The normalized contour admits a short divisor-polynomial approximation
 with a length-dependent error and the actual omitted coefficient energy. -/
 def XiShortDivisorApproximation : Prop :=

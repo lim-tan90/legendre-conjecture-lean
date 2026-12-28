@@ -480,6 +480,9 @@ import all Legendre.Layer4.FourthMoment.XiRightCoefficientEstimates
 import all Legendre.Layer4.FourthMoment.XiSquareMixedLimit
 import all Legendre.Layer4.FourthMoment.XiRightMixedCorrelation
 import all Legendre.Layer4.FourthMoment.XiSmoothedMeanRemainder
+import all Legendre.Layer4.FourthMoment.ShiftedDivisorMean
+import all Legendre.Layer4.FourthMoment.DivisorSquareLogTilt
+import all Legendre.Layer4.FourthMoment.DivisorSquarePower
 import all Legendre.Layer4.FourthMoment.DivisorSquareBand
 import all Legendre.Layer4.FourthMoment.SquareScaleCorrection
 import all Legendre.Layer4.FourthMoment.HarmonicTupleCorrection
@@ -10513,3 +10516,66 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_band_dyadic_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_band_empty_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_band_shrinking_consumer"
+
+-- Uniform power weights and shifted polynomial means.
+#print axioms Legendre.Density.Moment.abs_divisorSquare_inv_sqrt_sub_main
+#print axioms Legendre.Density.Moment.abs_divisorSquare_log_tilt
+#print axioms Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral
+#print axioms Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_main
+#print axioms Legendre.Density.Moment.abs_divisorSquare_sum_sub_main
+#print axioms Legendre.Literature.layer4_divisor_power_integral_comparator
+#print axioms Legendre.Literature.layer4_shifted_divisor_mean_comparator
+#print axioms Legendre.Zeta.divisorShift._proof_1
+#print axioms Legendre.Zeta.divisorShift.eq_1
+#print axioms Legendre.Zeta.shiftedDivisorEnergy_asymptotic
+#print axioms Legendre.Zeta.shiftedDivisorMain._proof_1
+#print axioms Legendre.Zeta.shiftedDivisorMain.eq_1
+#print axioms Legendre.Zeta.shiftedDivisorMain_zero
+#print axioms Legendre.Zeta.shiftedDivisorPolynomial_mean_two_terms
+#print axioms Legendre.Zeta.xiCriticalIndexEnergy_asymptotic
+#print axioms Legendre.Zeta.xiCriticalPolynomial_mean_two_terms
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquareLogTilt.0.Legendre.Density.Moment.power_substitution._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_inv_sqrt_sub_main._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.abs_divisorSquare_power_sum_sub_integral._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.correction._proof_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.density_bound"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.density_integral"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonalDerivative.eq_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonalMain._proof_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonalMain.eq_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_1"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.diagonal_primitive._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.divisor_abel"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.powerDensity_cont"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.DivisorSquarePower.0.Legendre.Density.Moment.power_transfer"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.shifted_index_le"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_2"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_3"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_4"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_5"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_6"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_7"
+#audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorMean.0.Legendre.Zeta.xiCriticalIndexEnergy_asymptotic._simp_1_8"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_mean_boundary_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_right_shift_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_square_integer_consumer"
+#audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Zeta.divisorShift.eq_1"

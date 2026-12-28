@@ -119,6 +119,40 @@ of the full fourth moment also requires the other analytic contributions.
    For a moving ratio tending to `r≥1` from within this range the normalized
    sum tends to `log r/π²`, including zero at `r=1`.
 
+## Power weights and shifted polynomial means
+
+The [power-weight estimate](../Legendre/Layer4/FourthMoment/DivisorSquarePower.lean)
+is uniform in every real `q` and every `x≥1`. With `L=log x` and the
+arithmetic coefficient `b` above, it gives
+
+```text
+∑_{n≤x} d(n)² n^(q−1)
+  = ∫₁ˣ t^(q−1) ((log t)³/π² + 3b (log t)²) dt
+    + O(max(1,x^q) (1+L)²).
+```
+
+For fixed `q>0` the main term is `x^q L³/(qπ²)` with error
+`O_q(x^q (1+L)²)`. This includes the unweighted and inverse square-root
+sums. At `q=0` the integral recovers the two harmonic coefficients.
+Abel summation gives the uniform bound because the total variation of
+`t^q` on the integration interval is `|x^q−1|`.
+
+For an integer `M>1`, put `L=log M`, take any real `z`, and set
+`σ=(1−z/L)/2`. The [logarithmic substitution](../Legendre/Layer4/FourthMoment/DivisorSquareLogTilt.lean)
+with `q=z/L` yields the [shifted mean](../Legendre/Layer4/FourthMoment/ShiftedDivisorMean.lean).
+For `P(t)=∑_{n≤M} d(n)n^(−σ−it)` and `Iⱼ(z)=∫₀¹ exp(zu)uʲ du`,
+
+```text
+∫_{A}^{A+H} |P(t)|² dt
+  = H (L⁴ I₃(z)/π² + 3b L³ I₂(z)) + O(max(1,exp z) H (1+L)²).
+```
+
+The lower endpoint is any real `A`, and `H≥M(1+log M)`. The length
+restriction absorbs the off-diagonal bound. At zero shift the two
+integrals evaluate to `1/4` and `1/3`. These are estimates for finite
+Dirichlet polynomials. The full zeta fourth moment still requires
+control of the contour and reflection terms at the same precision.
+
 ## Short divisor-polynomial approximation
 
 For a shell `[T/2,T]`, choose integers `1≤M≤T` and `10T≤N≤16T`

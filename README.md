@@ -370,6 +370,11 @@ arithmetic contribution. The cubic coefficient of the full ζ fourth moment
 still requires the other terms.
 [Diagonal proof and comparator](docs/layer4-sharp-fourth-moment.md#leading-term-of-the-divisor-square-diagonal).
 
+For the finite divisor polynomial of length `M>1`, both terms also hold
+in the critical-line mean square on translated intervals of length
+`H≥M(1+log M)`. The [shifted formula](docs/layer4-sharp-fourth-moment.md#power-weights-and-shifted-polynomial-means)
+covers either side of the critical line.
+
 **Short divisor-polynomial approximation (2026-12-02).** A finite ξ-contour
 shift to real part `−1/4` recovers the unsmoothed divisor polynomial
 as its residue. The mean-square error retains the omitted critical
@@ -434,7 +439,7 @@ On `[T/2,T]` its squared norm integrates to
 infinite tail. The [reflection estimate](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral) supplies the remaining cancellation.
 [Proof and remaining estimates](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean).
 
-Current validation covers **4,479 build jobs**, **9,685 audited theorem declarations**, **465 Lean files** and **263 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+Current validation covers **4,482 build jobs**, **9,746 audited theorem declarations**, **468 Lean files** and **266 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**

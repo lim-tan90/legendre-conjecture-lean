@@ -289,6 +289,10 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 三次项系数仍需结合其他各项计算。
 [对角项证明与比较器](docs/layer4-sharp-fourth-moment.md#leading-term-of-the-divisor-square-diagonal)。
 
+对长度 `M>1` 的有限除数多项式，在任意起点、长度 `H≥M(1+log M)` 的区间上，
+临界线均方也已得到两项展开。[平移公式](docs/layer4-sharp-fourth-moment.md#power-weights-and-shifted-polynomial-means)
+覆盖临界线两侧。
+
 **短除数多项式逼近（2026-12-02）。** 把有限 ξ 轮廓移至实部 `−1/4`，
 穿过的留数等于未平滑的除数多项式。均方误差保留被截掉的临界系数能量，
 长度为 `M` 的短头项带有 `sqrt(M/T)` 因子。
@@ -344,7 +348,7 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 该估计涵盖中段和无穷尾部。[反射混合积分估计](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral)也已证明。
 [证明与剩余估计](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean)。
 
-当前验证包括 **4,479 项构建**、**9,685 个定理的公理审计**、**465 个 Lean 文件**和 **263 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+当前验证包括 **4,482 项构建**、**9,746 个定理的公理审计**、**468 个 Lean 文件**和 **266 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
