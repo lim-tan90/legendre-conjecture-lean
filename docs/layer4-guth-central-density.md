@@ -40,7 +40,7 @@ Its exponent including the small cutoff is `2−2σ+4/200+ε`, which lies
 below the target throughout the central range. The dyadic height cover and
 the existing weighted sampling lemma restore the count of all zeros and their
 multiplicities. The [sharp fourth moment](layer4-sharp-fourth-moment.md) is also proved.
-The historical prime-gap transmission is a Layer 5 goal.
+The [Layer 5 transfer](layer5-power-intervals.md) now proves the 17/30 + ε prime-gap consequence.
 [Actual shell proof](../Legendre/Layer4/GuthMaynard/CentralShell.lean)
 
 Selected Section 13 and localization lemmas are adapted from the pinned

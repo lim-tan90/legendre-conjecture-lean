@@ -278,8 +278,8 @@ theorem legendre_eventually_of_shortIntervalStatement_lt_half {θ : ℝ}
 
 /-! ## The published statements, in the normalized exponent conventions
 
-Each declaration below is a `Prop` definition, *not* a theorem: the deep
-analytic proofs are not formalized.  The `..._iff_...` theorems prove that each
+Each declaration below specifies a proposition. See `PrimeGaps.lean` for
+closed witnesses for the first four exponents. The `..._iff_...` theorems prove that each
 normalized exponent statement is equivalent to the corresponding coarse `Prop` in
 `Legendre/Conditional.lean`. -/
 

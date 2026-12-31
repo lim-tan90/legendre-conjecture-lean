@@ -9,3 +9,8 @@ name = "Legendre"
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 rev = "v4.35.0"
+
+[[require]]
+name = "Sidon"
+git = "https://github.com/TomasOrtega/Sidon"
+rev = "735de6d7c67b81a28b1e07e3f2661dbc17bb89d6"

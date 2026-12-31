@@ -78,13 +78,13 @@ def check_catalog(data: dict) -> list[str]:
         for key in ("expected", "comparison_type", "comparison_term", "source", "evidence", "locator"):
             if not row.get(key):
                 errors.append(f'{row["id"]}: missing {key}')
-    if {r["id"] for r in data["layer_checks"]} != {f"layer{i}" for i in range(5)}:
-        errors.append("Layer 0--4 coverage is incomplete")
+    if {r["id"] for r in data["layer_checks"]} != {f"layer{i}" for i in range(6)}:
+        errors.append("Layer 0--5 coverage is incomplete")
     sources = {"Legendre.lean"} | {str(p.relative_to(ROOT)) for p in (ROOT / "Legendre").rglob("*.lean")}
     if set(data["module_coverage"]) != sources:
         errors.append("module coverage differs from the complete project Lean source inventory")
     for filename, group in data["module_coverage"].items():
-        if group not in {"facade", "verification", "comparison", "statements_only", *(f"layer{i}" for i in range(5))}:
+        if group not in {"facade", "verification", "comparison", "statements_only", *(f"layer{i}" for i in range(6))}:
             errors.append(f"{filename}: invalid coverage group {group}")
     return errors
 
@@ -110,7 +110,7 @@ def main() -> int:
             if result.returncode:
                 return result.returncode
     counts = Counter(r["claim_status"] for r in data["historical_rows"])
-    print(f"LITERATURE OK: {len(data['historical_rows'])}/17 historical comparators; Layer 0--4 covered.")
+    print(f"LITERATURE OK: {len(data['historical_rows'])}/17 historical comparators; Layer 0--5 covered.")
     print(f"Source inventory: {len(data['module_coverage'])} Lean files classified.")
     print("Historical claim statuses (comparison coverage is not proof): " +
           ", ".join(f"{key}={value}" for key, value in sorted(counts.items())))

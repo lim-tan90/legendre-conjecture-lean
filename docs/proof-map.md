@@ -43,7 +43,7 @@ and the proved bridges between the interval form, the gap form and the coarse
 | comparator.endpoints | Strict real Nagura and strict Bertrand | `Legendre.Literature.nagura_comparator`, `bertrand_comparator` | **proved**, source endpoint/range retained |
 | comparator.orientation | BHP backward interval to normalized gap/exponent | `Legendre.Literature.gapProgress_of_backward`, `bakerHarmanPintz_comparator`, `forwardProgress_of_gap` | **proved conditional bridges**, same exponent, harmless constant and arbitrary positive epsilon |
 | comparator.density | Curved density estimates to global 12/5 and 30/13 targets | `Legendre.Literature.huxley_global_comparator`, `guthMaynard_global_comparator` | **proved conditional comparisons**, inputs remain open, sigma-uniform constants retained |
-| comparator.layers | All project Lean files classified, Layer 0–4 benchmark coverage | `Legendre.Literature.layer2_comparator`, `layer3_comparator`, `layer3_no_fixed_power_comparator`, `layer4_mean_comparator` | **proved prerequisites / comparison guard**; no new historical power theorem claimed |
+| comparator.layers | All project Lean files classified, Layer 0–5 benchmark coverage | `Legendre.Literature.layer2_comparator`, `layer3_comparator`, `layer3_no_fixed_power_comparator`, `layer4_mean_comparator` | **proved prerequisites / comparison guard**; no new historical power theorem claimed |
 | 2.1 | Layer 2: absolute convergence | `Legendre.Zeta.series_norm_summable` | **proved**; mathlib result re-exported |
 | 2.2 | Layer 2: convergent Dirichlet series | `Legendre.Zeta.eq_series` | **proved**; mathlib result re-exported |
 | 2.3 | Layer 2: Euler product with convergence | `Legendre.Zeta.euler_product` | **proved**; mathlib result re-exported |
@@ -592,10 +592,14 @@ and the proved bridges between the interval form, the gap form and the coarse
 | 4.190 | Cubic-log mean-square comparison for the finite ξ-contour head | `Zeta.norm_integral_xiMellinKernel_contour_mix_dirichlet_le`, `Zeta.norm_integral_xiLeftRemainder_mul_conj_critical_le`, `Zeta.abs_integral_xiFiniteHead_mean_sub_critical_le` | **proved** uniformly for `1 ≤ M ≤ T`. [Proof and remaining estimates](layer4-sharp-fourth-moment.md#finite-contour-head) |
 | 4.interface | Initial Layer 4 public interface | `import Legendre.Layer4` | exports proved uniform fifth-log Ingham 1940 curved density, finite additive large sieve, linear mean-square error, optimized samples, Gram bounds, weighted detection and fourth-moment height exponent; global Huxley 12/5 also proved; the full curves and global 30/13 are proved in the rows above |
 | 4.validation | One hundred and twenty-nine independent Layer 4 consumer checks | [Tests/Layer4.lean](../Legendre/Tests/Layer4.lean) | empty/singleton/two-term/coincident-frequency cases, translated interval, limiting mean, near-one cutoff, log-loss and conditional exponent weakening, reversed sharp-mean interval, optimized touching samples and zero-energy detector, nonzero mollifier endpoint, Euler cutoff one, actual counted zeros, mixed real parts, critical-line empty energy, full actual density, retained low heights, xi pole values, vertical Gamma shifts, zero-shift kernel, removed-pole rectangle residue, real-center reflection, all-ordinate fourth-power reduction and endpoint conjugation; all declarations audited; added empty harmonic energy, unit head energy, translated subset mean, zero series term, height-two moment and exponent 5/4 checks; later analytic counts also check zero energy, empty samples, arbitrary common shifts, cutoff X=1 and J=0, splitting-amplitude equality and balanced-cutoff equality |
-| 10 | Hoheisel 1930, `θ = 32999/33000` | `Legendre.Hoheisel`, `Legendre.HoheiselPaper` | **statement only**; normalized exponent form encoded, `hoheiselPaper_iff` proved |
-| 11 | Ingham 1937, `θ = 5/8` | `Legendre.Ingham58`, `Legendre.Ingham58Paper` | **statement only**; normalized exponent form encoded, `ingham58Paper_iff` proved |
-| 12 | Ingham 1937, `θ = 577/925 + ε` | `Legendre.Ingham577`, `Legendre.Ingham577Paper` | **statement only**; normalized exponent form encoded, `ingham577Paper_iff` proved |
-| 13 | Huxley 1972, `θ = 7/12 + ε` | `Legendre.Huxley`, `Legendre.HuxleyPaper` | **statement only**; normalized exponent form encoded, `huxleyPaper_iff` proved |
+| 5.1 | Finite prime criterion | `Zeta.exists_interval_prime_criterion` | **proved** with shared truncation height, half-weight and prime powers |
+| 5.2 | Uniform density and two-sided zero mass | `Zeta.hybrid_density_log_bound`, `Zeta.intervalZeroMass_le_hybrid` | **proved** with fixed logarithmic losses up to σ = 1 |
+| 5.3 | Zero-free input | `Zeta.logLogZeroFree` | **proved** from the pinned Vinogradov–Korobov region |
+| 5.4 | [Power intervals and consecutive gaps](layer5-power-intervals.md) | `Zeta.guthMaynard_prime_intervals`, `Zeta.guthMaynard_consecutive_gaps` | **proved** at 17/30 + ε, coefficient one |
+| 10 | Hoheisel 1930, `θ = 32999/33000` | `Legendre.Zeta.hoheisel_prime_intervals` | **proved** with +ε by monotonicity of 17/30 + ε |
+| 11 | Ingham 1937, `θ = 5/8` | `Legendre.Zeta.ingham58_prime_intervals` | **proved** with +ε by monotonicity of 17/30 + ε |
+| 12 | Ingham 1937, `θ = 577/925 + ε` | `Legendre.Zeta.ingham577_prime_intervals` | **proved** with +ε by monotonicity of 17/30 + ε |
+| 13 | Huxley 1972, `θ = 7/12 + ε` | `Legendre.Zeta.huxley_prime_intervals` | **proved** with +ε by monotonicity of 17/30 + ε |
 | 14 | Heath-Brown–Iwaniec 1979, `θ = 11/20 + ε` | `Legendre.HeathBrownIwaniec`, `Legendre.HeathBrownIwaniecPaper` | **statement only**; normalized exponent form encoded, `heathBrownIwaniecPaper_iff` proved |
 | 15 | Iwaniec–Pintz 1984, `θ = 23/42 + ε` | `Legendre.IwaniecPintz`, `Legendre.IwaniecPintzPaper` | **statement only**; normalized exponent form encoded, `iwaniecPintzPaper_iff` proved |
 | 16 | Mozzochi 1986, `θ = 11/20 - 1/384 + ε` | `Legendre.Mozzochi`, `Legendre.MozzochiPaper` | **statement only**; normalized exponent form encoded, `mozzochiPaper_iff` proved |
@@ -771,8 +775,7 @@ consumers cover sigma=4/5 and 5/6, the common height-two constant, short-block
 length equality, empty short-block and first-shell families, log power zero,
 and the K=0 convolution-unit amplitude. Lean rejects passing either the
 restricted curved proof or the global 12/5 proof as the full curved benchmark;
-the pointwise-power/convolution-power misuse is also rejected. No historical
-Layer 5 prime-gap proof is claimed.
+the pointwise-power/convolution-power misuse is also rejected. The later Layer 5 transfer is documented separately.
 
 Actual short-sum Weyl validation (2026-11-14): full build 4,298 jobs;
 all 4,496 project theorem declarations, including private/generated declarations,

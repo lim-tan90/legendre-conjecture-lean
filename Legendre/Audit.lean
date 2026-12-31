@@ -19,6 +19,20 @@ public import Legendre.Bertrand
 public import Legendre.ExplicitBounds
 public import Legendre.Layer5
 import all Legendre.Layer5.Statements
+import all Legendre.Layer5.VinogradovKorobov
+import all Legendre.Layer5.PrimeGaps
+import all Legendre.Layer5.HybridDensity
+import all Legendre.Layer5.ConsecutiveGaps
+import all Legendre.Layer5.ZeroFreeTransfer
+import all Legendre.Layer5.UniformError
+import all Legendre.Layer5.PowerMargins
+import all Legendre.Layer5.PowerIntervals
+import all Legendre.Layer5.ZeroMassBound
+import all Legendre.Layer5.ZeroIncrement
+import all Legendre.Layer5.SymmetricDensity
+import all Legendre.Layer5.PrimeCriterion
+import all Legendre.Layer5.IntegerPerron
+import all Legendre.Layer5.DensitySummation
 public import Legendre.Nagura
 public import Legendre.Zeta
 public import Legendre.ZetaCounting
@@ -303,6 +317,7 @@ import all Legendre.Layer4.XiSharpHeadMean
 import all Legendre.Layer4.ZetaFourthMomentSharp
 import all Legendre.Layer4.ZetaSquareSeries
 import all Legendre.Tests.Layer4
+import all Legendre.Tests.Layer5
 
 import all Legendre.PNT.Auxiliary
 import all Legendre.PNT.EulerMaclaurin
@@ -2474,6 +2489,7 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_layer2"
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_layer3"
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_layer4"
+#audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_layer5"
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_legendre1808"
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_mozzochi1986"
 #audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.comparator_nagura1952"
@@ -6333,6 +6349,60 @@ elab "#audit_private_axioms " target:str : command => do
 #audit_private_axioms "_private.Legendre.Layer4.FourthMoment.ShiftedDivisorCorrelation.0.Legendre.Density.Moment.small_divisors"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_double_mean_boundary_consumer"
 #audit_private_axioms "_private.Legendre.Tests.Layer4.0.Legendre.Tests.layer4_divisor_successor_consumer"
+
+-- Layer 5 short intervals and consecutive prime gaps.
+#print axioms Legendre.Literature.layer5_power_comparator
+#print axioms Legendre.Zeta.eventually_integer_power_interval
+#print axioms Legendre.Zeta.eventually_intervalZeroMass_small
+#print axioms Legendre.Zeta.eventually_interval_contour_small
+#print axioms Legendre.Zeta.eventually_interval_height
+#print axioms Legendre.Zeta.eventually_interval_log_loss
+#print axioms Legendre.Zeta.eventually_interval_prime_powers_small
+#print axioms Legendre.Zeta.exists_interval_prime_criterion
+#print axioms Legendre.Zeta.exists_interval_theta_lower_bound
+#print axioms Legendre.Zeta.guthMaynard_consecutive_gaps
+#print axioms Legendre.Zeta.guthMaynard_of_logLogZeroFree
+#print axioms Legendre.Zeta.guthMaynard_prime_intervals
+#print axioms Legendre.Zeta.halfWeightedPsi_re_bounds
+#print axioms Legendre.Zeta.hasPrimeInShortInterval_of_integer_power
+#print axioms Legendre.Zeta.hoheisel_prime_intervals
+#print axioms Legendre.Zeta.huxleyPaper_of_logLogZeroFree
+#print axioms Legendre.Zeta.huxley_book_exponent_right_edge
+#print axioms Legendre.Zeta.huxley_prime_intervals
+#print axioms Legendre.Zeta.hybrid_density_log_bound
+#print axioms Legendre.Zeta.ingham577_prime_intervals
+#print axioms Legendre.Zeta.ingham58_prime_intervals
+#print axioms Legendre.Zeta.inghamPapers_of_logLogZeroFree
+#print axioms Legendre.Zeta.ingham_or_guth_exponent_le
+#print axioms Legendre.Zeta.intervalPerronError_uniform
+#print axioms Legendre.Zeta.intervalZeroMass_le_hybrid
+#print axioms Legendre.Zeta.intervalZeroMass_le_of_density
+#print axioms Legendre.Zeta.intervalZeroMass_le_twelve_fifths
+#print axioms Legendre.Zeta.inv_log_gap_div_le
+#print axioms Legendre.Zeta.iteratedDeriv_riemannZeta_conj
+#print axioms Legendre.Zeta.logLogZeroFree
+#print axioms Legendre.Zeta.logLogZeroFree_of_upper_width
+#print axioms Legendre.Zeta.norm_perronWeight_increment_le
+#print axioms Legendre.Zeta.norm_truncatedZeroSum_increment_le
+#print axioms Legendre.Zeta.nth_gap_of_primeGapBound
+#print axioms Legendre.Zeta.one_add_sum_multiplicity_le
+#print axioms Legendre.Zeta.perronErrorUpper_integer_le
+#print axioms Legendre.Zeta.perronErrorUpper_integer_uniform
+#print axioms Legendre.Zeta.perronScalarError_integer_le
+#print axioms Legendre.Zeta.sum_le_log_of_minimum_bound
+#print axioms Legendre.Zeta.symmetricCountMajorant_density
+#print axioms Legendre.Zeta.symmetric_density_le
+#print axioms Legendre.Zeta.zeroMultiplicity_conj
+#audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.historical_proof_hoheisel1930"
+#audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.historical_proof_ingham1937lindelof"
+#audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.historical_proof_ingham1937density"
+#audit_private_axioms "_private.Legendre.Tests.Literature.0.Legendre.Tests.Literature.historical_proof_huxley1972"
+#audit_private_axioms "_private.Legendre.Tests.Layer5.0.Legendre.HasPrimeIn.eq_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer5.0.Legendre.HasPrimeInShortInterval.eq_1"
+#audit_private_axioms "_private.Legendre.Tests.Layer5.0.Legendre.Tests.layer5_real_interval"
+#audit_private_axioms "_private.Legendre.Tests.Layer5.0.Legendre.Tests.layer5_successive_primes"
+#audit_private_axioms "_private.Legendre.Tests.Layer5.0.Legendre.Tests.layer5_coarse_exponents"
+#audit_private_axioms "_private.Legendre.Tests.Layer5.0.Legendre.Tests.layer5_zero_length"
 
 /- The compiler gives tactic-generated proof terms unstable numeric suffixes.
 Enumerate these directly from the loaded project modules. Every authored

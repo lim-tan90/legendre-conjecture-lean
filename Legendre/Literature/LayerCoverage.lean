@@ -6,7 +6,7 @@ module
 public import Legendre.Literature.Comparators
 
 /-!
-# Layer 0--4 coverage and exponent guards
+# Layer 0--5 coverage and exponent guards
 
 An implication with an open density estimate as input is a comparison bridge,
 not a proof of that estimate. The completed classical PNT scale is explicitly
@@ -938,21 +938,7 @@ theorem guthMaynard_global_comparator (hi : Ingham1940Density)
     (hg : GuthMaynard2024Density) : Zeta.HasZeroDensityEstimate (30/13) := by
   apply (densityPower_iff _).1
   apply densityPower_of_two hi hg
-  intro σ hσ
-  have hnonneg : 0 ≤ 1-σ := by linarith [hσ.2]
-  by_cases hs : σ ≤ 7/10
-  · left
-    have hd : 0 < 2-σ := by linarith
-    have hb : (3 : ℝ)/(2-σ) ≤ 30/13 := (div_le_iff₀ hd).2 (by linarith)
-    calc
-      _ = (3/(2-σ))*(1-σ) := by ring
-      _ ≤ _ := mul_le_mul_of_nonneg_right hb hnonneg
-  · right
-    have hd : 0 < 3+5*σ := by linarith
-    have hb : (15 : ℝ)/(3+5*σ) ≤ 30/13 := (div_le_iff₀ hd).2 (by linarith)
-    calc
-      _ = (15/(3+5*σ))*(1-σ) := by ring
-      _ ≤ _ := mul_le_mul_of_nonneg_right hb hnonneg
+  exact Zeta.ingham_or_guth_exponent_le
 
 /-- Ingham and the proved Guth–Maynard curve give the global 30/13 estimate. -/
 theorem layer4_guth_global_30_13_comparator : Zeta.HasZeroDensityEstimate (30/13) :=
@@ -1008,5 +994,23 @@ theorem rhGap_exponent_comparator (h : RHGapBound) : ForwardProgress (1/2) := by
     _ ≤ C*(p : ℝ)^(1/2 : ℝ)*(p : ℝ)^ε :=
       mul_le_mul_of_nonneg_left hplog (by positivity)
     _ = _ := by rw [mul_assoc,← Real.rpow_add hppos]
+
+/-- The finite prime criterion retains the two endpoint errors and the half-weight loss. -/
+def IntervalPrimeCriterion : Prop :=
+  ∃ C > 0, ∀ H : ℝ, 7 ≤ H → ∃ T ∈ Ioo H (H+1), ∀ σ : ℝ, 1 < σ →
+    ∀ x h : ℝ, 1 ≤ x → 0 ≤ h →
+      Zeta.intervalZeroMass x T * h + Zeta.intervalPerronError C H T σ x +
+        Zeta.intervalPerronError C H T σ (x+h) + Real.log x / 2 +
+        2 * Real.sqrt (x+h) * Real.log (x+h) < h → HasPrimeIn x h
+
+/-- The density transfer is uniform in the zero-free width at each height. -/
+def IntervalZeroMassBound : Prop :=
+  ∃ C : ℝ, 0 < C ∧ ∀ T : ℝ, 7 ≤ T → ∀ x : ℝ, T^(12/5 : ℝ) ≤ x →
+    ∀ η : ℝ, (∀ s ∈ Zeta.symmetricZeros T, s.re ≤ 1-η) →
+      Zeta.intervalZeroMass x T ≤ C * (1+Real.log T)^39 * (T^(12/5 : ℝ)/x)^η
+
+/-- Prime existence at the Guth–Maynard exponent, with coefficient one. -/
+theorem layer5_power_comparator : ForwardProgress (17/30) :=
+  (forwardProgress_iff _).mpr Zeta.guthMaynard_prime_intervals
 
 end Legendre.Literature
