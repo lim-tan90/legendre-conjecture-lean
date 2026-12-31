@@ -1,4 +1,4 @@
-# Historical literature comparators and Layer 0–4 coverage
+# Historical literature comparators and Layer 0–5 coverage
 
 This comparison follows the historical-progress table in both READMEs: its 16
 rows plus Legendre’s target, for 17 entries. The goal is the **prime-gap exponent**:
@@ -20,10 +20,10 @@ Both READMEs must contain exactly the same complete set of comparator IDs.
 | [Legendre 1808](#legendre1808) | `square intervals` | conjecture | historical target |
 | [Bertrand / Chebyshev 1845/1852](#bertrand1852) | `1` | proved | primary bibliographic record + mathlib proof |
 | [Nagura 1952](#nagura1952) | `1 (constant improvement)` | proved | primary paper |
-| [Hoheisel 1930](#hoheisel1930) | `32999/33000` | open | authoritative secondary (author survey/paper) |
-| [Ingham 1937 (Lindelöf route)](#ingham1937lindelof) | `5/8` | open | authoritative secondary (author survey/paper) |
-| [Ingham 1937 (density route)](#ingham1937density) | `577/925` | open | authoritative secondary (author survey/paper) |
-| [Huxley 1972](#huxley1972) | `7/12` | open | authoritative secondary (author survey/paper) |
+| [Hoheisel 1930](#hoheisel1930) | `32999/33000` | proved | authoritative secondary (author survey/paper) |
+| [Ingham 1937 (Lindelöf route)](#ingham1937lindelof) | `5/8` | proved | authoritative secondary (author survey/paper) |
+| [Ingham 1937 (density route)](#ingham1937density) | `577/925` | proved | authoritative secondary (author survey/paper) |
+| [Huxley 1972](#huxley1972) | `7/12` | proved | authoritative secondary (author survey/paper) |
 | [Heath-Brown–Iwaniec 1979](#heathbrowniwaniec1979) | `11/20` | open | authoritative secondary (author survey/paper) |
 | [Iwaniec–Pintz 1984](#iwaniecpintz1984) | `23/42` | open | primary publisher abstract + author survey |
 | [Mozzochi 1986](#mozzochi1986) | `11/20-1/384` | open | authoritative secondary (author survey/paper) |
@@ -35,10 +35,11 @@ Both READMEs must contain exactly the same complete set of comparator IDs.
 | [Chen 1975](#chen1975) | `eventual P2` | open | authoritative secondary citation |
 | [Dudek–Johnston 2026](#dudekjohnston2026) | `P4 for all n ≥ 1` | open | primary paper |
 
-Only Bertrand and Nagura are closed historical prime-interval proofs here.
-The eleven open analytic claims, the RH conditional claim, two conjectural
-claims and the unverified large computation stay in their respective categories.
-“Comparison passed” must never be read as “historical theorem proved”.
+Six historical rows have closed proof witnesses. Bertrand and Nagura have
+explicit thresholds. The four exponent projections from Hoheisel through
+Huxley follow from [Layer 5](layer5-power-intervals.md) with a positive ε
+loss. Seven other analytic claims remain open, alongside the conditional RH
+claim, two conjectural claims and the unverified large computation.
 
 ## Corrections and source limitations
 
@@ -84,15 +85,12 @@ Paywalled originals are not described as directly verified.
 | 2 | Analytic continuation, completed reflection, nonvanishing, explicit logarithmic zero-free region | Proved prerequisites for the analytic papers; not a short-interval power theorem |
 | 3 | Classical PNT error, prime-interval and explicit-formula infrastructure | Proved prerequisite; `x exp(−c sqrt(log x))` is not `O(x^θ)` for any fixed `θ<1` |
 | 4 | Linear mean-square error, actual detection, weighted sampling, fourth moment O(T log^4 T), height exponent 1+epsilon, and the compensated high-zero detector | Ingham 1940, global Huxley 12/5 and the full curved Huxley exponent proved, uniformly in sigma, with all heights and analytic multiplicities; the Guth–Maynard curve and combined global 30/13 are proved |
+| 5 | Actual prime intervals and consecutive gaps at 17/30 + ε | Four normalized exponent proofs, with separate closed witnesses in the historical tests |
 
-A further source-input distinction matters for fixed exponents. Ingham 1937
-Theorem 1, as quoted in Starichkova Theorem 2.1, uses a zero-free width
-`A log log T / log T` and an explicit density-logarithm loss. The completed
-Layer 2 benchmark supplies only a classical `c/log T` width. It cannot simply
-be substituted for that stronger source input. A stronger zero-free theorem,
-or a different fully proved transmission argument, remains an analytic
-obligation. “Documented Layer 2 complete” refers to its stated classical
-scope, not every hypothesis of every later paper.
+Layer 2 supplies a classical c/log T region. For the stronger width used
+in Ingham 1937 Theorem 1 (Starichkova Theorem 2.1), Layer 5 invokes the
+pinned Vinogradov–Korobov proof. It proves the required bound for every
+fixed A > 0 at width A log log T / log T.
 
 The two curved density specifications retain uniformity in σ and additive
 epsilon in the height exponent. The verified `huxley_global_comparator` combines
@@ -102,7 +100,7 @@ Ingham at σ=7/10 to recover `30/13`. The closed Ingham, Huxley and Guth–Mayna
 inputs to these density comparisons. The sharp fourth-moment upper bound
 closes `ZetaFourthMoment` while the existing public comparisons also cover
 `ZetaFourthMomentLogSix` and `ZetaFourthMomentExponent`. The 1937
-short-interval comparators remain open.
+exponent projections follow from Layer 5.
 [Fourth-moment proof scope](layer4-sharp-fourth-moment.md).
 
 ### Complete source coverage
@@ -110,19 +108,20 @@ short-interval comparators remain open.
 The catalog classifies every project Lean file, including adapted dependencies
 and validation modules. This is a source/benchmark map; it does not assert that
 every helper theorem is itself a paper’s main theorem. New/unclassified files
-fail the coverage check. Layer 5 historical specifications stay statement-only.
+fail the coverage check. Layer 5 specifications are classified separately from their proofs.
 
 | Group | Files |
 |---|---:|
 | comparison | 4 |
-| facade | 1 |
+| facade | 2 |
 | layer0 | 4 |
 | layer1 | 6 |
 | layer2 | 33 |
 | layer3 | 38 |
-| layer4 | 71 |
-| statements_only | 2 |
-| verification | 5 |
+| layer4 | 379 |
+| layer5 | 14 |
+| statements_only | 1 |
+| verification | 6 |
 
 ## Individual source locators and comparison declarations
 
@@ -157,7 +156,7 @@ fail the coverage check. Layer 5 historical specifications stay statement-only.
 ### Hoheisel 1930
 
 - Expected specification: `Legendre.Literature.Hoheisel1930Progress`.
-- Exponent/scope: `32999/33000`; historical claim status: **open**.
+- Exponent/scope: `32999/33000`; historical claim status: **proved**.
 - Source: [§3, (3.6)](https://www.renyi.hu/~pintz/pjapr.pdf) (authoritative secondary (author survey/paper)).
 - Comparison: `ForwardProgress (32999/33000) ↔ Legendre.Hoheisel`.
 - Note: Prime-count asymptotics are stronger than this exponent projection.
@@ -166,7 +165,7 @@ fail the coverage check. Layer 5 historical specifications stay statement-only.
 ### Ingham 1937 (Lindelöf route)
 
 - Expected specification: `Legendre.Literature.Ingham1937LindelofProgress`.
-- Exponent/scope: `5/8`; historical claim status: **open**.
+- Exponent/scope: `5/8`; historical claim status: **proved**.
 - Source: [§3, (3.6)–(3.7)](https://www.renyi.hu/~pintz/pjapr.pdf) (authoritative secondary (author survey/paper)).
 - Comparison: `ForwardProgress (5/8) ↔ Legendre.Ingham58`.
 - Note: Original paper DOI 10.1093/qmath/os-8.1.255; exponent projection, allowing epsilon.
@@ -175,7 +174,7 @@ fail the coverage check. Layer 5 historical specifications stay statement-only.
 ### Ingham 1937 (density route)
 
 - Expected specification: `Legendre.Literature.Ingham1937DensityProgress`.
-- Exponent/scope: `577/925`; historical claim status: **open**.
+- Exponent/scope: `577/925`; historical claim status: **proved**.
 - Source: [§2.1 after Theorem 2.1](https://arxiv.org/html/2411.01845) (authoritative secondary (author survey/paper)).
 - Comparison: `ForwardProgress (577/925) ↔ Legendre.Ingham577`.
 - Note: 925/348 gives 1−348/925=577/925; this is distinct from the 1940 curved density theorem.
@@ -184,7 +183,7 @@ fail the coverage check. Layer 5 historical specifications stay statement-only.
 ### Huxley 1972
 
 - Expected specification: `Legendre.Literature.Huxley1972Progress`.
-- Exponent/scope: `7/12`; historical claim status: **open**.
+- Exponent/scope: `7/12`; historical claim status: **proved**.
 - Source: [§3, (3.6)–(3.7)](https://www.renyi.hu/~pintz/pjapr.pdf) (authoritative secondary (author survey/paper)).
 - Comparison: `ForwardProgress (7/12) ↔ Legendre.Huxley`.
 - Note: PNT asymptotic implies this weaker prime-existence progress; no endpoint claim.
@@ -316,7 +315,7 @@ The original result is Ingham, *On the estimation of N(σ,T)*, Quart. J. Math.
 os-11 (1940), [DOI 10.1093/qmath/os-11.1.201](https://doi.org/10.1093/qmath/os-11.1.201).
 The cumulative bound has seven logarithms uniformly on `[1/2,1]`.
 Every fixed strip ending below one has five logarithms, and every fixed
-inner strip has four. The 1937 short-interval theorem remains a Layer 5 goal.
+inner strip has four. Layer 5 supplies the 1937 exponent projections.
 [Exact logarithmic statements](layer4-ingham-shell-log-five.md#cumulative-density).
 
 The closed `layer4_actual_halasz_comparator` also checks the proved actual
@@ -339,7 +338,7 @@ An intentional use of the nonzero-ordinate kernel at t=0 is rejected.
 multiplicities. `layer4_huxley_restricted_comparator` is a closed proof and is
 included in the generated Layer 4 consumer. The full `Huxley1972Density`
 benchmark is now also proved above σ=5/6, as documented below. This does not close the Huxley 1972
-prime-gap theorem, whose Layer 5 proof is a separate obligation.
+prime-gap theorem, whose exponent is now proved in Layer 5.
 
 ### Actual short-sum Weyl input (2026-11-14)
 
@@ -376,7 +375,7 @@ band avoids pointwise-in-sigma constants. The proved height cover and
 multiplicity selector complete the count. No open analytic hypothesis is
 used. The full target is removed from `open_analytic_targets` in the catalog,
 while Guth–Maynard and the sharp log^4 fourth moment stay open. Huxley 1972's
-7/12 prime-gap comparator remains a separate open Layer 5 claim.
+7/12 prime-gap comparator now has a Layer 5 witness.
 See [the proof and exact scope](layer4-full-curved-huxley.md).
 
 ### Guth–Maynard outer range and central reduction (2026-11-15)

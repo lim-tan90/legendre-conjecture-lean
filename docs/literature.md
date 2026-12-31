@@ -42,6 +42,13 @@ the coarse `Prop`s in `Legendre/Conditional.lean`.  These declarations are
 | 2001 | R. C. Baker, G. Harman, J. Pintz | `θ = 0.525`; **current record** for existence of a prime in `[x - x^θ, x]` | secondary-authoritative | [DOI 10.1112/plms/83.3.532](https://doi.org/10.1112/plms/83.3.532) |
 | 2024 | L. Guth, J. Maynard | zero-density `N(σ,T) ≤ T^{30(1-σ)/13+o(1)}`; short-interval **asymptotic** PNT for `x^{17/30+o(1)}` (`17/30 ≈ 0.5667`). **Not** an improvement of the `0.525` existence record | primary (arXiv) | [arXiv:2405.20552](https://arxiv.org/abs/2405.20552) |
 
+### Formalized gap consequences
+
+[Layer 5](layer5-power-intervals.md) proves prime existence and consecutive
+gaps for every exponent greater than 17/30. This covers the Hoheisel, both
+Ingham and Huxley exponent projections via monotonicity. The Guth–Maynard
+asymptotic above is stronger than this prime-existence result.
+
 ### Nagura's explicit interval
 
 Nagura's 1952 theorem is **fully formalized in this repository** in

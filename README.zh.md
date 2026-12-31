@@ -30,15 +30,9 @@
 > PR 检查清单：[`.github/pull_request_template.md`](.github/pull_request_template.md)
 
 > [!NOTE]
-> **当前状态（2026 年 10 月）：勒让德猜想仍未解决。**
-> 目前最好的无条件素数间隙指数仍是 `θ = 0.525`
-> （Baker–Harman–Pintz 2001），它 **大于** `1/2`，因此不能推出勒让德猜想。
-> 本仓库**不**声称证明了该猜想，也**不**声称已经形式化 Hoheisel、Ingham、
-> Huxley、Baker–Harman 或 Baker–Harman–Pintz 的深层指数结果。已形式化的是：
-> 定义、初等归约、**Nagura 1952 显式区间定理**（对每个 `x ≥ 25`，
-> `(x, 6x/5]` 中有素数，见 [`Nagura.lean`](Legendre/Nagura.lean)）、九项已发表
-> 短区间结果的精确陈述级约定（[Layer5.lean](Legendre/Layer5.lean)），以及
-> “若将来出现 `θ < 1/2` 的结果，则大 `n` 的勒让德猜想成立”这一精确条件化桥梁。
+> **勒让德猜想仍未解决。** 本仓库已证明连续素数间隙指数 **17/30 + ε**。
+> Baker–Harman–Pintz 的 0.525 更强，在本仓库仍待证明。两个指数都大于 1/2。
+> [证明与适用范围](docs/layer5-power-intervals.md)
 
 > [!TIP]
 > **Layer 1 已完整完成（Nagura）。** `Legendre/ExplicitBounds.lean` 证明了区间谓词
@@ -53,9 +47,9 @@
 > [ShouqiaoW/erdos](https://github.com/ShouqiaoW/erdos) 项目；见
 > [复用的形式化成果](#复用的形式化成果)。
 >
-> **第 5 层陈述级已完成形式化。** `Legendre/Layer5.lean` 按论文原文的精确 `+ε`、
-> 常数与“充分大”约定编码了九项已发表短区间结果，并证明了区间形式、间隙形式与
-> `Conditional.lean` 中的粗粒度 `Prop` 三者等价。解析证明本身仍然**开放**。
+> **Layer 5** 已证明，对任意 ε > 0 和所有充分大的实数 x，
+> 区间 `(x, x + x^(17/30+ε)]` 含素数。[证明](Legendre/Layer5/PrimeGaps.lean)
+> 结合本仓库的 Perron 公式、零密度定理和下方第 6、7 项来源提供的 Vinogradov–Korobov 无零区。
 
 <details>
 <summary><strong>Layer 4：受限曲线密度与实际 Möbius 消去（2026-11-15）</strong></summary>
@@ -136,7 +130,7 @@ Y=T^(3/(2(2−σ))) 平衡两分支，覆盖全部高度并恢复解析重数后
 [精确陈述与证明](docs/layer4-full-curved-huxley.md)。
 
 **Layer 4 路线图验收要求已齐备，完整 Huxley 曲线指数也已证明。**
-Layer 5 的 Huxley `7/12+ε` 素数间隙证明仍开放。
+Layer 5 已证明 Huxley 的 `7/12+ε` 素数间隙结论。
 
 **Guth–Maynard 两侧区间（2026-11-15）：** 目标指数 `15(1−σ)/(3+5σ)+ε`
 现已在 **[1/2,7/10] ∪ [4/5,1]** 上证明，同一系数覆盖全部 T≥2 与解析重数。
@@ -351,7 +345,7 @@ Cayley 圆盘将圆心固定在实部 4，给出高度增量界。
 该估计涵盖中段和无穷尾部。[反射混合积分估计](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral)也已证明。
 [证明与剩余估计](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean)。
 
-当前验证包括 **4,486 项构建**、**9,773 个定理的公理审计**、**472 个 Lean 文件**和 **268 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
+当前验证包括 **4,886 项构建**、**9,847 个定理的公理审计**、**487 个 Lean 文件**和 **277 项独立使用检查**。审计只涉及三项标准公理，占位检查通过。
 
 验证（2026-11-17）：**4,362 项构建**、**全部 8,268 个项目定理声明**
 的公理审计通过，仅依赖三项标准公理；**351 个 Lean 文件**的实际
@@ -460,7 +454,7 @@ C 是包含 B 的固定正数表达式；已证明 B 有限，未计算其数值
 [`ZetaArgumentPrinciple.lean`](Legendre/ZetaArgumentPrinciple.lean) 另已证明高处圆盘在边界无零点时
 `∮ ζ′/ζ = 2πi localZetaDegree`，按解析重数计数。
 [范围检查表](docs/formalization-roadmap.md#layer-2--riemann-zeta-foundations) 现已为每项 Layer 2 范围与建议切片列出证明，
-包括全局 N(T) 界和局部辐角原理接口。Layer 4 已证明零密度估计。Layer 5 的短区间 PNT 转换仍待完成，尚未证明勒让德猜想。
+包括全局 N(T) 界和局部辐角原理接口。Layer 4 已证明零密度估计。Layer 5 已证明短区间中存在素数，素数计数渐近式仍待完成。
 
 **带误差的截断 Perron 公式（2026-10-31）**：
 [`PerronError.lean`](Legendre/PerronError.lean) 证明，对 x>0、σ>1、T>0，
@@ -612,10 +606,10 @@ von Mangoldt 级数绝对收敛及 `-ζ′/ζ` 恒等式（`Re(s)>1`）；新增
 ## 文献指数对照
 
 下表及目标猜想共 **17 项**均已有[独立 Lean comparator](docs/literature-comparators.md)，
-并建立覆盖全部项目 Lean 文件的 Layer 0～4 对照清单。
+并建立覆盖全部项目 Lean 文件的 Layer 0～5 对照清单。
 `python3 scripts/check_literature.py` 核对清单并编译独立的数值预期。
 比较允许正 `ε` 损失、无害乘法常数及区间方向变换，但保留假设、有限范围与“最终成立”的区别。
-目前只有 Bertrand、Nagura 两项历史素数区间定理已有无条件证明；其余条目对照通过不代表原定理已证明。
+已有六项历史结论通过无条件证明检查，其中四项指数结论由 17/30 + ε 的间隙界推出。
 
 **来源勘误：** Heath-Brown–Iwaniec 1979 应为 `11/20`（Pintz 作者综述 §3 (3.13)）；
 Iwaniec–Pintz 1984 应为 `23/42`（出版社摘要及同一综述）。
@@ -625,36 +619,32 @@ Sorenson–Webster 期刊最终版范围为 `7.05×10^13`，arXiv v1 仅为 `3.3
 [逐项来源、疑似引言笔误及核查限制](docs/literature-comparators.md#corrections-and-source-limitations)。
 本次没有确立原始素数间隙定理证明中的数学漏洞。
 另已明确：已完成 Layer 2 的 `c/log T` 无零区域本身不满足 Ingham 原始短区间传递
-所用的更宽 `A log log T/log T` 区域；该文献输入仍待补齐。
+所用的更宽 `A log log T/log T` 区域。Layer 5 通过 Vinogradov–Korobov 无零区补齐了这一输入。
 
 <!-- comparator:legendre1808 -->
 ## 历史进展总览
 
-**仓库当前状态（2026-11-27）。** Layer 3 的经典 PNT 与 Ingham 1940、
-Huxley、Guth–Maynard 三条零密度曲线均已证明。Ingham 界保留精确高度指数，
-统一只带 `(log T)^5`。Huxley、Guth–Maynard 与合并得到的全局 `30/13` 界
-允许任意正的高度指数损失。上述估计均覆盖 `σ∈[1/2,1]`、`T≥2` 和解析重数。
-Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 的统一误差为
-`O(T (1+log T)^3)`。下表九项历史短区间指数结果已完成陈述形式化。[Ingham 密度](docs/layer4-ingham-shell-log-five.md#uniform-fifth-log-bound)。
+**仓库当前状态。** 对每个 ε > 0 和充分大的 n，已证明
+`pₙ₊₁ − pₙ ≤ pₙ^(17/30+ε)`。[Layer 5](docs/layer5-power-intervals.md)
+通过同一套密度估计推出下表九项历史指数中的四项。证明覆盖素数存在性与间隙，
+不涉及原论文的全部证明方法或更强的素数计数渐近式。
+[Ingham 密度](docs/layer4-ingham-shell-log-five.md#uniform-fifth-log-bound)。
 
 **目标.** 勒让德猜想（A.-M. Legendre, *Essai sur la théorie des nombres*,
 第 2 版, Courcier, Paris, 1808）：开区间 `(n²,(n+1)²)` 中有素数。`θ < 1/2` 足以推出最终成立；
 在端点 `θ = 1/2` 还需控制常数（例如 `< 2`）。
 它仍未解决，也没有形式化证明。
 
-这里的 `θ` 指 `p_{n+1} - p_n ≪ p_n^{θ+ε}` 中的指数；`+ε` 是论文陈述的一部分。
-对九项指数结果，“无证明”表示指数规范化陈述已经编码（既作为
-`Legendre/Conditional.lean` 中的粗粒度 `Prop`，也作为 `Legendre/Layer5.lean`
-中的 `+ε`、常数与阈值约定），但**它的证明没有形式化**。RH 与 Cramér 保留相应条件或猜想身份；对照器不会把它们当作已证明。
+表中 θ 表示允许任意正 ε 损失的规范化间隙指数。RH 与 Cramér 保留相应条件或猜想身份。
 
 | 里程碑 | 原始文献 | 指数 θ | Lean 证明状态 | Lean 代码 |
 |---|---|---|---|---|
 | **Bertrand 公设** | J. Bertrand, *Mémoire sur le nombre de valeurs que peut prendre une fonction quand on y permute ses variables*, J. École Polytechnique **17** (1845), 123–140；证明：P. L. Chebyshev, *Mémoire sur les nombres premiers*, J. Math. Pures Appl. **17** (1852), 366–390 | **1** | **[✅ 是 — mathlib 证明，已复用](Legendre/Bertrand.lean#L27)** | **[Bertrand.lean L27](Legendre/Bertrand.lean#L27)**  [对照](docs/literature-comparators.md#bertrand1852) <!-- comparator:bertrand1852 --> |
 | **Nagura 1952** | J. Nagura, *On the interval containing at least one prime number*, Proc. Japan Acad. **28** (1952), 177–181, [DOI 10.3792/pja/1195570997](https://doi.org/10.3792/pja/1195570997) | **1**（改进常数）：`(x, 6x/5]`，`x ≥ 25` | **[✅ 是 — 本仓库完整证明](Legendre/Nagura.lean#L50)** | **[Nagura.lean L41](Legendre/Nagura.lean#L41)** · **[L50](Legendre/Nagura.lean#L50)** · **[PsiBounds.lean L1671](Legendre/Nagura/PsiBounds.lean#L1671)**  [对照](docs/literature-comparators.md#nagura1952) <!-- comparator:nagura1952 --> |
-| Hoheisel 1930 | G. Hoheisel, *Primzahlprobleme in der Analysis*, Sitzungsber. Preuss. Akad. Wiss. (1930), 580–588 | 32999/33000 | **[❌ 否 — 无证明，指数陈述 ✅](Legendre/Layer5/Statements.lean#L291)** | **[Conditional.lean L70](Legendre/Conditional.lean#L70)** · **[Statements.lean L291](Legendre/Layer5/Statements.lean#L291)**  [对照](docs/literature-comparators.md#hoheisel1930) <!-- comparator:hoheisel1930 --> |
-| Ingham 1937（Lindelöf 路线） | A. E. Ingham, *On the difference between consecutive primes*, Quart. J. Math. Oxford **8** (1937), 255–266 | 5/8 | **[❌ 否 — 无证明，指数陈述 ✅](Legendre/Layer5/Statements.lean#L304)** | **[Conditional.lean L74](Legendre/Conditional.lean#L74)** · **[Statements.lean L304](Legendre/Layer5/Statements.lean#L304)**  [对照](docs/literature-comparators.md#ingham1937lindelof) <!-- comparator:ingham1937lindelof --> |
-| Ingham 1937（零密度路线） | 同上 | 577/925 + ε | **[❌ 素数间隙仍待证明 — 指数陈述 ✅](Legendre/Layer5/Statements.lean#L317)**；[1940 密度指数已另行证明](Legendre/Layer4/InghamDensity.lean) | **[Conditional.lean L77](Legendre/Conditional.lean#L77)** · **[Statements.lean L317](Legendre/Layer5/Statements.lean#L317)**  [对照](docs/literature-comparators.md#ingham1937density) <!-- comparator:ingham1937density --> |
-| Huxley 1972 | M. N. Huxley, *On the difference between consecutive primes*, Invent. Math. **15** (1972), 164–170 | 7/12 + ε | **[❌ 否 — 无证明，指数陈述 ✅](Legendre/Layer5/Statements.lean#L330)** | **[Conditional.lean L80](Legendre/Conditional.lean#L80)** · **[Statements.lean L330](Legendre/Layer5/Statements.lean#L330)**  [对照](docs/literature-comparators.md#huxley1972) <!-- comparator:huxley1972 --> |
+| Hoheisel 1930 | G. Hoheisel, *Primzahlprobleme in der Analysis*, Sitzungsber. Preuss. Akad. Wiss. (1930), 580–588 | 32999/33000 + ε | **[✅ 指数已证明](Legendre/Layer5/PrimeGaps.lean#L38)** | **[Conditional.lean L70](Legendre/Conditional.lean#L70)** · **[Statements.lean L291](Legendre/Layer5/Statements.lean#L291)**  [对照](docs/literature-comparators.md#hoheisel1930) <!-- comparator:hoheisel1930 --> |
+| Ingham 1937（Lindelöf 路线） | A. E. Ingham, *On the difference between consecutive primes*, Quart. J. Math. Oxford **8** (1937), 255–266 | 5/8 + ε | **[✅ 指数已证明](Legendre/Layer5/PrimeGaps.lean#L32)** | **[Conditional.lean L74](Legendre/Conditional.lean#L74)** · **[Statements.lean L304](Legendre/Layer5/Statements.lean#L304)**  [对照](docs/literature-comparators.md#ingham1937lindelof) <!-- comparator:ingham1937lindelof --> |
+| Ingham 1937（零密度路线） | 同上 | 577/925 + ε | **[✅ 指数已证明](Legendre/Layer5/PrimeGaps.lean#L35)** | **[Conditional.lean L77](Legendre/Conditional.lean#L77)** · **[Statements.lean L317](Legendre/Layer5/Statements.lean#L317)**  [对照](docs/literature-comparators.md#ingham1937density) <!-- comparator:ingham1937density --> |
+| Huxley 1972 | M. N. Huxley, *On the difference between consecutive primes*, Invent. Math. **15** (1972), 164–170 | 7/12 + ε | **[✅ 指数已证明](Legendre/Layer5/PrimeGaps.lean#L29)** | **[Conditional.lean L80](Legendre/Conditional.lean#L80)** · **[Statements.lean L330](Legendre/Layer5/Statements.lean#L330)**  [对照](docs/literature-comparators.md#huxley1972) <!-- comparator:huxley1972 --> |
 | Heath-Brown–Iwaniec 1979 | D. R. Heath-Brown, H. Iwaniec, *On the difference between consecutive primes*, Invent. Math. **55** (1979), 49–69 | 11/20 + ε | **[❌ 否 — 无证明，指数陈述 ✅](Legendre/Layer5/Statements.lean#L342)** | **[Conditional.lean L83](Legendre/Conditional.lean#L83)** · **[Statements.lean L342](Legendre/Layer5/Statements.lean#L342)**  [对照](docs/literature-comparators.md#heathbrowniwaniec1979) <!-- comparator:heathbrowniwaniec1979 --> |
 | Iwaniec–Pintz 1984 | H. Iwaniec, J. Pintz, *Primes in short intervals*, Monatsh. Math. **98** (1984), 115–143 | 23/42 + ε | **[❌ 否 — 无证明，指数陈述 ✅](Legendre/Layer5/Statements.lean#L355)** | **[Conditional.lean L86](Legendre/Conditional.lean#L86)** · **[Statements.lean L355](Legendre/Layer5/Statements.lean#L355)**  [对照](docs/literature-comparators.md#iwaniecpintz1984) <!-- comparator:iwaniecpintz1984 --> |
 | Mozzochi 1986 | C. J. Mozzochi, *On the difference between consecutive primes*, J. Number Theory **24** (1986), 181–187 | 11/20 − 1/384 + ε | **[❌ 否 — 无证明，指数陈述 ✅](Legendre/Layer5/Statements.lean#L368)** | **[Conditional.lean L89](Legendre/Conditional.lean#L89)** · **[Statements.lean L368](Legendre/Layer5/Statements.lean#L368)**  [对照](docs/literature-comparators.md#mozzochi1986) <!-- comparator:mozzochi1986 --> |
@@ -792,14 +782,9 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 以下内容只被写成 `Prop` 定义（粗粒度形式与指数规范化形式），供后续工作接入；
 它们的证明**没有**在本仓库形式化：
 
-* Hoheisel 1930、Ingham 1937（`5/8` 与 `577/925` 两条路线）、Huxley 1972、
-  Heath-Brown–Iwaniec 1979、Iwaniec–Pintz 1984、Mozzochi 1986、
+* Heath-Brown–Iwaniec 1979、Iwaniec–Pintz 1984、Mozzochi 1986、
   Baker–Harman 1996、Baker–Harman–Pintz 2001 — 粗粒度 `Prop` 与指数规范化形式
   都已编码（证明仍未形式化）；陈述代码：
-  **[Hoheisel L70](Legendre/Conditional.lean#L70)** ·
-  **[Ingham 5/8 L74](Legendre/Conditional.lean#L74)** ·
-  **[Ingham 577/925 L77](Legendre/Conditional.lean#L77)** ·
-  **[Huxley L80](Legendre/Conditional.lean#L80)** ·
   **[Heath-Brown–Iwaniec L83](Legendre/Conditional.lean#L83)** ·
   **[Iwaniec–Pintz L86](Legendre/Conditional.lean#L86)** ·
   **[Mozzochi L89](Legendre/Conditional.lean#L89)** ·
@@ -832,9 +817,7 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 
 ## 完整证明级形式化需要哪些工具
 
-当前仓库是**已验证的归约层**，不是完整的形式化解析数论库。要把已发表的指数
-结果做到“证明级形式化”，大致需要以下工具，按依赖顺序排列。这张表是路线图，
-不是“已完成”的声明。
+下表列出已形式化结论所用的工具，以及改进间隙指数、核验有限范围所需的后续工作。
 
 | 层级 | 需要形式化的工具 / 理论 | 为什么需要 | 当前状态（mathlib v4.35.0 / 本仓库） |
 |---:|---|---|---|
@@ -843,7 +826,7 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
 | 2 | Riemann ζ 函数：Euler 乘积、解析延拓、函数方程、无零点区域、辐角原理、对数导数 | 所有零密度与短区间定理的起点 | **文档所列完整范围完成**：ζ 基础、显式 c=1/2000000 无零区域（高度≥3）、局部辐角原理、保留重数的全局 N(T)=O(T log T)、带误差截断 Perron 公式及公理审计 |
 | 3 | 素数计数基础：`π(x)`、`ψ(x)`、部分求和、Perron 公式、截断显式公式、带误差项的 PNT | 把 ζ 的信息转成素数计数信息 | **文档所列范围已完成**：半权 Perron 反演及截断误差、部分求和、ψ/θ/π 的经典 PNT 误差项、固定负左边界、精确原点留数及完整轮廓统一余项界的有限零点和式，以及经典误差尺度的次线性素数区间；[完整公式](docs/perron-uniform-explicit-formula.md) |
 | 4 | 零密度理论：`N(σ,T)`、Ingham 零密度估计、Huxley 的 `12/5` 估计、大筛法、Dirichlet 多项式均值估计（含 Guth–Maynard 型大值估计） | 为短区间提供密度输入 | **基础已有证明**：统一零密度指数接口、近 1 计数界、由 Hilbert 不等式推出的 Dirichlet 多项式 `O(N)` 均方误差；连续大值测度、有限加法大筛、优化间隔采样、实际两分支零点检测及实部可变样本界**已有证明**；**路线图验收齐备**：Ingham 1940 的统一五次对数界、全局 Huxley `12/5` 及实际大值输入均已证明；完整 Huxley 与 Guth–Maynard 曲线以及全局 `30/13` 已证明；Ingham 四阶矩的首项系数 `1/(2π²)` 和误差 `O(T (1+log T)^3)` 已证明。[密度范围](docs/layer4-guth-central-density.md)、[四阶矩范围](docs/layer4-sharp-fourth-moment.md) |
-| 5 | 短区间定理：Ingham 1937、Huxley 1972、Baker–Harman 1996 的加权零密度 + 筛法、Baker–Harman–Pintz 2001 | 给出 `p_{n+1} - p_n ≪ p_n^{θ+ε}` | **陈述级已在本仓库形式化**：**[Layer5.lean](Legendre/Layer5.lean)** 含指数规范化的 `+ε`、常数与阈值约定、区间 ↔ 间隙等价，以及到 **[Conditional.lean L70](Legendre/Conditional.lean#L70)** 中粗粒度 `Prop` 的等价；深层证明 **mathlib 中没有** |
+| 5 | 短区间定理：Ingham 1937、Huxley 1972、Baker–Harman 1996 的加权零密度 + 筛法、Baker–Harman–Pintz 2001 | 给出 `p_{n+1} - p_n ≪ p_n^{θ+ε}` | **[17/30 + ε](Legendre/Layer5/PrimeGaps.lean)** 已证明，筛法改进待完成 |
 | 6 | 显式计算层：区间算术、可验证素性证书、分段筛检查器、reflection / `native_decide` 风格的验证计算 | 覆盖有限范围 `n ≤ 7.05 × 10¹³`（以及旧纪录 `n ≤ 2 × 10⁹`） | **未形式化**；已发表计算是外部计算 |
 | 7 | 几乎素数筛法：筛权重、Chen 的 `P₂` 定理、`P_k` 估计、Buchstab/线性筛 | 形式化几乎素数路线（所有 `n` 的 `P₄`、最终 `P₂`） | mathlib 有 `Nat.IsAtMostAlmostPrime` 与 `Ω`；**没有筛法**；`P₁` 等价性见 **[Conditional.lean L190](Legendre/Conditional.lean#L190)** |
 
@@ -860,7 +843,7 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
         │
 (4) 零密度估计
         │
-(5) Ingham → Huxley → BHP       [陈述级已完成；证明仍开放]
+(5) Ingham → Huxley → BHP       [17/30 + ε 已证明，筛法待完成]
         │
 (6) 显式有限验证                 [独立，可并行]
 (7) 几乎素数/筛法路线            [独立，可并行]
@@ -877,12 +860,11 @@ Ingham 临界线四阶矩的主项为 `T (log T)^4/(2π²)`，对所有 `T≥2` 
    Ingham（两条路线）、Huxley、Heath-Brown–Iwaniec、Iwaniec–Pintz、Mozzochi、
    Baker–Harman 与 Baker–Harman–Pintz 的精确 `+ε`、“充分大”和常数约定，证明
    区间形式等价于间隙形式，并把每篇论文的精确陈述连接到其粗粒度 `Prop`。
-   解析证明仍然开放。
+   前四项规范化指数已有证明。
 3. ✅ **第 3 层已完成，含完整轮廓统一估计。** 经典 PNT 误差、部分求和、
    Perron 反演、含 `−log(2π)` 与完整轮廓统一余项界的有限零点和式，
    以及经典误差尺度的次线性素数区间均已证明；见[验收证据](docs/layer3-completion.md)。
-4. **第 4–5 层**：先 Ingham，再 Huxley，最后 BHP 的筛法精化。Ingham 未完成
-   前不要声称 BHP 已完成。
+4. **第 5 层** 已达到 17/30 + ε，下一目标为 Heath-Brown–Iwaniec 的 11/20 + ε，随后推进筛法改进。
 5. **第 6 层**：可验证区间证书检查器可以并行推进，是覆盖有限范围最现实的
    路径。
 6. **第 7 层**：`P₁ ↔ 勒让德猜想` 已经证明；下一个诚实目标是形式化筛法陈述，
@@ -933,7 +915,7 @@ Legendre/
   Bertrand.lean      Bertrand 公设的复用与比较
   ExplicitBounds.lean Layer 1：区间 API、(x,2x]、Chebyshev θ/ψ/π 界
   Layer5.lean        Layer 5 统一导入入口
-  Layer5/           短区间陈述及后续解析证明
+  Layer5/           短区间陈述、密度估计转换及连续素数间隙证明
   Layer6/           预留：有限验证与证书
   Layer7/           预留：几乎素数与筛法证明
   Nagura.lean        Layer 1：Nagura 定理，(x, 6x/5]，x >= 25
@@ -1329,6 +1311,32 @@ Section 13 选取 `ExponentArithmetic.lean` 与 `CentralTypeI.lean`
 中的固定竖线局部化移植到 `FixedLineLocalization.lean`。
 本地证明复用紧支撑检测器与解析重数恢复。
 [逐文件来源与适配说明](docs/smccolm-guth-provenance.md)。
+
+</details>
+
+### 6. [TomasOrtega/Sidon](https://github.com/TomasOrtega/Sidon)
+
+<details open>
+<summary>固定提交、许可证、移植文件与适配说明</summary>
+
+- **固定提交:** [`735de6d7c67b81a28b1e07e3f2661dbc17bb89d6`](https://github.com/TomasOrtega/Sidon/tree/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6)
+- **许可证:** [Apache-2.0](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/LICENSE)
+- **本地位置:** [`lake-manifest.json`](lake-manifest.json), [`Legendre/Layer5/VinogradovKorobov.lean`](Legendre/Layer5/VinogradovKorobov.lean)
+- **适配与验证:** 依赖由 Lake 固定在 Lean 4.35.0。本仓库用共轭对称性处理负虚部，用有限性处理实轴，并把上游给出的无零区宽度转为密度求和所需的界。
+- [上游模块](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/Sidon/NumberTheory/ZetaZeroFree.lean) · [THIRD_PARTY_NOTICES.md](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/THIRD_PARTY_NOTICES.md)
+
+</details>
+
+### 7. [dbsanfte/RiemannGaussian](https://github.com/dbsanfte/RiemannGaussian)
+
+<details open>
+<summary>固定提交、许可证、移植文件与适配说明</summary>
+
+- **固定提交:** [`6e969fd6e9c639eed280c595732248c106187603`](https://github.com/dbsanfte/RiemannGaussian/tree/6e969fd6e9c639eed280c595732248c106187603)
+- **许可证:** [Apache-2.0](https://github.com/dbsanfte/RiemannGaussian/blob/6e969fd6e9c639eed280c595732248c106187603/LICENSE)
+- **本地位置:** [`lake-manifest.json`](lake-manifest.json), [`Legendre/Layer5/VinogradovKorobov.lean`](Legendre/Layer5/VinogradovKorobov.lean)
+- **适配与验证:** David Sanftenberg 的原始证明由第 6 项提取并适配到 Lean 4.35.0。本仓库通过 Sidon 间接使用该证明。
+- [上游模块](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/Sidon/NumberTheory/RiemannGaussian/ZetaVinogradovSummedZeroFree.lean) · [THIRD_PARTY_NOTICES.md](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/THIRD_PARTY_NOTICES.md) · [rg-extraction-manifest.json](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/docs/rg-extraction-manifest.json)
 
 </details>
 

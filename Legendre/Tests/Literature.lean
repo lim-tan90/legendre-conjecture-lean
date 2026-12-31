@@ -36,17 +36,33 @@ theorem historical_proof_nagura1952 : Legendre.Literature.Nagura1952 :=
 theorem comparator_hoheisel1930 : ForwardProgress (32999/33000) ↔ Legendre.Hoheisel :=
   hoheisel_comparator_iff
 
+/-- Closed proof of the historical claim, checked separately from correspondence. -/
+theorem historical_proof_hoheisel1930 : Legendre.Literature.Hoheisel1930Progress :=
+  (forwardProgress_iff _).mpr Zeta.hoheisel_prime_intervals
+
 /-- Ingham 1937 (Lindelöf route): statement coverage. -/
 theorem comparator_ingham1937lindelof : ForwardProgress (5/8) ↔ Legendre.Ingham58 :=
   ingham_lindelof_comparator_iff
+
+/-- Closed proof of the historical claim, checked separately from correspondence. -/
+theorem historical_proof_ingham1937lindelof : Legendre.Literature.Ingham1937LindelofProgress :=
+  (forwardProgress_iff _).mpr Zeta.ingham58_prime_intervals
 
 /-- Ingham 1937 (density route): statement coverage. -/
 theorem comparator_ingham1937density : ForwardProgress (577/925) ↔ Legendre.Ingham577 :=
   ingham_density_comparator_iff
 
+/-- Closed proof of the historical claim, checked separately from correspondence. -/
+theorem historical_proof_ingham1937density : Legendre.Literature.Ingham1937DensityProgress :=
+  (forwardProgress_iff _).mpr Zeta.ingham577_prime_intervals
+
 /-- Huxley 1972: statement coverage. -/
 theorem comparator_huxley1972 : ForwardProgress (7/12) ↔ Legendre.Huxley :=
   huxley_comparator_iff
+
+/-- Closed proof of the historical claim, checked separately from correspondence. -/
+theorem historical_proof_huxley1972 : Legendre.Literature.Huxley1972Progress :=
+  (forwardProgress_iff _).mpr Zeta.huxley_prime_intervals
 
 /-- Heath-Brown–Iwaniec 1979: statement coverage. -/
 theorem comparator_heathbrowniwaniec1979 : ForwardProgress (11/20) ↔ Legendre.HeathBrownIwaniec :=
@@ -114,5 +130,9 @@ theorem comparator_layer4 : LinearMeanSquareBenchmark ∧ (HardyLittlewoodSecond
     layer4_fourth_moment_log_six_comparator,
     layer4_fourth_moment_exponent_comparator, layer4_compensated_detector_comparator,
     layer4_weighted_moment_comparator, layer4_ingham_comparator, layer4_ingham_shell_log_five_comparator, layer4_ingham_logarithmic_density_comparator, layer4_ingham_uniform_log_five_comparator, layer4_sharp_weighted_fourth_moment_comparator, layer4_ingham_integral_gap_comparator, layer4_ingham_shrinking_strip_comparator, layer4_mollified_jensen_density_comparator, layer4_mollified_vertical_density_comparator, layer4_mollified_finite_energy_density_comparator, layer4_mollified_dyadic_density_comparator, layer4_local_length_mean_square_comparator, layer4_mollified_weighted_density_comparator, layer4_mollified_smoothed_identity_comparator, layer4_smoothed_tail_local_moment_comparator, layer4_critical_product_second_moment_comparator, layer4_critical_integral_second_moment_comparator, layer4_smoothed_mollified_shell_moment_comparator, layer4_two_thirds_mollified_moment_comparator, layer4_actual_halasz_comparator, layer4_actual_halasz_large_values_comparator, layer4_huxley_global_comparator, layer4_huxley_restricted_comparator, layer4_weyl_short_sum_comparator, layer4_weighted_weyl_comparator, layer4_general_weyl_comparator, layer4_zeta_weyl_comparator, layer4_zeta_weyl_strip_comparator, layer4_zeta_weyl_derivative_comparator, layer4_actual_mobius_pointwise_comparator, layer4_upper_typeI_comparator, layer4_huxley_comparator, layer4_guth_maynard_outer_comparator, guthMaynard_density_iff_central, layer4_guth_sampling_trace_comparator, layer4_guth_first_trace_comparator, layer4_guth_uniform_fourier_comparator, layer4_guth_cubic_remainder_comparator, layer4_guth_complete_reflection_comparator, layer4_guth_cubic_moment_comparator, layer4_heath_brown_difference_comparator, layer4_guth_poisson_tail_moment_comparator, layer4_guth_s2_comparator, layer4_guth_s3_energy_comparator, layer4_guth_s3_strict_energy_comparator, layer4_guth_affine_comparator, layer4_guth_affine_height_comparator, layer4_guth_refined_s3_comparator, layer4_guth_large_values_energy_comparator, layer4_guth_energy_s3_comparator, layer4_guth_published_large_values_comparator, layer4_guth_central_comparator, layer4_guth_density_comparator, layer4_guth_global_30_13_comparator⟩
+
+/-- layer5: statement coverage. -/
+theorem comparator_layer5 : IntervalPrimeCriterion ∧ IntervalZeroMassBound ∧ ForwardProgress (17/30) :=
+  ⟨Zeta.exists_interval_prime_criterion, Zeta.intervalZeroMass_le_twelve_fifths, layer5_power_comparator⟩
 
 end Legendre.Tests.Literature

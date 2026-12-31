@@ -722,8 +722,10 @@ proof-map updates, complete audits and literature comparator checks.
   `BakerHarmanPintzPaper` are `Prop` definitions, not theorems.  Each is
   proved equivalent to its coarse counterpart by `*Paper_iff`.
 
-**The proofs of these nine deep analytic results remain open.**  Layer 5 is
-“statement-level done”, not “proof-level done”.
+**Proof progress.** [Layer 5](layer5-power-intervals.md) proves prime intervals
+and consecutive prime gaps at 17/30 + ε. This gives four historical exponent
+projections from Hoheisel through Huxley. The next target is 11/20 + ε.
+The five sieve-based refinements remain open.
 
 **Acceptance criteria for each.**
 

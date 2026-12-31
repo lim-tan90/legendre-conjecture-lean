@@ -34,18 +34,10 @@
 > PR checklist: [`.github/pull_request_template.md`](.github/pull_request_template.md)
 
 > [!NOTE]
-> **Status (October 2026): Legendre's conjecture is still open.**
-> The best unconditional prime-gap exponent is still `θ = 0.525`
-> (Baker–Harman–Pintz 2001), which is **above** `1/2`; it does not prove
-> Legendre's conjecture. This repository does **not** claim a proof of the
-> conjecture and does **not** claim to have formalized the deep exponent results
-> of Hoheisel, Ingham, Huxley, Baker–Harman or Baker–Harman–Pintz.  It does
-> formalize the definitions, the elementary reductions, **Nagura's 1952
-> explicit interval theorem** (a prime in `(x, 6x/5]` for `x ≥ 25`, in
-> [`Nagura.lean`](Legendre/Nagura.lean)), the exact statement-level conventions
-> of the nine published short-interval results
-> ([Layer5.lean](Legendre/Layer5.lean)), and the exact conditional bridge from a
-> future `θ < 1/2` result to Legendre's conjecture.
+> **Legendre’s conjecture remains open.** Layer 5 proves consecutive prime
+> gaps at **17/30 + ε** for every ε > 0. The published Baker–Harman–Pintz
+> exponent 0.525 is stronger and remains open in this project. Both exponents
+> exceed 1/2. [Proof and scope](docs/layer5-power-intervals.md).
 
 > [!TIP]
 > **Layer 1 is now complete (Nagura).**  `Legendre/ExplicitBounds.lean` proves the
@@ -62,11 +54,10 @@
 > [ShouqiaoW/erdos](https://github.com/ShouqiaoW/erdos) project; see
 > [Reused and adapted formalizations](#reused-and-adapted-formalizations).
 >
-> **Statement-level Layer 5 is now formalized.**  `Legendre/Layer5.lean`
-> encodes the nine published short-interval results with the exact `+ε`,
-> constant and “sufficiently large” conventions of the papers, and proves the
-> interval form, the gap form, and the coarse `Prop`s in `Conditional.lean`
-> equivalent.  The analytic proofs themselves remain **open**.
+> **Layer 5.** For every ε > 0, every sufficiently large real x has a
+> prime in `(x, x + x^(17/30+ε)]`. The [proof](Legendre/Layer5/PrimeGaps.lean)
+> combines the local Perron and density theorems with the Vinogradov–Korobov
+> region from [sources 6 and 7](#reused-and-adapted-formalizations).
 
 <details>
 <summary><strong>Layer 4 — full curved Huxley density (2026-11-15)</strong></summary>
@@ -169,7 +160,7 @@ actual detector branches, an ε-sized transition band at `5/6`, the height
 cover and multiplicity selection. [Proof and exact scope](docs/layer4-full-curved-huxley.md).
 
 **The Layer 4 roadmap acceptance requirements are fulfilled.** The full
-curved Huxley exponent is now proved. The Layer 5 Huxley `7/12+ε` prime-gap proof remains open.
+curved Huxley exponent is now proved. Layer 5 now proves the Huxley `7/12+ε` gap consequence.
 
 **Guth–Maynard outer ranges (2026-11-15):** the target exponent
 `15(1−σ)/(3+5σ)+ε` is proved on **[1/2,7/10] ∪ [4/5,1]**, with one
@@ -443,7 +434,7 @@ On `[T/2,T]` its squared norm integrates to
 infinite tail. The [reflection estimate](docs/layer4-sharp-fourth-moment.md#reflected-mixed-integral) supplies the remaining cancellation.
 [Proof and remaining estimates](docs/layer4-sharp-fourth-moment.md#unreflected-smoothed-mean).
 
-Current validation covers **4,486 build jobs**, **9,773 audited theorem declarations**, **472 Lean files** and **268 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
+Current validation covers **4,886 build jobs**, **9,847 audited theorem declarations**, **487 Lean files** and **277 independent consumers**. The audit allows only the three standard axioms and the placeholder scan is clean.
 
 Validation (2026-11-17): **4,362 build jobs**, all **8,268 project theorem
 declarations** audited with only the three standard axioms, and **351 Lean files**
@@ -588,8 +579,8 @@ proves `∮ ζ′/ζ = 2πi localZetaDegree` on the high disk with zero-free bou
 The [scope checklist](docs/formalization-roadmap.md#layer-2--riemann-zeta-foundations)
 now has proof references for every Layer 2 scope item and suggested slice,
 including global N(T) bounds and the local argument-principle interface.
-Layer 4 now supplies the zero-density estimates. The short-interval PNT
-transfer remains open in Layer 5. Legendre's conjecture is not proved.
+Layer 5 uses the Layer 4 density estimates to prove prime existence in short
+intervals. A short-interval prime-count asymptotic remains open in this project.
 
 **Truncated Perron formula with error (2026-10-31):**
 [`PerronError.lean`](Legendre/PerronError.lean) proves, for x>0, σ>1 and T>0,
@@ -782,12 +773,11 @@ with no additional trusted axioms.
 ## Literature exponent comparison
 
 All **17 historical targets/results** below now have [typed comparators](docs/literature-comparators.md)
-and a complete Layer 0–4 source map. `python3 scripts/check_literature.py`
+and a complete Layer 0–5 source map. `python3 scripts/check_literature.py`
 checks coverage and compiles independent numeric expectations. Comparison allows
 positive epsilon losses, harmless constants and changes of interval direction;
-it preserves hypotheses and finite/eventual scope. Only Bertrand and Nagura
-have closed historical prime-interval proofs here; comparison bridges do not
-prove the other historical claims.
+it preserves hypotheses and finite/eventual scope. Six rows have closed witnesses. The four
+new exponent projections use monotonicity of the 17/30 + ε result.
 
 **Source corrections:** Heath-Brown–Iwaniec 1979 is `11/20` (Pintz §3 (3.13)),
 and Iwaniec–Pintz 1984 is `23/42` (publisher abstract and the same author survey).
@@ -799,18 +789,16 @@ The final Sorenson–Webster range is `7.05×10^13`; arXiv v1 has `3.33×10^13`.
 No proof gap in the original prime-gap theorems has been established.
 The completed Layer 2 `c/log T` zero-free region also does not by itself
 supply the stronger `A log log T/log T` input in Ingham’s original
-short-interval transmission; that source obligation remains open.
+short-interval transmission. Layer 5 obtains this width from Vinogradov–Korobov.
 
 ## Historical progress at a glance
 
-**Repository status (2026-11-27).** Layer 3's classical PNT and
-the Ingham 1940, Huxley and Guth–Maynard zero-density curves are proved.
-Ingham's exact exponent now has a uniform `(log T)^5` factor. The Huxley
-and Guth–Maynard curves and the combined global `30/13` bound allow
-arbitrary positive height losses. All cover `σ∈[1/2,1]`, `T≥2` and
-analytic multiplicities. Ingham’s critical-line fourth moment has the main term `T (log T)^4/(2π²)`
-with uniform error `O(T (1+log T)^3)` for every `T≥2`. The nine historical short-interval exponent results
-below have statement-level formalizations.
+**Current status.** The strongest formalized gap bound is
+`pₙ₊₁ − pₙ ≤ pₙ^(17/30+ε)` for every ε > 0 and all sufficiently large n.
+[Layer 5](docs/layer5-power-intervals.md) proves four of the nine historical
+exponent projections below by a common density argument. The check concerns
+prime existence and gaps. It leaves prime-count asymptotics and the original
+proof methods separate.
 [Ingham density](docs/layer4-ingham-shell-log-five.md#uniform-fifth-log-bound)
 [Fourth-moment proof](docs/layer4-sharp-fourth-moment.md).
 
@@ -820,21 +808,17 @@ nombres*, 2nd ed., Courcier, Paris, 1808): primes in the open square intervals.
 An exponent strictly below `1/2` suffices eventually; at `1/2` an additional
 constant restriction, such as `< 2`, is needed.  It is still **open** and has no formal proof.
 
-Here `θ` means the exponent in `p_{n+1} - p_n ≪ p_n^{θ+ε}`; the `+ε` is part of
-the published statements.  For the nine exponent results, “No proof” means the
-exact statement is encoded (both as a coarse `Prop` in
-`Legendre/Conditional.lean` and in the normalized exponent conventions of
-`Legendre/Layer5.lean`), but **its proof is not formalized**.  The RH and
-Cramér comparators preserve their hypothesis or conjectural status.
+Here θ denotes the normalized gap exponent allowing a positive ε loss.
+The RH and Cramér comparators preserve their hypotheses or conjectural status.
 
 | Milestone | Original literature | Exponent θ | Lean proof status | Lean code |
 |---|---|---|---|---|
 | **Bertrand's postulate** | J. Bertrand, *Mémoire sur le nombre de valeurs que peut prendre une fonction quand on y permute ses variables*, J. École Polytechnique **17** (1845), 123–140; proof: P. L. Chebyshev, *Mémoire sur les nombres premiers*, J. Math. Pures Appl. **17** (1852), 366–390 | **1** | **[✅ Yes — mathlib proof, re-exported](Legendre/Bertrand.lean#L27)** | **[Bertrand.lean L27](Legendre/Bertrand.lean#L27)**  [compare](docs/literature-comparators.md#bertrand1852) <!-- comparator:bertrand1852 --> |
 | **Nagura 1952** | J. Nagura, *On the interval containing at least one prime number*, Proc. Japan Acad. **28** (1952), 177–181, [DOI 10.3792/pja/1195570997](https://doi.org/10.3792/pja/1195570997) | **1** (constant improvement): `(x, 6x/5]`, `x ≥ 25` | **[✅ Yes — fully proved here](Legendre/Nagura.lean#L50)** | **[Nagura.lean L41](Legendre/Nagura.lean#L41)** · **[L50](Legendre/Nagura.lean#L50)** · **[PsiBounds.lean L1671](Legendre/Nagura/PsiBounds.lean#L1671)**  [compare](docs/literature-comparators.md#nagura1952) <!-- comparator:nagura1952 --> |
-| Hoheisel 1930 | G. Hoheisel, *Primzahlprobleme in der Analysis*, Sitzungsber. Preuss. Akad. Wiss. (1930), 580–588 | 32999/33000 | **[❌ No proof — exponent statement ✅](Legendre/Layer5/Statements.lean#L291)** | **[Conditional.lean L70](Legendre/Conditional.lean#L70)** · **[Statements.lean L291](Legendre/Layer5/Statements.lean#L291)**  [compare](docs/literature-comparators.md#hoheisel1930) <!-- comparator:hoheisel1930 --> |
-| Ingham 1937 (Lindelöf route) | A. E. Ingham, *On the difference between consecutive primes*, Quart. J. Math. Oxford **8** (1937), 255–266 | 5/8 | **[❌ No proof — exponent statement ✅](Legendre/Layer5/Statements.lean#L304)** | **[Conditional.lean L74](Legendre/Conditional.lean#L74)** · **[Statements.lean L304](Legendre/Layer5/Statements.lean#L304)**  [compare](docs/literature-comparators.md#ingham1937lindelof) <!-- comparator:ingham1937lindelof --> |
-| Ingham 1937 (zero-density route) | same paper as above | 577/925 + ε | **[❌ Prime-gap proof open — exponent statement ✅](Legendre/Layer5/Statements.lean#L317)**; [1940 density exponent separately proved](Legendre/Layer4/InghamDensity.lean) | **[Conditional.lean L77](Legendre/Conditional.lean#L77)** · **[Statements.lean L317](Legendre/Layer5/Statements.lean#L317)**  [compare](docs/literature-comparators.md#ingham1937density) <!-- comparator:ingham1937density --> |
-| Huxley 1972 | M. N. Huxley, *On the difference between consecutive primes*, Invent. Math. **15** (1972), 164–170 | 7/12 + ε | **[❌ No proof — exponent statement ✅](Legendre/Layer5/Statements.lean#L330)** | **[Conditional.lean L80](Legendre/Conditional.lean#L80)** · **[Statements.lean L330](Legendre/Layer5/Statements.lean#L330)**  [compare](docs/literature-comparators.md#huxley1972) <!-- comparator:huxley1972 --> |
+| Hoheisel 1930 | G. Hoheisel, *Primzahlprobleme in der Analysis*, Sitzungsber. Preuss. Akad. Wiss. (1930), 580–588 | 32999/33000 + ε | **[✅ Exponent proved](Legendre/Layer5/PrimeGaps.lean#L38)** | **[Conditional.lean L70](Legendre/Conditional.lean#L70)** · **[Statements.lean L291](Legendre/Layer5/Statements.lean#L291)**  [compare](docs/literature-comparators.md#hoheisel1930) <!-- comparator:hoheisel1930 --> |
+| Ingham 1937 (Lindelöf route) | A. E. Ingham, *On the difference between consecutive primes*, Quart. J. Math. Oxford **8** (1937), 255–266 | 5/8 + ε | **[✅ Exponent proved](Legendre/Layer5/PrimeGaps.lean#L32)** | **[Conditional.lean L74](Legendre/Conditional.lean#L74)** · **[Statements.lean L304](Legendre/Layer5/Statements.lean#L304)**  [compare](docs/literature-comparators.md#ingham1937lindelof) <!-- comparator:ingham1937lindelof --> |
+| Ingham 1937 (zero-density route) | same paper as above | 577/925 + ε | **[✅ Exponent proved](Legendre/Layer5/PrimeGaps.lean#L35)** | **[Conditional.lean L77](Legendre/Conditional.lean#L77)** · **[Statements.lean L317](Legendre/Layer5/Statements.lean#L317)**  [compare](docs/literature-comparators.md#ingham1937density) <!-- comparator:ingham1937density --> |
+| Huxley 1972 | M. N. Huxley, *On the difference between consecutive primes*, Invent. Math. **15** (1972), 164–170 | 7/12 + ε | **[✅ Exponent proved](Legendre/Layer5/PrimeGaps.lean#L29)** | **[Conditional.lean L80](Legendre/Conditional.lean#L80)** · **[Statements.lean L330](Legendre/Layer5/Statements.lean#L330)**  [compare](docs/literature-comparators.md#huxley1972) <!-- comparator:huxley1972 --> |
 | Heath-Brown–Iwaniec 1979 | D. R. Heath-Brown, H. Iwaniec, *On the difference between consecutive primes*, Invent. Math. **55** (1979), 49–69 | 11/20 + ε | **[❌ No proof — exponent statement ✅](Legendre/Layer5/Statements.lean#L342)** | **[Conditional.lean L83](Legendre/Conditional.lean#L83)** · **[Statements.lean L342](Legendre/Layer5/Statements.lean#L342)**  [compare](docs/literature-comparators.md#heathbrowniwaniec1979) <!-- comparator:heathbrowniwaniec1979 --> |
 | Iwaniec–Pintz 1984 | H. Iwaniec, J. Pintz, *Primes in short intervals*, Monatsh. Math. **98** (1984), 115–143 | 23/42 + ε | **[❌ No proof — exponent statement ✅](Legendre/Layer5/Statements.lean#L355)** | **[Conditional.lean L86](Legendre/Conditional.lean#L86)** · **[Statements.lean L355](Legendre/Layer5/Statements.lean#L355)**  [compare](docs/literature-comparators.md#iwaniecpintz1984) <!-- comparator:iwaniecpintz1984 --> |
 | Mozzochi 1986 | C. J. Mozzochi, *On the difference between consecutive primes*, J. Number Theory **24** (1986), 181–187 | 11/20 − 1/384 + ε | **[❌ No proof — exponent statement ✅](Legendre/Layer5/Statements.lean#L368)** | **[Conditional.lean L89](Legendre/Conditional.lean#L89)** · **[Statements.lean L368](Legendre/Layer5/Statements.lean#L368)**  [compare](docs/literature-comparators.md#mozzochi1986) <!-- comparator:mozzochi1986 --> |
@@ -978,14 +962,9 @@ report count against Lean’s theorem inventory and permits only `propext`,
 The following are encoded as precise `Prop`-valued definitions so that later
 work can plug them in, but their proofs are **not** formalized here:
 
-* Hoheisel 1930, Ingham 1937 (both `5/8` and `577/925` routes), Huxley 1972,
-  Heath-Brown–Iwaniec 1979, Iwaniec–Pintz 1984, Mozzochi 1986,
+* Heath-Brown–Iwaniec 1979, Iwaniec–Pintz 1984, Mozzochi 1986,
   Baker–Harman 1996, Baker–Harman–Pintz 2001 — coarse `Prop`s and normalized exponent
   forms are both encoded (proofs remain open); statement code:
-  **[Hoheisel L70](Legendre/Conditional.lean#L70)** ·
-  **[Ingham 5/8 L74](Legendre/Conditional.lean#L74)** ·
-  **[Ingham 577/925 L77](Legendre/Conditional.lean#L77)** ·
-  **[Huxley L80](Legendre/Conditional.lean#L80)** ·
   **[Heath-Brown–Iwaniec L83](Legendre/Conditional.lean#L83)** ·
   **[Iwaniec–Pintz L86](Legendre/Conditional.lean#L86)** ·
   **[Mozzochi L89](Legendre/Conditional.lean#L89)** ·
@@ -1020,10 +999,8 @@ whole interval. This is formalized in
 
 ## What a full proof-level formalization would require
 
-The current repository is a **verified reduction layer**, not a formalized
-analytic number theory library.  A proof-level formalization of the published
-exponent results needs the following tools, roughly in dependency order.
-This table is the roadmap, not a claim that the work is done.
+The table tracks the tools used for the formalized results and the
+remaining work on stronger exponents and finite verification.
 
 | Layer | Tool / theory to formalize | Why it is needed | Current state (mathlib v4.35.0 / this repo) |
 |---:|---|---|---|
@@ -1032,7 +1009,7 @@ This table is the roadmap, not a claim that the work is done.
 | 2 | Riemann zeta: Euler product, analytic continuation, functional equation, zero-free region, argument principle, logarithmic derivative | every zero-density and short-interval theorem starts here | **documented scope complete**: zeta foundations, explicit c=1/2000000 zero-free region (height≥3), local argument principle, global multiplicity-weighted N(T)=O(T log T), truncated Perron with error and audit |
 | 3 | Prime-counting foundations: `π(x)`, `ψ(x)`, partial summation, Perron's formula, truncated explicit formula, PNT with error term | turns zeta information into prime-counting information | **documented scope complete**: half-weighted Perron inversion/error, partial summation, classical ψ/θ/π PNT error terms, a finite multiplicity-weighted zero-sum formula with fixed negative edge, evaluated origin residue and uniform full-contour bound, and sublinear classical-rate prime intervals; [exact uniform formula](docs/perron-uniform-explicit-formula.md) |
 | 4 | Zero-density theory: `N(σ,T)`, Ingham's zero-density estimate, Huxley's `12/5` estimate, large sieve, mean-value estimates for Dirichlet polynomials (including Guth–Maynard-type large-value estimates) | supplies the density input for short intervals | **proved here**: uniform density-exponent convention, near-one count, `O(N)` Dirichlet-polynomial mean-square error from a proved Hilbert inequality; continuous large-value measure, finite additive large sieve, optimized separated samples, actual two-branch zero detection and varying-real-part sample bounds **proved**; **roadmap acceptance complete**: uniform fifth-log Ingham 1940 density and global Huxley `12/5` proved, with actual large-value input; full curved Huxley, Guth–Maynard and global `30/13` are proved; Ingham’s fourth-moment coefficient `1/(2π²)` and error `O(T (1+log T)^3)` proved. [Density scope](docs/layer4-guth-central-density.md), [moment scope](docs/layer4-sharp-fourth-moment.md) |
-| 5 | Short-interval theorems: Ingham 1937, Huxley 1972, weighted zero-density + sieve for Baker–Harman 1996 and Baker–Harman–Pintz 2001 | gives `p_{n+1} - p_n ≪ p_n^{θ+ε}` | **statement level formalized here** in **[Layer5.lean](Legendre/Layer5.lean)**: normalized exponent `+ε`, constant and threshold conventions, interval ↔ gap equivalence, and equivalence to the coarse `Prop`s in **[Conditional.lean L70](Legendre/Conditional.lean#L70)**; the deep proofs are **not in mathlib** |
+| 5 | Short-interval theorems: Ingham 1937, Huxley 1972, weighted zero-density + sieve for Baker–Harman 1996 and Baker–Harman–Pintz 2001 | gives `p_{n+1} - p_n ≪ p_n^{θ+ε}` | **[17/30 + ε](Legendre/Layer5/PrimeGaps.lean)** proved, sieve refinements open |
 | 6 | Explicit/computational layer: interval arithmetic, verified primality certificates, segmented-sieve checker, reflection or `native_decide`-style verified computation | covers the finite range `n ≤ 7.05 × 10¹³` (and the older `n ≤ 2 × 10⁹` record) | **not formalized**; the published computation is external |
 | 7 | Sieve theory for almost primes: sieve weights, Chen's `P₂` theorem, `P_k` estimates, Buchstab/linear sieve | formalizes the almost-prime route (`P₄` for all `n`, `P₂` eventually) | mathlib has `Nat.IsAtMostAlmostPrime` and `Ω`; **no sieve theory**; `P₁` equivalence in **[Conditional.lean L190](Legendre/Conditional.lean#L190)** |
 
@@ -1049,7 +1026,7 @@ This table is the roadmap, not a claim that the work is done.
         │
 (4) zero-density estimates
         │
-(5) Ingham → Huxley → BHP      [statement level done; proofs open]
+(5) Ingham → Huxley → BHP      [17/30 + ε proved, sieve open]
         │
 (6) explicit finite verification  [independent, parallel track]
 (7) almost-prime/sieve track      [independent, parallel track]
@@ -1068,14 +1045,14 @@ A realistic order for this repository is:
    Ingham (two routes), Huxley, Heath-Brown–Iwaniec, Iwaniec–Pintz, Mozzochi,
    Baker–Harman and Baker–Harman–Pintz, proves the interval form equivalent to
    the gap form, and connects each normalized exponent statement to its coarse `Prop`.
-   The analytic proofs are still open.
+   Layer 5 proves the first four normalized exponents.
 3. ✅ **Layer 3 — complete, including the uniform full contour.** Classical PNT
    errors, partial summation, Perron inversion, the multiplicity-weighted
    zero-sum formula with `−log(2π)` and a uniform complete-contour bound,
    and classical-rate sublinear prime intervals are proved.
    [Completion evidence and limits](docs/layer3-completion.md).
-4. **Layer 4–5 (proof level)**: Ingham's theorem first, then Huxley, then the
-   BHP sieve refinement.  Do not claim BHP before Ingham is complete.
+4. **Layer 5** now reaches 17/30 + ε. The next exponent target is the
+   Heath-Brown–Iwaniec 11/20 + ε result, followed by the sieve refinements.
 5. **Layer 6**: a verified interval-certificate checker can proceed in parallel
    and is the most realistic way to cover the finite range.
 6. **Layer 7**: the `P₁ ↔ Legendre` equivalence is already proved; the next
@@ -1140,7 +1117,7 @@ Legendre/
   PNT/               selected Apache-2.0 PNT+ proof dependencies
   ExplicitBounds.lean Layer 1: interval API, (x,2x], Chebyshev θ/ψ/π bounds
   Layer5.lean        Stable public entry point for Layer 5
-  Layer5/           Short-interval specifications and future analytic proofs
+  Layer5/           Short-interval specifications, density transfer and consecutive gaps
   Layer6/           Reserved: finite verification and certificates
   Layer7/           Reserved: almost-prime and sieve proofs
   Nagura.lean        Layer 1: Nagura's theorem, (x, 6x/5] for x >= 25
@@ -1576,6 +1553,32 @@ helpers from `Pigeonhole.lean`, `PolynomialPowers.lean` and
 finite-polynomial localization in `FixedLineLocalization.lean`.
 The local compact detector, separated sampling and zero multiplicity
 proofs complete the transfer. [Exact file mapping and adaptations](docs/smccolm-guth-provenance.md).
+
+</details>
+
+### 6. [TomasOrtega/Sidon](https://github.com/TomasOrtega/Sidon)
+
+<details open>
+<summary>Pinned commit, license, files and adaptation details</summary>
+
+- **Pinned commit:** [`735de6d7c67b81a28b1e07e3f2661dbc17bb89d6`](https://github.com/TomasOrtega/Sidon/tree/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6)
+- **License:** [Apache-2.0](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/LICENSE)
+- **Local paths:** [`lake-manifest.json`](lake-manifest.json), [`Legendre/Layer5/VinogradovKorobov.lean`](Legendre/Layer5/VinogradovKorobov.lean)
+- **Adaptation and verification:** Lake pins the Lean 4.35.0 dependency. The local bridge reflects negative ordinates, treats real zeros by finiteness and converts the width to the bound needed by density summation.
+- [Upstream module](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/Sidon/NumberTheory/ZetaZeroFree.lean) · [THIRD_PARTY_NOTICES.md](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/THIRD_PARTY_NOTICES.md)
+
+</details>
+
+### 7. [dbsanfte/RiemannGaussian](https://github.com/dbsanfte/RiemannGaussian)
+
+<details open>
+<summary>Pinned commit, license, files and adaptation details</summary>
+
+- **Pinned commit:** [`6e969fd6e9c639eed280c595732248c106187603`](https://github.com/dbsanfte/RiemannGaussian/tree/6e969fd6e9c639eed280c595732248c106187603)
+- **License:** [Apache-2.0](https://github.com/dbsanfte/RiemannGaussian/blob/6e969fd6e9c639eed280c595732248c106187603/LICENSE)
+- **Local paths:** [`lake-manifest.json`](lake-manifest.json), [`Legendre/Layer5/VinogradovKorobov.lean`](Legendre/Layer5/VinogradovKorobov.lean)
+- **Adaptation and verification:** David Sanftenberg’s proof is used through the extraction in source 6, which adapts the original Lean 4.34.1 development to Lean 4.35.0.
+- [Upstream module](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/Sidon/NumberTheory/RiemannGaussian/ZetaVinogradovSummedZeroFree.lean) · [THIRD_PARTY_NOTICES.md](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/THIRD_PARTY_NOTICES.md) · [rg-extraction-manifest.json](https://github.com/TomasOrtega/Sidon/blob/735de6d7c67b81a28b1e07e3f2661dbc17bb89d6/docs/rg-extraction-manifest.json)
 
 </details>
 
